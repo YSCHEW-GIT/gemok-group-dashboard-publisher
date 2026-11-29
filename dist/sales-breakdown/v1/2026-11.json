@@ -10947,15 +10947,15 @@
           ]
         },
         "2026-11-29": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 250,
+              "netSales": 250,
+              "cost": 244,
+              "grossProfit": 6,
+              "quantity": 1
             },
             {
               "key": "sport_rim",
@@ -10977,9 +10977,9 @@
               "key": "other",
               "sales": 0,
               "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "cost": 1.65,
+              "grossProfit": -1.65,
+              "quantity": 1
             }
           ],
           "items": [
@@ -10992,12 +10992,32 @@
               "netSales": 37.04,
               "cost": 0,
               "grossProfit": 37.04
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT185515CC7-26",
+              "itemName": "CONTINENTAL 185/55/15 COMFORT CONTACT CC7 82V CN (2026)",
+              "quantity": 1,
+              "sales": 250,
+              "netSales": 250,
+              "cost": 244,
+              "grossProfit": 6
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 1.65,
+              "grossProfit": -1.65
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:20:37.679Z"
+      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
     },
     "SR": {
       "days": {
@@ -21114,7 +21134,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:20:37.679Z"
+      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
     },
     "ST": {
       "days": {
@@ -30401,7 +30421,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:20:37.679Z"
+      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
     },
     "SK": {
       "days": {
@@ -36667,7 +36687,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:20:37.679Z"
+      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
     },
     "KM": {
       "days": {
@@ -37281,8 +37301,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:20:37.679Z"
+      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
     }
   },
-  "updatedAt": "2026-11-29T02:20:37.679Z"
+  "updatedAt": "2026-11-29T02:27:16.007Z"
 }
