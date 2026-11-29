@@ -11077,7 +11077,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T03:09:16.473Z"
+      "lastCollectedAt": "2026-11-29T03:15:22.110Z"
     },
     "SR": {
       "days": {
@@ -21214,7 +21214,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T03:09:16.473Z"
+      "lastCollectedAt": "2026-11-29T03:15:22.110Z"
     },
     "ST": {
       "days": {
@@ -30411,14 +30411,14 @@
           ]
         },
         "2026-11-29": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1770,
-              "netSales": 1770,
+              "sales": 1890,
+              "netSales": 1890,
               "cost": 1674,
-              "grossProfit": 96,
+              "grossProfit": 216,
               "quantity": 10
             },
             {
@@ -30439,11 +30439,11 @@
             },
             {
               "key": "other",
-              "sales": 214,
-              "netSales": 214,
+              "sales": 124,
+              "netSales": 124,
               "cost": 14.5,
-              "grossProfit": 199.5,
-              "quantity": 23
+              "grossProfit": 109.5,
+              "quantity": 24
             }
           ],
           "items": [
@@ -30451,41 +30451,41 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 4,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 0
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPLF185515TL",
               "itemName": "LAUFENN 185/55/15 LK01 82H (2026)",
               "quantity": 4,
-              "sales": 512,
-              "netSales": 512,
+              "sales": 582,
+              "netSales": 582,
               "cost": 480,
-              "grossProfit": 32
+              "grossProfit": 102
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 2,
-              "sales": 316,
-              "netSales": 316,
+              "sales": 366,
+              "netSales": 366,
               "cost": 346,
-              "grossProfit": -30
+              "grossProfit": 20
             },
             {
               "category": "passenger_tire",
@@ -30521,7 +30521,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T03:09:16.473Z"
+      "lastCollectedAt": "2026-11-29T03:15:22.110Z"
     },
     "SK": {
       "days": {
@@ -36752,10 +36752,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1240,
-              "netSales": 1240,
+              "sales": 1030.84,
+              "netSales": 1030.84,
               "cost": 1240,
-              "grossProfit": 0,
+              "grossProfit": -209.16,
               "quantity": 4
             },
             {
@@ -36768,18 +36768,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 232.77,
+              "netSales": 232.77,
+              "cost": 214.5,
+              "grossProfit": 18.27,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 140,
-              "netSales": 140,
+              "sales": 116.39,
+              "netSales": 116.39,
               "cost": 6.6,
-              "grossProfit": 133.4,
+              "grossProfit": 109.79,
               "quantity": 9
             }
           ],
@@ -36789,46 +36789,66 @@
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 49.88,
+              "netSales": 49.88,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 49.88
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 33.25,
+              "netSales": 33.25,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 33.25
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH235018RV03-26",
               "itemName": "YOKOHAMA 235/50/18 RV03 (2026)",
               "quantity": 4,
-              "sales": 1240,
-              "netSales": 1240,
+              "sales": 1030.84,
+              "netSales": 1030.84,
               "cost": 1240,
-              "grossProfit": 0
+              "grossProfit": -209.16
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFPRDAXIA",
+              "itemName": "OIL FILTER PERODUA AXIA /MYV NEW",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OEHU0W20Q9000",
+              "itemName": "HELIX ULTRA ECT C6 0W20 4X4L",
+              "quantity": 1,
+              "sales": 232.77,
+              "netSales": 232.77,
+              "cost": 207,
+              "grossProfit": 25.77
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 33.26,
+              "netSales": 33.26,
               "cost": 6.6,
-              "grossProfit": 33.4
+              "grossProfit": 26.66
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T03:09:16.473Z"
+      "lastCollectedAt": "2026-11-29T03:15:22.110Z"
     },
     "KM": {
       "days": {
@@ -37442,8 +37462,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T03:09:16.473Z"
+      "lastCollectedAt": "2026-11-29T03:15:22.110Z"
     }
   },
-  "updatedAt": "2026-11-29T03:09:16.473Z"
+  "updatedAt": "2026-11-29T03:15:22.110Z"
 }
