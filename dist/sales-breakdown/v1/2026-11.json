@@ -11337,7 +11337,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T09:25:32.748Z"
+      "lastCollectedAt": "2026-11-29T09:31:45.775Z"
     },
     "SR": {
       "days": {
@@ -21404,15 +21404,15 @@
           ]
         },
         "2026-11-29": {
-          "documents": 22,
+          "documents": 23,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1624,
-              "netSales": 1624,
+              "sales": 1724,
+              "netSales": 1724,
               "cost": 1334.8,
-              "grossProfit": 289.2,
-              "quantity": 12
+              "grossProfit": 389.2,
+              "quantity": 14
             },
             {
               "key": "sport_rim",
@@ -21432,14 +21432,24 @@
             },
             {
               "key": "other",
-              "sales": 776,
-              "netSales": 776,
+              "sales": 746,
+              "netSales": 746,
               "cost": 64.25,
-              "grossProfit": 711.75,
-              "quantity": 60
+              "grossProfit": 681.75,
+              "quantity": 61
             }
           ],
           "items": [
+            {
+              "category": "passenger_tire",
+              "itemCode": "NSR185515",
+              "itemName": "USED TAYAR 185/55/15 -911",
+              "quantity": 2,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 0,
+              "grossProfit": 80
+            },
             {
               "category": "sport_rim",
               "itemCode": "US2617536",
@@ -21474,17 +21484,17 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 9,
-              "sales": 180,
-              "netSales": 180,
+              "quantity": 8,
+              "sales": 150,
+              "netSales": 150,
               "cost": 0,
-              "grossProfit": 180
+              "grossProfit": 150
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 22,
+              "quantity": 24,
               "sales": 100,
               "netSales": 100,
               "cost": 0,
@@ -21525,10 +21535,10 @@
               "itemCode": "TPWL205516Z117-26",
               "itemName": "WEST LAKE 205/55/16 Z-117 94W TL XL TH (2026)",
               "quantity": 2,
-              "sales": 360,
-              "netSales": 360,
+              "sales": 380,
+              "netSales": 380,
               "cost": 324.8,
-              "grossProfit": 35.2
+              "grossProfit": 55.2
             },
             {
               "category": "passenger_tire",
@@ -21744,7 +21754,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T09:19:26.089Z"
+      "lastCollectedAt": "2026-11-29T09:31:45.775Z"
     },
     "ST": {
       "days": {
@@ -31251,7 +31261,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T09:25:32.748Z"
+      "lastCollectedAt": "2026-11-29T09:31:45.775Z"
     },
     "SK": {
       "days": {
@@ -37478,7 +37488,7 @@
           ]
         },
         "2026-11-29": {
-          "documents": 16,
+          "documents": 19,
           "categories": [
             {
               "key": "passenger_tire",
@@ -37506,11 +37516,11 @@
             },
             {
               "key": "other",
-              "sales": 338,
-              "netSales": 338,
+              "sales": 368,
+              "netSales": 368,
               "cost": 25.5,
-              "grossProfit": 312.5,
-              "quantity": 55
+              "grossProfit": 342.5,
+              "quantity": 58
             }
           ],
           "items": [
@@ -37548,11 +37558,11 @@
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 9,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 90
             },
             {
               "category": "other",
@@ -37708,7 +37718,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T09:25:32.748Z"
+      "lastCollectedAt": "2026-11-29T09:31:45.775Z"
     },
     "KM": {
       "days": {
@@ -38322,8 +38332,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T09:25:32.748Z"
+      "lastCollectedAt": "2026-11-29T09:31:45.775Z"
     }
   },
-  "updatedAt": "2026-11-29T09:25:32.748Z"
+  "updatedAt": "2026-11-29T09:31:45.775Z"
 }
