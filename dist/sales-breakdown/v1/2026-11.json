@@ -10986,7 +10986,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:39:37.117Z"
+      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
     },
     "SR": {
       "days": {
@@ -21092,7 +21092,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:39:37.117Z"
+      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
     },
     "ST": {
       "days": {
@@ -30289,15 +30289,15 @@
           ]
         },
         "2026-11-29": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 868.98,
+              "netSales": 868.98,
+              "cost": 1328,
+              "grossProfit": -459.02,
+              "quantity": 8
             },
             {
               "key": "sport_rim",
@@ -30317,18 +30317,69 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 113.02,
+              "netSales": 113.02,
+              "cost": 6.6,
+              "grossProfit": 106.42,
+              "quantity": 14
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 2,
+              "sales": 37.68,
+              "netSales": 37.68,
+              "cost": 0,
+              "grossProfit": 37.68
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 8,
+              "sales": 50.24,
+              "netSales": 50.24,
+              "cost": 0,
+              "grossProfit": 50.24
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPLF185515TL",
+              "itemName": "LAUFENN 185/55/15 LK01 82H (2026)",
+              "quantity": 4,
+              "sales": 321.47,
+              "netSales": 321.47,
+              "cost": 480,
+              "grossProfit": -158.53
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPBS195515RE005",
+              "itemName": "BRIDGESTONE 195/55/15 POTENZA RE005 85W TH (2026)",
+              "quantity": 4,
+              "sales": 547.51,
+              "netSales": 547.51,
+              "cost": 848,
+              "grossProfit": -300.49
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 25.1,
+              "netSales": 25.1,
+              "cost": 6.6,
+              "grossProfit": 18.5
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:39:37.117Z"
+      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
     },
     "SK": {
       "days": {
@@ -36594,7 +36645,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:39:37.117Z"
+      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
     },
     "KM": {
       "days": {
@@ -37208,8 +37259,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:39:37.117Z"
+      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
     }
   },
-  "updatedAt": "2026-11-29T01:39:37.117Z"
+  "updatedAt": "2026-11-29T01:54:12.530Z"
 }
