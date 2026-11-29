@@ -10947,7 +10947,7 @@
           ]
         },
         "2026-11-29": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -10967,19 +10967,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 40,
-              "netSales": 37.04,
-              "cost": 0,
-              "grossProfit": 37.04,
-              "quantity": 1
+              "sales": 220,
+              "netSales": 217.04,
+              "cost": 112.5,
+              "grossProfit": 104.54,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 1.65,
-              "grossProfit": -1.65,
-              "quantity": 1
+              "sales": 20,
+              "netSales": 19.26,
+              "cost": 3.3,
+              "grossProfit": 15.96,
+              "quantity": 3
             }
           ],
           "items": [
@@ -10994,6 +10994,16 @@
               "grossProfit": 37.04
             },
             {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 9.26,
+              "cost": 0,
+              "grossProfit": 9.26
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPCT185515CC7-26",
               "itemName": "CONTINENTAL 185/55/15 COMFORT CONTACT CC7 82V CN (2026)",
@@ -11004,20 +11014,30 @@
               "grossProfit": 6
             },
             {
+              "category": "foreman_item",
+              "itemCode": "PBPASKMYVI18CF",
+              "itemName": "ASUKI BRAKE PAD MYVI 18/22 CERAMIC FRT CF-2361M-S",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 112.5,
+              "grossProfit": 67.5
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 1,
-              "sales": 0,
-              "netSales": 0,
-              "cost": 1.65,
-              "grossProfit": -1.65
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 2,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 3.3,
+              "grossProfit": 6.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
+      "lastCollectedAt": "2026-11-29T02:39:57.364Z"
     },
     "SR": {
       "days": {
@@ -21084,7 +21104,7 @@
           ]
         },
         "2026-11-29": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -21104,11 +21124,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 140,
+              "netSales": 140,
+              "cost": 91,
+              "grossProfit": 49,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -21129,12 +21149,32 @@
               "netSales": 10,
               "cost": 0,
               "grossProfit": 10
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "OIL FILTER PERODUA 00R01",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 8,
+              "grossProfit": -8
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W30Q5000",
+              "itemName": "TOTAL 10W30 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 140,
+              "netSales": 140,
+              "cost": 83,
+              "grossProfit": 57
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
+      "lastCollectedAt": "2026-11-29T02:39:57.364Z"
     },
     "ST": {
       "days": {
@@ -30331,15 +30371,15 @@
           ]
         },
         "2026-11-29": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1384,
-              "netSales": 1384,
-              "cost": 1328,
-              "grossProfit": 56,
-              "quantity": 8
+              "sales": 1770,
+              "netSales": 1770,
+              "cost": 1674,
+              "grossProfit": 96,
+              "quantity": 10
             },
             {
               "key": "sport_rim",
@@ -30359,11 +30399,11 @@
             },
             {
               "key": "other",
-              "sales": 220,
-              "netSales": 220,
+              "sales": 200,
+              "netSales": 200,
               "cost": 13.2,
-              "grossProfit": 206.8,
-              "quantity": 18
+              "grossProfit": 186.8,
+              "quantity": 21
             }
           ],
           "items": [
@@ -30371,7 +30411,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
+              "quantity": 3,
               "sales": 60,
               "netSales": 60,
               "cost": 0,
@@ -30381,11 +30421,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 8,
-              "sales": 80,
-              "netSales": 80,
+              "quantity": 10,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 60
             },
             {
               "category": "passenger_tire",
@@ -30399,18 +30439,28 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPGN185515GC5",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
+              "quantity": 2,
+              "sales": 316,
+              "netSales": 316,
+              "cost": 346,
+              "grossProfit": -30
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPBS195515RE005",
               "itemName": "BRIDGESTONE 195/55/15 POTENZA RE005 85W TH (2026)",
               "quantity": 4,
-              "sales": 872,
-              "netSales": 872,
+              "sales": 942,
+              "netSales": 942,
               "cost": 848,
-              "grossProfit": 24
+              "grossProfit": 94
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "TUBELESS VALVE-STEEL",
+              "itemName": "Tubeless Valve-Steel",
               "quantity": 8,
               "sales": 80,
               "netSales": 80,
@@ -30421,7 +30471,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
+      "lastCollectedAt": "2026-11-29T02:39:57.364Z"
     },
     "SK": {
       "days": {
@@ -36648,15 +36698,15 @@
           ]
         },
         "2026-11-29": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
+              "sales": 1240,
+              "netSales": 1240,
+              "cost": 1240,
               "grossProfit": 0,
-              "quantity": 0
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -36676,18 +36726,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 140,
+              "netSales": 140,
+              "cost": 6.6,
+              "grossProfit": 133.4,
+              "quantity": 9
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 0,
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH235018RV03-26",
+              "itemName": "YOKOHAMA 235/50/18 RV03 (2026)",
+              "quantity": 4,
+              "sales": 1240,
+              "netSales": 1240,
+              "cost": 1240,
+              "grossProfit": 0
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
+      "lastCollectedAt": "2026-11-29T02:39:57.364Z"
     },
     "KM": {
       "days": {
@@ -37301,8 +37392,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T02:27:16.007Z"
+      "lastCollectedAt": "2026-11-29T02:39:57.364Z"
     }
   },
-  "updatedAt": "2026-11-29T02:27:16.007Z"
+  "updatedAt": "2026-11-29T02:39:57.364Z"
 }
