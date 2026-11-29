@@ -10947,7 +10947,7 @@
           ]
         },
         "2026-11-29": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -10967,11 +10967,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 40,
+              "netSales": 37.04,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 37.04,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -10982,11 +10982,22 @@
               "quantity": 0
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
+      "lastCollectedAt": "2026-11-29T02:00:49.846Z"
     },
     "SR": {
       "days": {
@@ -21053,7 +21064,7 @@
           ]
         },
         "2026-11-29": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -21081,18 +21092,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 10,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
+      "lastCollectedAt": "2026-11-29T02:00:49.846Z"
     },
     "ST": {
       "days": {
@@ -36645,7 +36667,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
+      "lastCollectedAt": "2026-11-29T02:00:49.846Z"
     },
     "KM": {
       "days": {
@@ -37259,8 +37281,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-29T01:54:12.530Z"
+      "lastCollectedAt": "2026-11-29T02:00:49.846Z"
     }
   },
-  "updatedAt": "2026-11-29T01:54:12.530Z"
+  "updatedAt": "2026-11-29T02:00:49.846Z"
 }
