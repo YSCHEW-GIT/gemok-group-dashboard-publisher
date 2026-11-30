@@ -11476,7 +11476,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
+      "lastCollectedAt": "2026-11-30T02:25:44.021Z"
     },
     "SR": {
       "days": {
@@ -21941,7 +21941,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
+      "lastCollectedAt": "2026-11-30T02:25:44.021Z"
     },
     "ST": {
       "days": {
@@ -31487,7 +31487,7 @@
           ]
         },
         "2026-11-30": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -31515,18 +31515,39 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 40,
+              "quantity": 3
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 26.67,
+              "netSales": 26.67,
+              "cost": 0,
+              "grossProfit": 26.67
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 2,
+              "sales": 13.33,
+              "netSales": 13.33,
+              "cost": 0,
+              "grossProfit": 13.33
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
+      "lastCollectedAt": "2026-11-30T02:25:44.021Z"
     },
     "SK": {
       "days": {
@@ -38021,7 +38042,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
+      "lastCollectedAt": "2026-11-30T02:25:44.021Z"
     },
     "KM": {
       "days": {
@@ -38673,8 +38694,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
+      "lastCollectedAt": "2026-11-30T02:25:44.021Z"
     }
   },
-  "updatedAt": "2026-11-30T02:18:19.820Z"
+  "updatedAt": "2026-11-30T02:25:44.021Z"
 }
