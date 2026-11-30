@@ -11406,15 +11406,15 @@
           ]
         },
         "2026-11-30": {
-          "documents": 3,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 868,
-              "netSales": 868,
-              "cost": 832,
-              "grossProfit": 36,
-              "quantity": 6
+              "sales": 1960,
+              "netSales": 1960,
+              "cost": 1980,
+              "grossProfit": -20,
+              "quantity": 12
             },
             {
               "key": "sport_rim",
@@ -11426,19 +11426,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 50,
-              "netSales": 50,
-              "cost": 30,
-              "grossProfit": 20,
-              "quantity": 2
+              "sales": 230,
+              "netSales": 230,
+              "cost": 138,
+              "grossProfit": 92,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7,
-              "quantity": 10
+              "sales": 200,
+              "netSales": 191.12,
+              "cost": 13.2,
+              "grossProfit": 177.92,
+              "quantity": 24
             }
           ],
           "items": [
@@ -11446,21 +11446,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 4,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 55.56
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 12,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 55.56
             },
             {
               "category": "passenger_tire",
@@ -11474,6 +11474,26 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPTY195515CR1-26",
+              "itemName": "TOYO 195/55/15 PROXES CR1 85V MY (2026)",
+              "quantity": 4,
+              "sales": 672,
+              "netSales": 672,
+              "cost": 744,
+              "grossProfit": -72
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY185516CR1-26",
+              "itemName": "TOYO 185/55/16 PROXES CR1 89H MY (2026)",
+              "quantity": 2,
+              "sales": 420,
+              "netSales": 420,
+              "cost": 404,
+              "grossProfit": 16
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPGN195515GS5-26",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V CN (2026)",
               "quantity": 4,
@@ -11481,6 +11501,16 @@
               "netSales": 662,
               "cost": 680,
               "grossProfit": -18
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPASK2400CFS",
+              "itemName": "ASUKI CERAMIC BRAKE PAD PRO SAGA BLM FRT CF2400-S",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 108,
+              "grossProfit": 72
             },
             {
               "category": "foreman_item",
@@ -11496,17 +11526,17 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 13.2,
+              "grossProfit": 66.8
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
+      "lastCollectedAt": "2026-11-30T03:57:34.902Z"
     },
     "SR": {
       "days": {
@@ -22012,7 +22042,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
+      "lastCollectedAt": "2026-11-30T03:57:34.902Z"
     },
     "ST": {
       "days": {
@@ -31558,7 +31588,7 @@
           ]
         },
         "2026-11-30": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -31586,10 +31616,10 @@
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
+              "sales": 140,
+              "netSales": 140,
               "cost": 0,
-              "grossProfit": 70,
+              "grossProfit": 140,
               "quantity": 9
             }
           ],
@@ -31599,46 +31629,46 @@
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 40
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 3,
-              "sales": 15,
-              "netSales": 15,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 15
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 15,
-              "netSales": 15,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 15
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 4,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 40
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
+      "lastCollectedAt": "2026-11-30T03:57:34.902Z"
     },
     "SK": {
       "days": {
@@ -38194,7 +38224,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
+      "lastCollectedAt": "2026-11-30T03:57:34.902Z"
     },
     "KM": {
       "days": {
@@ -38846,8 +38876,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
+      "lastCollectedAt": "2026-11-30T03:57:34.902Z"
     }
   },
-  "updatedAt": "2026-11-30T03:51:11.699Z"
+  "updatedAt": "2026-11-30T03:57:34.902Z"
 }
