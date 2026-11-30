@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-11-30T07:14:31.768Z",
+  "updatedAt": "2026-11-30T08:20:05.383Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 221,
-      "quantity": 1708,
-      "stockValue": 367612.7
+      "quantity": 1696,
+      "stockValue": 364972.7
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 325,
-      "quantity": 623,
-      "stockValue": 334707.52
+      "sku": 323,
+      "quantity": 621,
+      "stockValue": 333216.52
     },
     {
       "key": "absorber",
@@ -56,9 +56,9 @@
     {
       "key": "spring",
       "name": "Spring",
-      "sku": 51,
-      "quantity": 204,
-      "stockValue": 39684.04
+      "sku": 60,
+      "quantity": 216,
+      "stockValue": 42040.04
     },
     {
       "key": "brake-caliper",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 75,
-      "quantity": 250,
-      "stockValue": 12985.95
+      "quantity": 249,
+      "stockValue": 12957.95
     },
     {
       "key": "brake-pump",
@@ -98,9 +98,9 @@
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 625,
-      "quantity": 2888.5,
-      "stockValue": 103323.74999999999
+      "sku": 628,
+      "quantity": 2895.5,
+      "stockValue": 104077.74999999999
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 779,
-      "quantity": 2030,
-      "stockValue": 179197.5
+      "sku": 780,
+      "quantity": 2031,
+      "stockValue": 179347.5
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 9070,
-      "stockValue": 57121.89
+      "quantity": 9055,
+      "stockValue": 57061.59
     },
     {
       "key": "non-stock-item",
@@ -2390,7 +2390,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 8,
           "cost": 67,
           "price": 78
         }
@@ -2600,15 +2600,6 @@
           "quantity": 4,
           "cost": 280,
           "price": 0
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 281,
-          "price": 265
         }
       ]
     },
@@ -3369,7 +3360,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 312,
           "price": 368
         },
@@ -4468,7 +4459,7 @@
           "location": "",
           "quantity": 2,
           "cost": 248.5,
-          "price": 310
+          "price": 260
         }
       ]
     },
@@ -6790,25 +6781,6 @@
       ]
     },
     {
-      "code": "SIMPGBM1541JD",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7 4X100 ET35 GLOSS BLACK MILLING JD13570A16 (GAIA)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 851,
-          "price": 588
-        }
-      ]
-    },
-    {
       "code": "SIMPGBM1541RX297",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -8800,25 +8772,6 @@
           "quantity": 4,
           "cost": 187.5,
           "price": 0
-        }
-      ]
-    },
-    {
-      "code": "SR145581ET36-DHB-CE28",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 14X5.5 8X100/110 ET36 DARK HYPER BRONZE (CE28)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 640,
-          "price": 488
         }
       ]
     },
@@ -15465,13 +15418,41 @@
       ]
     },
     {
+      "code": "SSHRALZA",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HYPER RACING SPORT SPRING ALZA",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 179,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "SSHRAXIA",
       "groupKey": "spring",
       "groupName": "Spring",
       "brand": "",
       "name": "HYPER RACING SPORT SPRING AXIA",
-      "spec": "",
+      "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 164,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -15489,8 +15470,17 @@
       "groupName": "Spring",
       "brand": "",
       "name": "HYPER RACING SPORT SPRING AXIA 23",
-      "spec": "",
+      "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 179,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -15498,6 +15488,82 @@
           "location": "",
           "quantity": 2,
           "cost": 121,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SSHRBEZZA",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HYPER RACING SPORT SPRING BEZZA",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 164,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SSHRCITY0813",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HR SPORT SPRING CITY 08/13",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 246,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SSHRCITY20",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HR SPORT SPRING CITY 2020",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 246,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SSHRFLX",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HYPER RACING SPORT SPRING FLX",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 179,
           "price": 0
         }
       ]
@@ -15597,13 +15663,98 @@
       ]
     },
     {
+      "code": "SSHRMYVI",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HYPER RACING SPORT SPRING MYVI",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 164,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SSHRMYVI18",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HYPER RACING SPORT SPRING MYVI 18",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 179,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SSHRVIOS08",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HR SPORT SPRING VIOS 08",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 246,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SSHRVIOS13",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HR SPORT SPRING VIOS 13",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 246,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "SSHRVIVA",
       "groupKey": "spring",
       "groupName": "Spring",
       "brand": "",
       "name": "HYPER RACING SPORT SPRING VIVA",
-      "spec": "",
+      "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 164,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -15846,7 +15997,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 28,
           "price": 58
         }
@@ -20479,7 +20630,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 27,
+          "quantity": 26,
           "cost": 40,
           "price": 130
         }
@@ -28249,6 +28400,44 @@
       ]
     },
     {
+      "code": "PKSLAAXIALH",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "K SPORT LOWER ARM AXIA (LH)",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 110,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "PKSLAAXIARH",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "K SPORT LOWER ARM AXIA (RH)",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 110,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "PKSLABLMLH",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -28349,8 +28538,17 @@
       "groupName": "Parts",
       "brand": "",
       "name": "K SPORT LOWER ARM ORI H/CITY (LH) YELLOW",
-      "spec": "79",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 105,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -28368,8 +28566,17 @@
       "groupName": "Parts",
       "brand": "",
       "name": "K SPORT LOWER ARM ORI H/CITY (RH) YELLOW",
-      "spec": "79",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 105,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -28537,9 +28744,18 @@
       "groupKey": "parts",
       "groupName": "Parts",
       "brand": "",
-      "name": "K SPORT LOWER ARM ORI -MYVI 2018 LH(Y)",
-      "spec": "",
+      "name": "K SPORT LOWER ARM ORI -MYVI 18 LH YELLOW",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 98,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -28571,13 +28787,41 @@
       ]
     },
     {
+      "code": "PKSLAMYVI18RHY",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "K SPORT LOWER ARM MYVI 18 RH YELLOW",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 98,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "PKSLAMYVILH",
       "groupKey": "parts",
       "groupName": "Parts",
       "brand": "",
-      "name": "K SPORT LOWER ARM ORI -MYVI LH",
-      "spec": "83",
+      "name": "K SPORT LOWER ARM ORI -MYVI LH YELLOW",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 84,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -28594,9 +28838,18 @@
       "groupKey": "parts",
       "groupName": "Parts",
       "brand": "",
-      "name": "K SPORT LOWER ARM ORI-MYVI RH YELLOW",
-      "spec": "83",
+      "name": "K SPORT LOWER ARM MYVI RH YELLOW",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 84,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -42628,6 +42881,25 @@
       ]
     },
     {
+      "code": "US2617567",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 14X5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 150,
+          "price": 150
+        }
+      ]
+    },
+    {
       "code": "US2617579",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -51458,7 +51730,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 9,
           "cost": 16.5,
           "price": 100
         },
@@ -52409,7 +52681,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 28,
+          "quantity": 27,
           "cost": 12,
           "price": 100
         },
@@ -52418,7 +52690,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 15,
           "cost": 12,
           "price": 100
         }
@@ -53476,7 +53748,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 173,
+          "quantity": 165,
           "cost": 1.65,
           "price": 10
         },
@@ -53485,7 +53757,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 552,
+          "quantity": 548,
           "cost": 1.65,
           "price": 10
         }
