@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-11-30T08:20:05.383Z",
+  "updatedAt": "2026-11-30T09:28:31.880Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 221,
-      "quantity": 1696,
-      "stockValue": 364972.7
+      "quantity": 1778,
+      "stockValue": 370946.7
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 323,
-      "quantity": 621,
-      "stockValue": 333216.52
+      "sku": 321,
+      "quantity": 618,
+      "stockValue": 330400.52
     },
     {
       "key": "absorber",
@@ -85,15 +85,15 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2123,
-      "stockValue": 156564.97999999998
+      "quantity": 2118,
+      "stockValue": 156300.18
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 182,
-      "stockValue": 1685.5
+      "quantity": 180,
+      "stockValue": 1670
     },
     {
       "key": "parts",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 780,
-      "quantity": 2031,
-      "stockValue": 179347.5
+      "sku": 782,
+      "quantity": 2030,
+      "stockValue": 179747.5
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 9055,
-      "stockValue": 57061.59
+      "quantity": 8975,
+      "stockValue": 56895.990000000005
     },
     {
       "key": "non-stock-item",
@@ -475,7 +475,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 150,
           "price": 0
         }
@@ -665,18 +665,9 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "ATLANDER 215/50/17 X SPORT-86 BSW 95W XL (2026)",
+      "name": "ATLANDER 215/50/17 X SPORT 86W 95W XL (2026)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 209,
-          "price": 0
-        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -2409,7 +2400,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 145,
           "price": 0
         }
@@ -2694,15 +2685,6 @@
           "quantity": 8,
           "cost": 158,
           "price": 160
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 158,
-          "price": 160
         }
       ]
     },
@@ -2747,7 +2729,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 4,
           "cost": 195,
           "price": 0
         }
@@ -4495,7 +4477,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 28,
           "cost": 76,
           "price": 0
         },
@@ -4532,7 +4514,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 32,
           "cost": 85,
           "price": 0
         },
@@ -4625,7 +4607,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 34,
           "cost": 85,
           "price": 0
         },
@@ -4664,9 +4646,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "WINRUN 205/45/17 R330 88W XL TL (2026)",
+      "name": "WINRUN 205/45/17 R330 88W XL TL CN (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 116,
+          "price": 128
+        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -4683,9 +4674,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "WINRUN 205/55/16 R330 91V TL (2026)",
+      "name": "WINRUN 205/55/16 R330 91V TL CN (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 106,
+          "price": 118
+        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -4702,9 +4702,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "WINRUN 215/45/17 R330 91W XL (2026)",
+      "name": "WINRUN 215/45/17 R330 91W XL TL CN (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 116,
+          "price": 128
+        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -8807,7 +8816,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 860,
           "price": 688
         }
@@ -9897,25 +9906,6 @@
       ]
     },
     {
-      "code": "SR15741-BLK-TE37",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7 4X100 ET35/38 BLACK -TE37",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 756,
-          "price": 488
-        }
-      ]
-    },
-    {
       "code": "SR15741-DB-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10444,25 +10434,6 @@
           "quantity": 1,
           "cost": 1000,
           "price": 888
-        }
-      ]
-    },
-    {
-      "code": "SR1741-GB-ADVGT",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 17X7.5 4X100 ET40 GLOSS BLACK - ADVAN GT",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1200,
-          "price": 988
         }
       ]
     },
@@ -18597,19 +18568,10 @@
         },
         {
           "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 100,
-          "price": 180
-        },
-        {
-          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 4,
           "cost": 100,
           "price": 180
         }
@@ -19544,7 +19506,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 1,
           "cost": 21.6,
           "price": 70
         }
@@ -19901,7 +19863,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 7.5,
           "price": 25
         }
@@ -20014,7 +19976,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 8,
           "cost": 8,
           "price": 25
         }
@@ -35664,6 +35626,25 @@
       ]
     },
     {
+      "code": "US2612183",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7JJ PCD100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US2612234",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -36561,25 +36542,6 @@
           "location": "",
           "quantity": 4,
           "cost": 62.5,
-          "price": 0
-        }
-      ]
-    },
-    {
-      "code": "US2614257",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X7 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 50,
           "price": 0
         }
       ]
@@ -48163,6 +48125,44 @@
       ]
     },
     {
+      "code": "US2621284",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US2621286",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -50824,7 +50824,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 324,
+          "quantity": 284,
           "cost": 2,
           "price": 150
         },
@@ -52663,7 +52663,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 58,
+          "quantity": 42,
           "cost": 3,
           "price": 100
         },
@@ -53711,7 +53711,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 621,
+          "quantity": 619,
           "cost": 0.65,
           "price": 7
         }
@@ -53730,7 +53730,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 230,
+          "quantity": 208,
           "cost": 1.65,
           "price": 10
         },
