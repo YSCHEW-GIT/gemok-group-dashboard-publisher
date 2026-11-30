@@ -11506,7 +11506,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:29:05.082Z"
+      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
     },
     "SR": {
       "days": {
@@ -21932,15 +21932,15 @@
           ]
         },
         "2026-11-30": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 176,
+              "netSales": 176,
+              "cost": 170,
+              "grossProfit": 6,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -21952,26 +21952,67 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 260,
+              "netSales": 260,
+              "cost": 165,
+              "grossProfit": 95,
+              "quantity": 1
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 50,
+              "netSales": 50,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 50,
+              "quantity": 3
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 85V TL (2026)",
+              "quantity": 2,
+              "sales": 176,
+              "netSales": 176,
+              "cost": 170,
+              "grossProfit": 6
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSR26110072",
+              "itemName": "KDD DRIVE SHAFT LH-LONG WIRA 1.3/1.5 (SUSA)",
+              "quantity": 1,
+              "sales": 260,
+              "netSales": 260,
+              "cost": 165,
+              "grossProfit": 95
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:29:05.082Z"
+      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
     },
     "ST": {
       "days": {
@@ -31517,7 +31558,7 @@
           ]
         },
         "2026-11-30": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -31545,11 +31586,11 @@
             },
             {
               "key": "other",
-              "sales": 60,
-              "netSales": 60,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 60,
-              "quantity": 3
+              "grossProfit": 70,
+              "quantity": 9
             }
           ],
           "items": [
@@ -31558,16 +31599,36 @@
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 20
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
-              "quantity": 2,
+              "quantity": 3,
+              "sales": 15,
+              "netSales": 15,
+              "cost": 0,
+              "grossProfit": 15
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 15,
+              "netSales": 15,
+              "cost": 0,
+              "grossProfit": 15
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
               "sales": 20,
               "netSales": 20,
               "cost": 0,
@@ -31577,7 +31638,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:29:05.082Z"
+      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
     },
     "SK": {
       "days": {
@@ -38033,15 +38094,15 @@
           ]
         },
         "2026-11-30": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 316,
+              "netSales": 316,
+              "cost": 340,
+              "grossProfit": -24,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -38061,11 +38122,11 @@
             },
             {
               "key": "other",
-              "sales": 60,
-              "netSales": 60,
-              "cost": 0,
-              "grossProfit": 60,
-              "quantity": 4
+              "sales": 180,
+              "netSales": 180,
+              "cost": 6.6,
+              "grossProfit": 173.4,
+              "quantity": 13
             }
           ],
           "items": [
@@ -38088,12 +38149,52 @@
               "netSales": 30,
               "cost": 0,
               "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 85V TL (2026)",
+              "quantity": 4,
+              "sales": 316,
+              "netSales": 316,
+              "cost": 340,
+              "grossProfit": -24
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:29:05.082Z"
+      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
     },
     "KM": {
       "days": {
@@ -38745,8 +38846,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:29:05.082Z"
+      "lastCollectedAt": "2026-11-30T03:51:11.699Z"
     }
   },
-  "updatedAt": "2026-11-30T03:29:05.082Z"
+  "updatedAt": "2026-11-30T03:51:11.699Z"
 }
