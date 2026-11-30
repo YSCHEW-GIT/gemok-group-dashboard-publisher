@@ -11406,7 +11406,7 @@
           ]
         },
         "2026-11-30": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -11426,11 +11426,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 50,
+              "netSales": 50,
+              "cost": 30,
+              "grossProfit": 20,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -11471,12 +11471,22 @@
               "netSales": 662,
               "cost": 680,
               "grossProfit": -18
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKWIPER",
+              "itemName": "BOSCH WIPER 1 SET 21/14",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 30,
+              "grossProfit": 20
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:08:03.089Z"
+      "lastCollectedAt": "2026-11-30T03:14:55.456Z"
     },
     "SR": {
       "days": {
@@ -21941,7 +21951,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:08:03.089Z"
+      "lastCollectedAt": "2026-11-30T03:14:55.456Z"
     },
     "ST": {
       "days": {
@@ -31547,7 +31557,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:08:03.089Z"
+      "lastCollectedAt": "2026-11-30T03:14:55.456Z"
     },
     "SK": {
       "days": {
@@ -38063,7 +38073,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:08:03.089Z"
+      "lastCollectedAt": "2026-11-30T03:14:55.456Z"
     },
     "KM": {
       "days": {
@@ -38715,8 +38725,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T03:08:03.089Z"
+      "lastCollectedAt": "2026-11-30T03:14:55.456Z"
     }
   },
-  "updatedAt": "2026-11-30T03:08:03.089Z"
+  "updatedAt": "2026-11-30T03:14:55.456Z"
 }
