@@ -11616,7 +11616,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T06:15:41.113Z"
+      "lastCollectedAt": "2026-11-30T06:22:04.396Z"
     },
     "SR": {
       "days": {
@@ -22042,15 +22042,15 @@
           ]
         },
         "2026-11-30": {
-          "documents": 4,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1002,
-              "netSales": 1002,
+              "sales": 1042,
+              "netSales": 1042,
               "cost": 818.8,
-              "grossProfit": 183.2,
-              "quantity": 6
+              "grossProfit": 223.2,
+              "quantity": 7
             },
             {
               "key": "sport_rim",
@@ -22062,22 +22062,32 @@
             },
             {
               "key": "foreman_item",
-              "sales": 360,
-              "netSales": 360,
-              "cost": 165,
-              "grossProfit": 195,
-              "quantity": 2
+              "sales": 480,
+              "netSales": 480,
+              "cost": 225,
+              "grossProfit": 255,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 28,
-              "netSales": 28,
+              "sales": 38,
+              "netSales": 38,
               "cost": 2.6,
-              "grossProfit": 25.4,
-              "quantity": 13
+              "grossProfit": 35.4,
+              "quantity": 14
             }
           ],
           "items": [
+            {
+              "category": "passenger_tire",
+              "itemCode": "NSR176514",
+              "itemName": "USED TAYAR 175/65/14 911",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
             {
               "category": "other",
               "itemCode": "ALGNF",
@@ -22092,11 +22102,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 7,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 10
             },
             {
               "category": "foreman_item",
@@ -22149,6 +22159,16 @@
               "grossProfit": 95
             },
             {
+              "category": "foreman_item",
+              "itemCode": "NSR26110073",
+              "itemName": "LAY DISC EXORA (SNWF)",
+              "quantity": 1,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 60,
+              "grossProfit": 60
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
@@ -22162,7 +22182,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T06:15:41.113Z"
+      "lastCollectedAt": "2026-11-30T06:22:04.396Z"
     },
     "ST": {
       "days": {
@@ -31712,35 +31732,35 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1760.73,
-              "netSales": 1760.73,
+              "sales": 1808,
+              "netSales": 1808,
               "cost": 1798,
-              "grossProfit": -37.27,
+              "grossProfit": 10,
               "quantity": 12
             },
             {
               "key": "sport_rim",
-              "sales": 572.63,
-              "netSales": 572.63,
+              "sales": 588,
+              "netSales": 588,
               "cost": 721,
-              "grossProfit": -148.37,
+              "grossProfit": -133,
               "quantity": 1
             },
             {
               "key": "foreman_item",
-              "sales": 2926.45,
-              "netSales": 2926.45,
+              "sales": 3005,
+              "netSales": 3005,
               "cost": 1522.3,
-              "grossProfit": 1404.15,
+              "grossProfit": 1482.7,
               "quantity": 20
             },
             {
               "key": "other",
-              "sales": 2004.19,
-              "netSales": 2004.19,
-              "cost": 863.8,
-              "grossProfit": 1140.39,
-              "quantity": 47
+              "sales": 2148,
+              "netSales": 2148,
+              "cost": 870.8,
+              "grossProfit": 1277.2,
+              "quantity": 49
             }
           ],
           "items": [
@@ -31749,190 +31769,190 @@
               "itemCode": "SSD2BEZA",
               "itemName": "D2 SPORT SPRING BEZZA",
               "quantity": 1,
-              "sales": 370.07,
-              "netSales": 370.07,
+              "sales": 380,
+              "netSales": 380,
               "cost": 220,
-              "grossProfit": 150.07
+              "grossProfit": 160
             },
             {
               "category": "sport_rim",
               "itemCode": "SR157041-DHB-RE30",
               "itemName": "SPORT RIM 15X7.0 4X100 ET28 DARK HYPER BRONZE (RE30)",
               "quantity": 1,
-              "sales": 572.63,
-              "netSales": 572.63,
+              "sales": 588,
+              "netSales": 588,
               "cost": 721,
-              "grossProfit": -148.37
+              "grossProfit": -133
             },
             {
               "category": "other",
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 38.95,
-              "netSales": 38.95,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 38.95
+              "grossProfit": 40
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 4,
-              "sales": 38.96,
-              "netSales": 38.96,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 38.96
+              "grossProfit": 40
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 7,
-              "sales": 175.32,
-              "netSales": 175.32,
+              "sales": 180,
+              "netSales": 180,
               "cost": 0,
-              "grossProfit": 175.32
+              "grossProfit": 180
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 16,
-              "sales": 116.86,
-              "netSales": 116.86,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 116.86
+              "grossProfit": 120
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY195515TR1",
               "itemName": "TOYO 195/55/15 85V TR1 (2026)",
               "quantity": 2,
-              "sales": 348.64,
-              "netSales": 348.64,
+              "sales": 358,
+              "netSales": 358,
               "cost": 402,
-              "grossProfit": -53.36
+              "grossProfit": -44
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPLF756514LH41",
               "itemName": "LAUFENN 175/65/14 LH41 82H (2026)",
               "quantity": 4,
-              "sales": 527.83,
-              "netSales": 527.83,
+              "sales": 542,
+              "netSales": 542,
               "cost": 440,
-              "grossProfit": 87.83
+              "grossProfit": 102
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPLS195515RS009-26",
               "itemName": "LANDSAIL 195/55/15 RS009 85V TH (2026)",
               "quantity": 2,
-              "sales": 307.74,
-              "netSales": 307.74,
+              "sales": 316,
+              "netSales": 316,
               "cost": 272,
-              "grossProfit": 35.74
+              "grossProfit": 44
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN195515GS5",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
               "quantity": 4,
-              "sales": 576.52,
-              "netSales": 576.52,
+              "sales": 592,
+              "netSales": 592,
               "cost": 684,
-              "grossProfit": -107.48
+              "grossProfit": -92
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK741024",
               "itemName": "DISC BRAKE PAD FRT",
               "quantity": 1,
-              "sales": 136.34,
-              "netSales": 136.34,
+              "sales": 140,
+              "netSales": 140,
               "cost": 40,
-              "grossProfit": 96.34
+              "grossProfit": 100
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKABSRBRGFRT",
               "itemName": "ABSR BEARING FRT",
               "quantity": 2,
-              "sales": 116.86,
-              "netSales": 116.86,
+              "sales": 120,
+              "netSales": 120,
               "cost": 80,
-              "grossProfit": 36.86
+              "grossProfit": 40
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKABSRFLH",
               "itemName": "ABSR F/LH GAS",
               "quantity": 1,
-              "sales": 258.07,
-              "netSales": 258.07,
+              "sales": 265,
+              "netSales": 265,
               "cost": 175,
-              "grossProfit": 83.07
+              "grossProfit": 90
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKABSRFRH",
               "itemName": "ABSR F/RH GAS",
               "quantity": 1,
-              "sales": 258.07,
-              "netSales": 258.07,
+              "sales": 265,
+              "netSales": 265,
               "cost": 175,
-              "grossProfit": 83.07
+              "grossProfit": 90
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKABSRLINK",
               "itemName": "ABSR LINK",
               "quantity": 2,
-              "sales": 155.82,
-              "netSales": 155.82,
+              "sales": 160,
+              "netSales": 160,
               "cost": 120,
-              "grossProfit": 35.82
+              "grossProfit": 40
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKABSRMTG",
               "itemName": "ABSR MTG FRT",
               "quantity": 2,
-              "sales": 194.77,
-              "netSales": 194.77,
+              "sales": 200,
+              "netSales": 200,
               "cost": 100,
-              "grossProfit": 94.77
+              "grossProfit": 100
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKABSRRL",
               "itemName": "ABSR REAR",
               "quantity": 2,
-              "sales": 428.5,
-              "netSales": 428.5,
+              "sales": 440,
+              "netSales": 440,
               "cost": 290,
-              "grossProfit": 138.5
+              "grossProfit": 150
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKDSLH",
               "itemName": "L.ARM ASSY LH",
               "quantity": 1,
-              "sales": 360.33,
-              "netSales": 360.33,
+              "sales": 370,
+              "netSales": 370,
               "cost": 110,
-              "grossProfit": 250.33
+              "grossProfit": 260
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKDSRH",
               "itemName": "L. ARM ASSY RH",
               "quantity": 1,
-              "sales": 360.33,
-              "netSales": 360.33,
+              "sales": 370,
+              "netSales": 370,
               "cost": 110,
-              "grossProfit": 250.33
+              "grossProfit": 260
             },
             {
               "category": "foreman_item",
@@ -31959,86 +31979,86 @@
               "itemCode": "OETL0W20Q9000",
               "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
               "quantity": 1,
-              "sales": 233.73,
-              "netSales": 233.73,
+              "sales": 240,
+              "netSales": 240,
               "cost": 118,
-              "grossProfit": 115.73
+              "grossProfit": 122
             },
             {
               "category": "foreman_item",
               "itemCode": "OEHX0W20HX8",
               "itemName": "HELIX HX8 SN 0W20 4X4L 10000 FULLY SYTHENTIC ENG OIL",
               "quantity": 1,
-              "sales": 233.73,
-              "netSales": 233.73,
+              "sales": 240,
+              "netSales": 240,
               "cost": 125,
-              "grossProfit": 108.73
+              "grossProfit": 115
             },
             {
               "category": "foreman_item",
               "itemCode": "PAOFP2D3GR",
               "itemName": "PERODUA AUTO OIL D3-SP 1L GREEN (20K)",
               "quantity": 3,
-              "sales": 189.9,
-              "netSales": 189.9,
+              "sales": 195,
+              "netSales": 195,
               "cost": 64.8,
-              "grossProfit": 125.1
+              "grossProfit": 130.2
             },
             {
               "category": "other",
               "itemCode": "MNCPRKNCL",
               "itemName": "CAMBER NUT PERODUA",
-              "quantity": 4,
-              "sales": 175.3,
-              "netSales": 175.3,
-              "cost": 14,
-              "grossProfit": 161.3
+              "quantity": 6,
+              "sales": 270,
+              "netSales": 270,
+              "cost": 21,
+              "grossProfit": 249
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 4,
-              "sales": 27.27,
-              "netSales": 27.27,
+              "sales": 28,
+              "netSales": 28,
               "cost": 2.6,
-              "grossProfit": 24.67
+              "grossProfit": 25.4
             },
             {
               "category": "other",
               "itemCode": "MRC7354",
               "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
               "quantity": 1,
-              "sales": 97.39,
-              "netSales": 97.39,
+              "sales": 100,
+              "netSales": 100,
               "cost": 12,
-              "grossProfit": 85.39
+              "grossProfit": 88
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 8,
-              "sales": 77.91,
-              "netSales": 77.91,
+              "sales": 80,
+              "netSales": 80,
               "cost": 13.2,
-              "grossProfit": 64.71
+              "grossProfit": 66.8
             },
             {
               "category": "other",
               "itemCode": "HPRCADJAXIA",
               "itemName": "HYPER RACING ADJ ABSORBER H/BODY SHIFT AXIA F/R",
               "quantity": 1,
-              "sales": 886.16,
-              "netSales": 886.16,
+              "sales": 910,
+              "netSales": 910,
               "cost": 602,
-              "grossProfit": 284.16
+              "grossProfit": 308
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T06:09:17.348Z"
+      "lastCollectedAt": "2026-11-30T06:22:04.396Z"
     },
     "SK": {
       "days": {
@@ -38664,7 +38684,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T06:15:41.113Z"
+      "lastCollectedAt": "2026-11-30T06:22:04.396Z"
     },
     "KM": {
       "days": {
@@ -39316,8 +39336,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T06:15:41.113Z"
+      "lastCollectedAt": "2026-11-30T06:22:04.396Z"
     }
   },
-  "updatedAt": "2026-11-30T06:15:41.113Z"
+  "updatedAt": "2026-11-30T06:22:04.396Z"
 }
