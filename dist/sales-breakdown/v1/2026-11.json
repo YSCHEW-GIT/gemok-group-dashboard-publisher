@@ -11406,15 +11406,15 @@
           ]
         },
         "2026-11-30": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 592,
+              "netSales": 592,
+              "cost": 680,
+              "grossProfit": -88,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -11434,18 +11434,49 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 70,
+              "netSales": 64.82,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 64.82,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 27.78,
+              "cost": 0,
+              "grossProfit": 27.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN195515GS5-26",
+              "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V CN (2026)",
+              "quantity": 4,
+              "sales": 592,
+              "netSales": 592,
+              "cost": 680,
+              "grossProfit": -88
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:02:13.274Z"
+      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
     },
     "SR": {
       "days": {
@@ -21910,7 +21941,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:02:13.274Z"
+      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
     },
     "ST": {
       "days": {
@@ -31495,7 +31526,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:02:13.274Z"
+      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
     },
     "SK": {
       "days": {
@@ -37990,7 +38021,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:02:13.274Z"
+      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
     },
     "KM": {
       "days": {
@@ -38642,8 +38673,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T02:02:13.274Z"
+      "lastCollectedAt": "2026-11-30T02:18:19.820Z"
     }
   },
-  "updatedAt": "2026-11-30T02:02:13.274Z"
+  "updatedAt": "2026-11-30T02:18:19.820Z"
 }
