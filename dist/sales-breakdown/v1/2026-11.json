@@ -11726,7 +11726,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T08:15:03.310Z"
+      "lastCollectedAt": "2026-11-30T08:22:28.408Z"
     },
     "SR": {
       "days": {
@@ -22152,7 +22152,7 @@
           ]
         },
         "2026-11-30": {
-          "documents": 12,
+          "documents": 14,
           "categories": [
             {
               "key": "passenger_tire",
@@ -22172,11 +22172,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 720,
-              "netSales": 720,
-              "cost": 352.5,
-              "grossProfit": 367.5,
-              "quantity": 5
+              "sales": 960,
+              "netSales": 960,
+              "cost": 460,
+              "grossProfit": 500,
+              "quantity": 8
             },
             {
               "key": "other",
@@ -22242,11 +22242,11 @@
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
-              "quantity": 1,
-              "sales": 100,
-              "netSales": 100,
+              "quantity": 2,
+              "sales": 160,
+              "netSales": 160,
               "cost": 0,
-              "grossProfit": 100
+              "grossProfit": 160
             },
             {
               "category": "passenger_tire",
@@ -22320,6 +22320,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "POFFLPRO",
+              "itemName": "OIL FILTER PROTON PC121102",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OETL0W20Q9000",
               "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
               "quantity": 1,
@@ -22327,6 +22337,16 @@
               "netSales": 240,
               "cost": 118,
               "grossProfit": 122
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 100,
+              "grossProfit": 80
             },
             {
               "category": "foreman_item",
@@ -22392,7 +22412,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T08:15:03.310Z"
+      "lastCollectedAt": "2026-11-30T08:22:28.408Z"
     },
     "ST": {
       "days": {
@@ -31938,7 +31958,7 @@
           ]
         },
         "2026-11-30": {
-          "documents": 13,
+          "documents": 14,
           "categories": [
             {
               "key": "passenger_tire",
@@ -31966,11 +31986,11 @@
             },
             {
               "key": "other",
-              "sales": 2348,
-              "netSales": 2348,
-              "cost": 908,
-              "grossProfit": 1440,
-              "quantity": 66
+              "sales": 2428,
+              "netSales": 2428,
+              "cost": 958,
+              "grossProfit": 1470,
+              "quantity": 69
             }
           ],
           "items": [
@@ -32038,11 +32058,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 8,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 9,
+              "sales": 150,
+              "netSales": 150,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 150
             },
             {
               "category": "other",
@@ -32053,6 +32073,16 @@
               "netSales": 80,
               "cost": 0,
               "grossProfit": 80
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "Adjust Camber",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 50,
+              "grossProfit": 0
             },
             {
               "category": "passenger_tire",
@@ -32338,7 +32368,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T08:15:03.310Z"
+      "lastCollectedAt": "2026-11-30T08:22:28.408Z"
     },
     "SK": {
       "days": {
@@ -38794,14 +38824,14 @@
           ]
         },
         "2026-11-30": {
-          "documents": 11,
+          "documents": 12,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2182.14,
-              "netSales": 2182.14,
+              "sales": 2210,
+              "netSales": 2210,
               "cost": 1930,
-              "grossProfit": 252.14,
+              "grossProfit": 280,
               "quantity": 17
             },
             {
@@ -38814,18 +38844,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 543.07,
-              "netSales": 543.07,
+              "sales": 550,
+              "netSales": 550,
               "cost": 236,
-              "grossProfit": 307.07,
+              "grossProfit": 314,
               "quantity": 4
             },
             {
               "key": "other",
-              "sales": 408.79,
-              "netSales": 408.79,
+              "sales": 414,
+              "netSales": 414,
               "cost": 16.4,
-              "grossProfit": 392.39,
+              "grossProfit": 397.6,
               "quantity": 50
             }
           ],
@@ -38835,50 +38865,50 @@
               "itemCode": "NSK195515",
               "itemName": "USED TAYAR 195/55/15 911",
               "quantity": 1,
-              "sales": 69.12,
-              "netSales": 69.12,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 69.12
+              "grossProfit": 70
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 4,
-              "sales": 39.49,
-              "netSales": 39.49,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 39.49
+              "grossProfit": 40
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 6,
-              "sales": 29.62,
-              "netSales": 29.62,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 29.62
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "ADJCHM",
               "itemName": "Adjust Camber",
               "quantity": 6,
-              "sales": 148.11,
-              "netSales": 148.11,
+              "sales": 150,
+              "netSales": 150,
               "cost": 0,
-              "grossProfit": 148.11
+              "grossProfit": 150
             },
             {
               "category": "other",
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 2,
-              "sales": 39.5,
-              "netSales": 39.5,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 39.5
+              "grossProfit": 40
             },
             {
               "category": "other",
@@ -38895,96 +38925,96 @@
               "itemCode": "TPZT185515VD-26",
               "itemName": "ZETA 185/55/15 VERDANT 82V TL (2026)",
               "quantity": 4,
-              "sales": 588.48,
-              "netSales": 588.48,
+              "sales": 596,
+              "netSales": 596,
               "cost": 512,
-              "grossProfit": 76.48
+              "grossProfit": 84
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPZT176514VD",
               "itemName": "ZETA 175/65/14 VERDANT 84T TL (2026)",
               "quantity": 2,
-              "sales": 254.75,
-              "netSales": 254.75,
+              "sales": 258,
+              "netSales": 258,
               "cost": 216,
-              "grossProfit": 38.75
+              "grossProfit": 42
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 85V TL (2026)",
               "quantity": 6,
-              "sales": 606.26,
-              "netSales": 606.26,
+              "sales": 614,
+              "netSales": 614,
               "cost": 510,
-              "grossProfit": 96.26
+              "grossProfit": 104
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515ALTGC5-26",
               "itemName": "GENERAL 185/55/15 ALTIMAX GS5 85V (2026)",
               "quantity": 4,
-              "sales": 663.53,
-              "netSales": 663.53,
+              "sales": 672,
+              "netSales": 672,
               "cost": 692,
-              "grossProfit": -28.47
+              "grossProfit": -20
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPDMWJFRT",
               "itemName": "BRAKE PAD BLUE DIAMOND WAJA ALZA FRT CD6090",
               "quantity": 1,
-              "sales": 98.74,
-              "netSales": 98.74,
+              "sales": 100,
+              "netSales": 100,
               "cost": 48,
-              "grossProfit": 50.74
+              "grossProfit": 52
             },
             {
               "category": "foreman_item",
               "itemCode": "OBFSRD4",
               "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
               "quantity": 1,
-              "sales": 88.87,
-              "netSales": 88.87,
+              "sales": 90,
+              "netSales": 90,
               "cost": 28,
-              "grossProfit": 60.87
+              "grossProfit": 62
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK26110054",
               "itemName": "DISC ROTOR TRW WAJA",
               "quantity": 2,
-              "sales": 355.46,
-              "netSales": 355.46,
+              "sales": 360,
+              "netSales": 360,
               "cost": 160,
-              "grossProfit": 195.46
+              "grossProfit": 200
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 8,
-              "sales": 73.07,
-              "netSales": 73.07,
+              "sales": 74,
+              "netSales": 74,
               "cost": 13.2,
-              "grossProfit": 59.87
+              "grossProfit": 60.8
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 8,
-              "sales": 79,
-              "netSales": 79,
+              "sales": 80,
+              "netSales": 80,
               "cost": 3.2,
-              "grossProfit": 75.8
+              "grossProfit": 76.8
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T08:15:03.310Z"
+      "lastCollectedAt": "2026-11-30T08:22:28.408Z"
     },
     "KM": {
       "days": {
@@ -39636,8 +39666,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T08:15:03.310Z"
+      "lastCollectedAt": "2026-11-30T08:22:28.408Z"
     }
   },
-  "updatedAt": "2026-11-30T08:15:03.310Z"
+  "updatedAt": "2026-11-30T08:22:28.408Z"
 }
