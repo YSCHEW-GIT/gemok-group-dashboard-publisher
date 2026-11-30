@@ -11536,7 +11536,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T04:35:57.778Z"
+      "lastCollectedAt": "2026-11-30T04:42:22.691Z"
     },
     "SR": {
       "days": {
@@ -21962,7 +21962,7 @@
           ]
         },
         "2026-11-30": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -21982,11 +21982,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 260,
-              "netSales": 260,
+              "sales": 360,
+              "netSales": 360,
               "cost": 165,
-              "grossProfit": 95,
-              "quantity": 1
+              "grossProfit": 195,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -22017,6 +22017,16 @@
               "netSales": 40,
               "cost": 0,
               "grossProfit": 40
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 0,
+              "grossProfit": 100
             },
             {
               "category": "passenger_tire",
@@ -22072,7 +22082,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T04:35:57.778Z"
+      "lastCollectedAt": "2026-11-30T04:42:22.691Z"
     },
     "ST": {
       "days": {
@@ -31638,67 +31648,107 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 49.03,
+              "netSales": 49.03,
+              "cost": 125.5,
+              "grossProfit": -76.47,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 190,
-              "netSales": 190,
-              "cost": 0,
-              "grossProfit": 190,
-              "quantity": 12
+              "sales": 140.97,
+              "netSales": 140.97,
+              "cost": 227,
+              "grossProfit": -86.03,
+              "quantity": 16
             }
           ],
           "items": [
             {
               "category": "other",
+              "itemCode": "SSD2BEZA",
+              "itemName": "D2 SPORT SPRING BEZZA",
+              "quantity": 1,
+              "sales": 77.63,
+              "netSales": 77.63,
+              "cost": 220,
+              "grossProfit": -142.37
+            },
+            {
+              "category": "other",
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 8.17,
+              "netSales": 8.17,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 8.17
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 3,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 6.13,
+              "netSales": 6.13,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 6.13
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 3,
+              "sales": 18.39,
+              "netSales": 18.39,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 18.39
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 12.26,
+              "netSales": 12.26,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 12.26
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFTYTE2",
+              "itemName": "OIL FILTER YZZE2 TOYOTA AE101",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL0W20Q9000",
+              "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
+              "quantity": 1,
+              "sales": 49.03,
+              "netSales": 49.03,
+              "cost": 118,
+              "grossProfit": -68.97
+            },
+            {
+              "category": "other",
+              "itemCode": "MNCPRKNCL",
+              "itemName": "CAMBER NUT PERODUA",
+              "quantity": 2,
+              "sales": 18.39,
+              "netSales": 18.39,
+              "cost": 7,
+              "grossProfit": 11.39
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T04:35:57.778Z"
+      "lastCollectedAt": "2026-11-30T04:42:22.691Z"
     },
     "SK": {
       "days": {
@@ -38174,11 +38224,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 190,
+              "netSales": 190,
+              "cost": 76,
+              "grossProfit": 114,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -38251,6 +38301,26 @@
               "grossProfit": -24
             },
             {
+              "category": "foreman_item",
+              "itemCode": "PBPDMWJFRT",
+              "itemName": "BRAKE PAD BLUE DIAMOND WAJA ALZA FRT CD6090",
+              "quantity": 1,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 48,
+              "grossProfit": 52
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 28,
+              "grossProfit": 62
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
@@ -38274,7 +38344,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T04:35:57.778Z"
+      "lastCollectedAt": "2026-11-30T04:42:22.691Z"
     },
     "KM": {
       "days": {
@@ -38926,8 +38996,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T04:35:57.778Z"
+      "lastCollectedAt": "2026-11-30T04:42:22.691Z"
     }
   },
-  "updatedAt": "2026-11-30T04:35:57.778Z"
+  "updatedAt": "2026-11-30T04:42:22.691Z"
 }
