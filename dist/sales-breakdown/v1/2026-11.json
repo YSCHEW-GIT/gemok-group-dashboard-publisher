@@ -11586,7 +11586,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T05:08:37.708Z"
+      "lastCollectedAt": "2026-11-30T05:14:59.920Z"
     },
     "SR": {
       "days": {
@@ -22132,7 +22132,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T05:08:37.708Z"
+      "lastCollectedAt": "2026-11-30T05:14:59.920Z"
     },
     "ST": {
       "days": {
@@ -31678,23 +31678,23 @@
           ]
         },
         "2026-11-30": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 472,
-              "netSales": 472,
-              "cost": 440,
-              "grossProfit": 32,
-              "quantity": 4
+              "sales": 788,
+              "netSales": 788,
+              "cost": 712,
+              "grossProfit": 76,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 588,
+              "netSales": 588,
+              "cost": 721,
+              "grossProfit": -133,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -31706,11 +31706,11 @@
             },
             {
               "key": "other",
-              "sales": 748,
-              "netSales": 748,
-              "cost": 229.6,
-              "grossProfit": 518.4,
-              "quantity": 23
+              "sales": 958,
+              "netSales": 958,
+              "cost": 248.2,
+              "grossProfit": 709.8,
+              "quantity": 33
             }
           ],
           "items": [
@@ -31723,6 +31723,16 @@
               "netSales": 380,
               "cost": 220,
               "grossProfit": 160
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "SR157041-DHB-RE30",
+              "itemName": "SPORT RIM 15X7.0 4X100 ET28 DARK HYPER BRONZE (RE30)",
+              "quantity": 1,
+              "sales": 588,
+              "netSales": 588,
+              "cost": 721,
+              "grossProfit": -133
             },
             {
               "category": "other",
@@ -31748,21 +31758,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 90,
-              "netSales": 90,
+              "quantity": 4,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 120
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 8,
-              "sales": 80,
-              "netSales": 80,
+              "quantity": 12,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 120
             },
             {
               "category": "passenger_tire",
@@ -31773,6 +31783,16 @@
               "netSales": 472,
               "cost": 440,
               "grossProfit": 32
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPLS195515RS009-26",
+              "itemName": "LANDSAIL 195/55/15 RS009 85V TH (2026)",
+              "quantity": 2,
+              "sales": 316,
+              "netSales": 316,
+              "cost": 272,
+              "grossProfit": 44
             },
             {
               "category": "foreman_item",
@@ -31833,12 +31853,32 @@
               "netSales": 28,
               "cost": 2.6,
               "grossProfit": 25.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 1,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 12,
+              "grossProfit": 88
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T05:08:37.708Z"
+      "lastCollectedAt": "2026-11-30T05:14:59.920Z"
     },
     "SK": {
       "days": {
@@ -38434,7 +38474,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T05:08:37.708Z"
+      "lastCollectedAt": "2026-11-30T05:14:59.920Z"
     },
     "KM": {
       "days": {
@@ -39086,8 +39126,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-14T03:11:23.688Z",
-      "lastCollectedAt": "2026-11-30T05:08:37.708Z"
+      "lastCollectedAt": "2026-11-30T05:14:59.920Z"
     }
   },
-  "updatedAt": "2026-11-30T05:08:37.708Z"
+  "updatedAt": "2026-11-30T05:14:59.920Z"
 }
