@@ -33,11 +33,11 @@
             },
             {
               "key": "other",
-              "sales": 354,
-              "netSales": 334.02,
+              "sales": 404,
+              "netSales": 380.32,
               "cost": 15.95,
-              "grossProfit": 318.07,
-              "quantity": 21
+              "grossProfit": 364.37,
+              "quantity": 23
             }
           ],
           "items": [
@@ -70,6 +70,16 @@
               "netSales": 83.34,
               "cost": 0,
               "grossProfit": 83.34
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 46.3,
+              "cost": 0,
+              "grossProfit": 46.3
             },
             {
               "category": "passenger_tire",
@@ -145,7 +155,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:35:36.481Z"
+      "lastCollectedAt": "2026-12-01T03:58:10.676Z"
     },
     "SR": {
       "days": {
@@ -295,7 +305,7 @@
     "ST": {
       "days": {
         "2026-12-01": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -317,9 +327,9 @@
               "key": "foreman_item",
               "sales": 0,
               "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "cost": 316,
+              "grossProfit": -316,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -372,6 +382,16 @@
               "grossProfit": 78
             },
             {
+              "category": "foreman_item",
+              "itemCode": "OEHX10W40Q7000",
+              "itemName": "HELIX HX7 4X4L 10W40 7000 SEMI SYTHENTIC ENG OIL",
+              "quantity": 2,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 316,
+              "grossProfit": -316
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
@@ -385,12 +405,12 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:35:36.481Z"
+      "lastCollectedAt": "2026-12-01T03:58:10.676Z"
     },
     "SK": {
       "days": {
         "2026-12-01": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -410,11 +430,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 240,
+              "netSales": 240,
+              "cost": 119.5,
+              "grossProfit": 120.5,
+              "quantity": 3
             },
             {
               "key": "other",
@@ -447,6 +467,26 @@
               "grossProfit": 0
             },
             {
+              "category": "foreman_item",
+              "itemCode": "POFTYTD2",
+              "itemName": "TOYOTA OIL FILTER YZZD2",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 8.5,
+              "grossProfit": -8.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 190,
+              "netSales": 190,
+              "cost": 111,
+              "grossProfit": 79
+            },
+            {
               "category": "other",
               "itemCode": "TPGN176514ALTGC5-26",
               "itemName": "GENERAL 175/65/14 ALTIMAX GC5 82H TL(2026)",
@@ -455,6 +495,16 @@
               "netSales": 326,
               "cost": 334,
               "grossProfit": -8
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSK26120001",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL 1LT",
+              "quantity": 1,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 0,
+              "grossProfit": 50
             },
             {
               "category": "other",
@@ -470,7 +520,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:29:12.715Z"
+      "lastCollectedAt": "2026-12-01T03:58:10.676Z"
     },
     "KM": {
       "days": {
@@ -514,8 +564,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:35:36.481Z"
+      "lastCollectedAt": "2026-12-01T03:58:10.676Z"
     }
   },
-  "updatedAt": "2026-12-01T03:35:36.481Z"
+  "updatedAt": "2026-12-01T03:58:10.676Z"
 }
