@@ -165,7 +165,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:23:49.369Z"
+      "lastCollectedAt": "2026-12-01T04:30:15.686Z"
     },
     "SR": {
       "days": {
@@ -174,10 +174,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 822,
-              "netSales": 822,
+              "sales": 802.23,
+              "netSales": 802.23,
               "cost": 849,
-              "grossProfit": -27,
+              "grossProfit": -46.77,
               "quantity": 5
             },
             {
@@ -190,18 +190,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 305,
-              "netSales": 305,
+              "sales": 326.95,
+              "netSales": 326.95,
               "cost": 169.5,
-              "grossProfit": 135.5,
-              "quantity": 4
+              "grossProfit": 157.45,
+              "quantity": 5
             },
             {
               "key": "other",
-              "sales": 90,
-              "netSales": 90,
+              "sales": 87.82,
+              "netSales": 87.82,
               "cost": 32,
-              "grossProfit": 58,
+              "grossProfit": 55.82,
               "quantity": 7
             }
           ],
@@ -231,50 +231,60 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 9.76,
+              "netSales": 9.76,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 9.76
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 29.28,
+              "netSales": 29.28,
+              "cost": 0,
+              "grossProfit": 29.28
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN195515GS5",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
               "quantity": 4,
-              "sales": 622,
-              "netSales": 622,
+              "sales": 607.04,
+              "netSales": 607.04,
               "cost": 684,
-              "grossProfit": -62
+              "grossProfit": -76.96
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPAT205516XS86-26",
               "itemName": "ATLANDER 205/55/16 XSPORT-86 BSW 91W (2026)",
               "quantity": 1,
-              "sales": 200,
-              "netSales": 200,
+              "sales": 195.19,
+              "netSales": 195.19,
               "cost": 165,
-              "grossProfit": 35
+              "grossProfit": 30.19
             },
             {
               "category": "foreman_item",
               "itemCode": "PAFHDCTT9A",
               "itemName": "AIR FILTER HONDA CITY 13-19 T9A JAZZ T5A BRV HRV 17220-55A-Z01",
               "quantity": 1,
-              "sales": 35,
-              "netSales": 35,
+              "sales": 34.16,
+              "netSales": 34.16,
               "cost": 28,
-              "grossProfit": 7
+              "grossProfit": 6.16
             },
             {
               "category": "foreman_item",
               "itemCode": "PAFCBHD002",
               "itemName": "CABIN AIR COND FILTER CITY T9A JAZZ GE8/GK5 HRV TMO T5A TAO TFO CRZ BRV CIVIC TC TEA CFH002",
               "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 29.28,
+              "netSales": 29.28,
               "cost": 15,
-              "grossProfit": 15
+              "grossProfit": 14.28
             },
             {
               "category": "foreman_item",
@@ -291,26 +301,26 @@
               "itemCode": "OETL0W20Q9000",
               "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
               "quantity": 1,
-              "sales": 240,
-              "netSales": 240,
+              "sales": 234.23,
+              "netSales": 234.23,
               "cost": 118,
-              "grossProfit": 122
+              "grossProfit": 116.23
             },
             {
               "category": "other",
               "itemCode": "MNRYSN15S",
               "itemName": "RAYS RACING STEEL N 103G NUT 1.50 20' SHORT",
               "quantity": 1,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 78.06,
+              "netSales": 78.06,
               "cost": 32,
-              "grossProfit": 48
+              "grossProfit": 46.06
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:23:49.369Z"
+      "lastCollectedAt": "2026-12-01T04:30:15.686Z"
     },
     "ST": {
       "days": {
@@ -425,7 +435,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:23:49.369Z"
+      "lastCollectedAt": "2026-12-01T04:30:15.686Z"
     },
     "SK": {
       "days": {
@@ -607,5 +617,5 @@
       "lastCollectedAt": "2026-12-01T04:23:49.369Z"
     }
   },
-  "updatedAt": "2026-12-01T04:23:49.369Z"
+  "updatedAt": "2026-12-01T04:30:15.686Z"
 }
