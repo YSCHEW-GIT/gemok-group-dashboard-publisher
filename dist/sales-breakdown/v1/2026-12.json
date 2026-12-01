@@ -5,7 +5,7 @@
     "SI": {
       "days": {
         "2026-12-01": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -25,11 +25,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 380,
+              "netSales": 380,
+              "cost": 110,
+              "grossProfit": 270,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -50,6 +50,26 @@
               "netSales": 340,
               "cost": 289.75,
               "grossProfit": 50.25
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKABSLINK",
+              "itemName": "BESTA ABS LINK FRT BEZZA L/R",
+              "quantity": 2,
+              "sales": 220,
+              "netSales": 220,
+              "cost": 70,
+              "grossProfit": 150
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKBUSHSTAB",
+              "itemName": "ORG BUSH STAB FRT BEZZA",
+              "quantity": 2,
+              "sales": 160,
+              "netSales": 160,
+              "cost": 40,
+              "grossProfit": 120
             },
             {
               "category": "other",
@@ -75,7 +95,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:09:56.425Z"
+      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
     },
     "SR": {
       "days": {
@@ -210,7 +230,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:09:56.425Z"
+      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
     },
     "ST": {
       "days": {
@@ -295,7 +315,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:09:56.425Z"
+      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
     },
     "SK": {
       "days": {
@@ -380,7 +400,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:09:56.425Z"
+      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
     },
     "KM": {
       "days": {
@@ -424,8 +444,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:09:56.425Z"
+      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
     }
   },
-  "updatedAt": "2026-12-01T03:09:56.425Z"
+  "updatedAt": "2026-12-01T03:16:24.639Z"
 }
