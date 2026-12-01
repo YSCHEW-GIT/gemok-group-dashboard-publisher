@@ -9,11 +9,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1438,
-              "netSales": 1438,
-              "cost": 1333.75,
-              "grossProfit": 104.25,
-              "quantity": 7
+              "sales": 1798,
+              "netSales": 1798,
+              "cost": 1663.75,
+              "grossProfit": 134.25,
+              "quantity": 9
             },
             {
               "key": "sport_rim",
@@ -33,11 +33,11 @@
             },
             {
               "key": "other",
-              "sales": 684,
-              "netSales": 645.52,
-              "cost": 29.15,
-              "grossProfit": 616.37,
-              "quantity": 54
+              "sales": 794,
+              "netSales": 755.52,
+              "cost": 39.45,
+              "grossProfit": 716.07,
+              "quantity": 58
             }
           ],
           "items": [
@@ -152,6 +152,16 @@
               "grossProfit": -6
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPAT205516XS86-26",
+              "itemName": "ATLANDER 205/55/16 XSPORT-86 BSW 91W (2026)",
+              "quantity": 2,
+              "sales": 360,
+              "netSales": 360,
+              "cost": 330,
+              "grossProfit": 30
+            },
+            {
               "category": "foreman_item",
               "itemCode": "NSKABSLINK",
               "itemName": "BESTA ABS LINK FRT BEZZA L/R",
@@ -185,11 +195,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 9,
-              "sales": 80,
-              "netSales": 80,
-              "cost": 14.85,
-              "grossProfit": 65.15
+              "quantity": 11,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 18.15,
+              "grossProfit": 81.85
             },
             {
               "category": "other",
@@ -200,12 +210,22 @@
               "netSales": 14,
               "cost": 1.3,
               "grossProfit": 12.7
+            },
+            {
+              "category": "other",
+              "itemCode": "MNC019",
+              "itemName": "CAMBER NUT PERODUA/PROTON",
+              "quantity": 2,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 7,
+              "grossProfit": 83
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T05:55:51.101Z"
+      "lastCollectedAt": "2026-12-01T06:02:16.384Z"
     },
     "SR": {
       "days": {
@@ -410,7 +430,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T05:55:51.101Z"
+      "lastCollectedAt": "2026-12-01T06:02:16.384Z"
     },
     "ST": {
       "days": {
@@ -435,11 +455,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 339,
-              "grossProfit": -339,
-              "quantity": 3
+              "sales": 130,
+              "netSales": 130,
+              "cost": 379,
+              "grossProfit": -249,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -513,6 +533,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "MNRWRY150SVRSHORT",
+              "itemName": "RAYS RACING STEEL NUT 1.50MM SILVER",
+              "quantity": 1,
+              "sales": 130,
+              "netSales": 130,
+              "cost": 40,
+              "grossProfit": 90
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OEHX10W40Q7000",
               "itemName": "HELIX HX7 4X4L 10W40 7000 SEMI SYTHENTIC ENG OIL",
               "quantity": 2,
@@ -545,7 +575,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T05:55:51.101Z"
+      "lastCollectedAt": "2026-12-01T06:02:16.384Z"
     },
     "SK": {
       "days": {
@@ -700,7 +730,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T05:55:51.101Z"
+      "lastCollectedAt": "2026-12-01T06:02:16.384Z"
     },
     "KM": {
       "days": {
@@ -744,8 +774,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T05:55:51.101Z"
+      "lastCollectedAt": "2026-12-01T06:02:16.384Z"
     }
   },
-  "updatedAt": "2026-12-01T05:55:51.101Z"
+  "updatedAt": "2026-12-01T06:02:16.384Z"
 }
