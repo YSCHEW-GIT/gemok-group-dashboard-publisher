@@ -35,9 +35,9 @@
               "key": "other",
               "sales": 70,
               "netSales": 70,
-              "cost": 13,
-              "grossProfit": 57,
-              "quantity": 2
+              "cost": 14.65,
+              "grossProfit": 55.35,
+              "quantity": 3
             }
           ],
           "items": [
@@ -60,25 +60,35 @@
               "netSales": 70,
               "cost": 13,
               "grossProfit": 57
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 1.65,
+              "grossProfit": -1.65
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:14:06.645Z"
+      "lastCollectedAt": "2026-12-01T02:21:03.772Z"
     },
     "SR": {
       "days": {
         "2026-12-01": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 552,
+              "netSales": 552,
+              "cost": 684,
+              "grossProfit": -132,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -98,18 +108,49 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 70,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN195515GS5",
+              "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
+              "quantity": 4,
+              "sales": 552,
+              "netSales": 552,
+              "cost": 684,
+              "grossProfit": -132
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:07:14.577Z"
+      "lastCollectedAt": "2026-12-01T02:21:03.772Z"
     },
     "ST": {
       "days": {
@@ -118,10 +159,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 364,
-              "netSales": 364,
+              "sales": 352,
+              "netSales": 352,
               "cost": 344,
-              "grossProfit": 20,
+              "grossProfit": 8,
               "quantity": 4
             },
             {
@@ -175,10 +216,10 @@
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 364,
-              "netSales": 364,
+              "sales": 352,
+              "netSales": 352,
               "cost": 344,
-              "grossProfit": 20
+              "grossProfit": 8
             },
             {
               "category": "other",
@@ -194,7 +235,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:14:06.645Z"
+      "lastCollectedAt": "2026-12-01T02:21:03.772Z"
     },
     "SK": {
       "days": {
@@ -238,7 +279,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:14:06.645Z"
+      "lastCollectedAt": "2026-12-01T02:21:03.772Z"
     },
     "KM": {
       "days": {
@@ -282,8 +323,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:14:06.645Z"
+      "lastCollectedAt": "2026-12-01T02:21:03.772Z"
     }
   },
-  "updatedAt": "2026-12-01T02:14:06.645Z"
+  "updatedAt": "2026-12-01T02:21:03.772Z"
 }
