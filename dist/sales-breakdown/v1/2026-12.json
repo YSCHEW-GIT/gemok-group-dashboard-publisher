@@ -165,7 +165,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
+      "lastCollectedAt": "2026-12-01T04:23:49.369Z"
     },
     "SR": {
       "days": {
@@ -310,19 +310,19 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
+      "lastCollectedAt": "2026-12-01T04:23:49.369Z"
     },
     "ST": {
       "days": {
         "2026-12-01": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 396.78,
-              "netSales": 396.78,
+              "sales": 422,
+              "netSales": 422,
               "cost": 344,
-              "grossProfit": 52.78,
+              "grossProfit": 78,
               "quantity": 4
             },
             {
@@ -337,16 +337,16 @@
               "key": "foreman_item",
               "sales": 0,
               "netSales": 0,
-              "cost": 316,
-              "grossProfit": -316,
-              "quantity": 2
+              "cost": 339,
+              "grossProfit": -339,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 75.22,
-              "netSales": 75.22,
+              "sales": 80,
+              "netSales": 80,
               "cost": 6.6,
-              "grossProfit": 68.62,
+              "grossProfit": 73.4,
               "quantity": 11
             }
           ],
@@ -356,10 +356,10 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 28.21,
-              "netSales": 28.21,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 28.21
+              "grossProfit": 30
             },
             {
               "category": "other",
@@ -376,20 +376,30 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 9.4,
-              "netSales": 9.4,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 9.4
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 396.78,
-              "netSales": 396.78,
+              "sales": 422,
+              "netSales": 422,
               "cost": 344,
-              "grossProfit": 52.78
+              "grossProfit": 78
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKBYPASSHOSE",
+              "itemName": "BY PASS HOSE",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 23,
+              "grossProfit": -23
             },
             {
               "category": "foreman_item",
@@ -406,16 +416,16 @@
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 4,
-              "sales": 37.61,
-              "netSales": 37.61,
+              "sales": 40,
+              "netSales": 40,
               "cost": 6.6,
-              "grossProfit": 31.01
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
+      "lastCollectedAt": "2026-12-01T04:23:49.369Z"
     },
     "SK": {
       "days": {
@@ -550,7 +560,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
+      "lastCollectedAt": "2026-12-01T04:23:49.369Z"
     },
     "KM": {
       "days": {
@@ -594,8 +604,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
+      "lastCollectedAt": "2026-12-01T04:23:49.369Z"
     }
   },
-  "updatedAt": "2026-12-01T04:17:24.627Z"
+  "updatedAt": "2026-12-01T04:23:49.369Z"
 }
