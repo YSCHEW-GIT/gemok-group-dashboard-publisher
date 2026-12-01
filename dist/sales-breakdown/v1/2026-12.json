@@ -65,7 +65,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:07:14.577Z"
+      "lastCollectedAt": "2026-12-01T02:14:06.645Z"
     },
     "SR": {
       "days": {
@@ -114,15 +114,15 @@
     "ST": {
       "days": {
         "2026-12-01": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 364,
+              "netSales": 364,
+              "cost": 344,
+              "grossProfit": 20,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -142,18 +142,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 110,
+              "netSales": 110,
+              "cost": 6.6,
+              "grossProfit": 103.4,
+              "quantity": 9
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 364,
+              "netSales": 364,
+              "cost": 344,
+              "grossProfit": 20
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:07:14.577Z"
+      "lastCollectedAt": "2026-12-01T02:14:06.645Z"
     },
     "SK": {
       "days": {
@@ -197,7 +238,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:07:14.577Z"
+      "lastCollectedAt": "2026-12-01T02:14:06.645Z"
     },
     "KM": {
       "days": {
@@ -241,8 +282,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:07:14.577Z"
+      "lastCollectedAt": "2026-12-01T02:14:06.645Z"
     }
   },
-  "updatedAt": "2026-12-01T02:07:14.577Z"
+  "updatedAt": "2026-12-01T02:14:06.645Z"
 }
