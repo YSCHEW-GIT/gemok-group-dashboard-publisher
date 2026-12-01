@@ -165,7 +165,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:04:34.532Z"
+      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
     },
     "SR": {
       "days": {
@@ -310,7 +310,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:04:34.532Z"
+      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
     },
     "ST": {
       "days": {
@@ -415,20 +415,20 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:04:34.532Z"
+      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
     },
     "SK": {
       "days": {
         "2026-12-01": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 90,
+              "quantity": 1
             },
             {
               "key": "sport_rim",
@@ -456,6 +456,16 @@
             }
           ],
           "items": [
+            {
+              "category": "passenger_tire",
+              "itemCode": "NSK176514",
+              "itemName": "USED TAYAR 175/65/14",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 0,
+              "grossProfit": 90
+            },
             {
               "category": "other",
               "itemCode": "ALGNF",
@@ -530,7 +540,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:04:34.532Z"
+      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
     },
     "KM": {
       "days": {
@@ -574,8 +584,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:04:34.532Z"
+      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
     }
   },
-  "updatedAt": "2026-12-01T04:04:34.532Z"
+  "updatedAt": "2026-12-01T04:10:58.717Z"
 }
