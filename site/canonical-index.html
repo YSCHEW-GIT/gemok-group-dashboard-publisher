@@ -205,6 +205,7 @@
     .roadmap-inline-detail.no-photo { grid-template-columns:1fr; }
     .roadmap-inline-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
     .roadmap-inline-gallery.is-single { grid-template-columns:1fr; }
+    .roadmap-video { grid-column:1 / -1; display:block; width:100%; max-height:320px; border:1px solid rgba(159,192,238,.2); border-radius:12px; background:#0b1322; }
     .roadmap-inline-gallery > span { grid-column:1 / -1; margin-top:2px; color:var(--muted); font-size:9px; font-weight:700; letter-spacing:.06em; }
     .roadmap-photo { display:block; min-width:0; padding:0; border:0; border-radius:12px; outline:0; background:transparent; cursor:zoom-in; }
     .roadmap-photo img { display:block; width:100%; aspect-ratio:4 / 3; object-fit:cover; border:1px solid rgba(159,192,238,.2); border-radius:12px; background:#fff; filter:saturate(.92) contrast(1.03); transition:transform .18s ease,box-shadow .18s ease; }
@@ -698,7 +699,10 @@
         { src:'assets/history-g-tayar-front.jpg', alt:'G TAYAR SDN BHD storefront' },
         { src:'assets/history-g-tayar-side.jpg', alt:'G TAYAR SDN BHD workshop entrance' }
       ] },
-      { year:'2026', phase:'NEXT STAGE', name:'BAGUS TAYAR SDN BHD', tags:['NEW COMPANY'], mark:'26', tone:'company', current:true }
+      { year:'2026', phase:'NEXT STAGE', name:'BAGUS TAYAR SDN BHD', tags:['NEW COMPANY'], mark:'26', tone:'company', current:true, photos:[
+        { src:'assets/history-bagus-tayar-exterior.jpg', alt:'BAGUS TAYAR SDN BHD building exterior' },
+        { src:'assets/history-bagus-tayar-front.jpg', alt:'BAGUS TAYAR SDN BHD service bays and storefront' }
+      ], video:{ src:'assets/history-bagus-tayar.mp4', poster:'assets/history-bagus-tayar-front.jpg' } }
     ];
     const overviewCompanies = [
       { name:'CHEW TAYAR SDN BHD', tags:['SI'] },
@@ -1894,7 +1898,8 @@
       const copy = overviewCopy[language];
       const steps = overviewMilestones.map((milestone, index) => {
         const classes = ['roadmap-step', `tone-${milestone.tone}`, milestone.current ? 'is-current' : ''].filter(Boolean).join(' ');
-        const gallery = milestone.photos?.length ? `<div class="roadmap-inline-gallery${milestone.photos.length === 1 ? ' is-single' : ''}">${milestone.photos.map((photo) => `<button class="roadmap-photo" type="button" aria-expanded="false" aria-label="${escapeHtml(photo.alt)} · ${escapeHtml(copy.photoArchive)}"><img src="${escapeHtml(photo.src)}" alt="${escapeHtml(photo.alt)}" loading="lazy"></button>`).join('')}<span>${escapeHtml(milestone.photoLabel || milestone.name)} · ${escapeHtml(copy.photoArchive)}</span></div>` : '';
+        const video = milestone.video ? `<video class="roadmap-video" controls playsinline preload="none" aria-label="${escapeHtml(milestone.name)}" poster="${escapeHtml(milestone.video.poster)}" src="${escapeHtml(milestone.video.src)}"></video>` : '';
+        const gallery = milestone.photos?.length ? `<div class="roadmap-inline-gallery${milestone.photos.length === 1 ? ' is-single' : ''}">${milestone.photos.map((photo) => `<button class="roadmap-photo" type="button" aria-expanded="false" aria-label="${escapeHtml(photo.alt)} · ${escapeHtml(copy.photoArchive)}"><img src="${escapeHtml(photo.src)}" alt="${escapeHtml(photo.alt)}" loading="lazy"></button>`).join('')}${video}<span>${escapeHtml(milestone.photoLabel || milestone.name)} · ${escapeHtml(copy.photoArchive)}</span></div>` : '';
         return `<article class="${classes}" data-milestone-year="${escapeHtml(milestone.year)}"><span class="roadmap-marker" aria-hidden="true">${escapeHtml(milestone.mark)}</span><div class="roadmap-card"><div class="roadmap-card-head"><span class="roadmap-year">${escapeHtml(milestone.year)}</span><span class="roadmap-card-copy"><strong>${escapeHtml(milestone.name)}</strong><small>${escapeHtml(copy.captions[index])}</small></span><span class="roadmap-tags"><span>${escapeHtml(milestone.phase)}</span>${milestone.tags.map((tag) => `<span>${escapeHtml(tag)}</span>`).join('')}</span></div><div class="roadmap-inline-detail${gallery ? '' : ' no-photo'}">${gallery}<div class="roadmap-inline-copy"><small>${escapeHtml(copy.detail)} · ${escapeHtml(milestone.year)}</small><p>${escapeHtml(copy.descriptions[index])}</p><div class="roadmap-inline-meta"><span>${escapeHtml(copy.locations)}</span><strong>${milestone.tags.map(escapeHtml).join(' · ')}</strong></div></div></div></div></article>`;
       }).join('');
       const companies = overviewCompanies.map((company, index) => `<article class="group-company"><strong>${escapeHtml(company.name)}</strong><p>${escapeHtml(copy.companyFacts[index])}</p><div>${company.tags.map((tag) => `<span>${escapeHtml(tag)}</span>`).join('')}</div></article>`).join('');
