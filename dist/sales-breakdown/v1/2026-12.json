@@ -5,15 +5,15 @@
     "SI": {
       "days": {
         "2026-12-01": {
-          "documents": 4,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 340,
-              "netSales": 340,
-              "cost": 289.75,
-              "grossProfit": 50.25,
-              "quantity": 1
+              "sales": 876,
+              "netSales": 876,
+              "cost": 849.75,
+              "grossProfit": 26.25,
+              "quantity": 3
             },
             {
               "key": "sport_rim",
@@ -33,11 +33,11 @@
             },
             {
               "key": "other",
-              "sales": 210,
-              "netSales": 199.64,
-              "cost": 14.65,
-              "grossProfit": 184.99,
-              "quantity": 13
+              "sales": 354,
+              "netSales": 334.02,
+              "cost": 15.95,
+              "grossProfit": 318.07,
+              "quantity": 21
             }
           ],
           "items": [
@@ -55,11 +55,21 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 8,
-              "sales": 80,
-              "netSales": 74.08,
+              "quantity": 12,
+              "sales": 120,
+              "netSales": 111.12,
               "cost": 0,
-              "grossProfit": 74.08
+              "grossProfit": 111.12
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 2,
+              "sales": 90,
+              "netSales": 83.34,
+              "cost": 0,
+              "grossProfit": 83.34
             },
             {
               "category": "passenger_tire",
@@ -70,6 +80,16 @@
               "netSales": 340,
               "cost": 289.75,
               "grossProfit": 50.25
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPMC195515XM2-26",
+              "itemName": "MICHELIN 195/55/15 XM2 PLUS 85V (2026)",
+              "quantity": 2,
+              "sales": 536,
+              "netSales": 536,
+              "cost": 560,
+              "grossProfit": -24
             },
             {
               "category": "foreman_item",
@@ -110,12 +130,22 @@
               "netSales": 0,
               "cost": 1.65,
               "grossProfit": -1.65
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "Tubeless Valve-Rubber",
+              "quantity": 2,
+              "sales": 14,
+              "netSales": 14,
+              "cost": 1.3,
+              "grossProfit": 12.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
+      "lastCollectedAt": "2026-12-01T03:29:12.715Z"
     },
     "SR": {
       "days": {
@@ -260,7 +290,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
+      "lastCollectedAt": "2026-12-01T03:29:12.715Z"
     },
     "ST": {
       "days": {
@@ -269,10 +299,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 352,
-              "netSales": 352,
+              "sales": 413.06,
+              "netSales": 413.06,
               "cost": 344,
-              "grossProfit": 8,
+              "grossProfit": 69.06,
               "quantity": 4
             },
             {
@@ -293,11 +323,11 @@
             },
             {
               "key": "other",
-              "sales": 110,
-              "netSales": 110,
+              "sales": 48.94,
+              "netSales": 48.94,
               "cost": 6.6,
-              "grossProfit": 103.4,
-              "quantity": 9
+              "grossProfit": 42.34,
+              "quantity": 10
             }
           ],
           "items": [
@@ -306,46 +336,56 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 0
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 9.79,
+              "netSales": 9.79,
+              "cost": 0,
+              "grossProfit": 9.79
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 352,
-              "netSales": 352,
+              "sales": 413.06,
+              "netSales": 413.06,
               "cost": 344,
-              "grossProfit": 8
+              "grossProfit": 69.06
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 39.15,
+              "netSales": 39.15,
               "cost": 6.6,
-              "grossProfit": 33.4
+              "grossProfit": 32.55
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
+      "lastCollectedAt": "2026-12-01T03:29:12.715Z"
     },
     "SK": {
       "days": {
@@ -391,30 +431,30 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "TPGN176514ALTGC5-26",
               "itemName": "GENERAL 175/65/14 ALTIMAX GC5 82H TL(2026)",
               "quantity": 2,
-              "sales": 276,
-              "netSales": 276,
+              "sales": 326,
+              "netSales": 326,
               "cost": 334,
-              "grossProfit": -58
+              "grossProfit": -8
             },
             {
               "category": "other",
@@ -430,7 +470,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
+      "lastCollectedAt": "2026-12-01T03:29:12.715Z"
     },
     "KM": {
       "days": {
@@ -474,8 +514,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
+      "lastCollectedAt": "2026-12-01T03:29:12.715Z"
     }
   },
-  "updatedAt": "2026-12-01T03:22:48.353Z"
+  "updatedAt": "2026-12-01T03:29:12.715Z"
 }
