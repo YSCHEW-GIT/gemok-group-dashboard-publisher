@@ -285,7 +285,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T07:44:21.706Z"
+      "lastCollectedAt": "2026-12-01T07:50:46.181Z"
     },
     "SR": {
       "days": {
@@ -530,12 +530,12 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T07:44:21.706Z"
+      "lastCollectedAt": "2026-12-01T07:50:46.181Z"
     },
     "ST": {
       "days": {
         "2026-12-01": {
-          "documents": 9,
+          "documents": 11,
           "categories": [
             {
               "key": "passenger_tire",
@@ -547,11 +547,11 @@
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 588,
+              "netSales": 588,
+              "cost": 741,
+              "grossProfit": -153,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -563,43 +563,53 @@
             },
             {
               "key": "other",
-              "sales": 242,
-              "netSales": 242,
-              "cost": 10.5,
-              "grossProfit": 231.5,
-              "quantity": 28
+              "sales": 612,
+              "netSales": 612,
+              "cost": 80.5,
+              "grossProfit": 531.5,
+              "quantity": 37
             }
           ],
           "items": [
             {
+              "category": "sport_rim",
+              "itemCode": "SR157041ET35-HB-TC105",
+              "itemName": "SPORT RIM 15X7 4X100 ET35 HB HYPER BLACK TNP-4231 (TC105)",
+              "quantity": 1,
+              "sales": 588,
+              "netSales": 588,
+              "cost": 741,
+              "grossProfit": -153
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 6,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 7,
+              "sales": 150,
+              "netSales": 150,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 150
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 10,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 14,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 3,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 30
             },
             {
               "category": "passenger_tire",
@@ -663,6 +673,16 @@
             },
             {
               "category": "other",
+              "itemCode": "MNRWRY150R",
+              "itemName": "RAYS RACING WHEEL NUTS 1.50 - RED",
+              "quantity": 1,
+              "sales": 130,
+              "netSales": 130,
+              "cost": 40,
+              "grossProfit": 90
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 4,
@@ -680,12 +700,32 @@
               "netSales": 42,
               "cost": 3.9,
               "grossProfit": 38.1
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 1,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 12,
+              "grossProfit": 88
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTLC",
+              "itemName": "COLOR STEEL VALVE",
+              "quantity": 1,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 18,
+              "grossProfit": 42
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T07:44:21.706Z"
+      "lastCollectedAt": "2026-12-01T07:50:46.181Z"
     },
     "SK": {
       "days": {
@@ -860,7 +900,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T07:44:21.706Z"
+      "lastCollectedAt": "2026-12-01T07:50:46.181Z"
     },
     "KM": {
       "days": {
@@ -904,8 +944,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T07:44:21.706Z"
+      "lastCollectedAt": "2026-12-01T07:50:46.181Z"
     }
   },
-  "updatedAt": "2026-12-01T07:44:21.706Z"
+  "updatedAt": "2026-12-01T07:50:46.181Z"
 }
