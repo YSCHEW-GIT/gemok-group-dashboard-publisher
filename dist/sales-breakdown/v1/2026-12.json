@@ -75,7 +75,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:57:06.621Z"
+      "lastCollectedAt": "2026-12-01T03:03:30.495Z"
     },
     "SR": {
       "days": {
@@ -84,10 +84,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 622,
-              "netSales": 622,
+              "sales": 578.85,
+              "netSales": 578.85,
               "cost": 684,
-              "grossProfit": -62,
+              "grossProfit": -105.15,
               "quantity": 4
             },
             {
@@ -100,18 +100,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 240,
-              "netSales": 240,
-              "cost": 126.5,
-              "grossProfit": 113.5,
-              "quantity": 2
+              "sales": 283.84,
+              "netSales": 283.84,
+              "cost": 169.5,
+              "grossProfit": 114.34,
+              "quantity": 4
             },
             {
               "key": "other",
-              "sales": 10,
-              "netSales": 10,
+              "sales": 9.31,
+              "netSales": 9.31,
               "cost": 0,
-              "grossProfit": 10,
+              "grossProfit": 9.31,
               "quantity": 6
             }
           ],
@@ -141,20 +141,40 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 9.31,
+              "netSales": 9.31,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 9.31
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN195515GS5",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
               "quantity": 4,
-              "sales": 622,
-              "netSales": 622,
+              "sales": 578.85,
+              "netSales": 578.85,
               "cost": 684,
-              "grossProfit": -62
+              "grossProfit": -105.15
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAFHDCTT9A",
+              "itemName": "AIR FILTER HONDA CITY 13-19 T9A JAZZ T5A BRV HRV 17220-55A-Z01",
+              "quantity": 1,
+              "sales": 32.57,
+              "netSales": 32.57,
+              "cost": 28,
+              "grossProfit": 4.57
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAFCBHD002",
+              "itemName": "CABIN AIR COND FILTER CITY T9A JAZZ GE8/GK5 HRV TMO T5A TAO TFO CRZ BRV CIVIC TC TEA CFH002",
+              "quantity": 1,
+              "sales": 27.92,
+              "netSales": 27.92,
+              "cost": 15,
+              "grossProfit": 12.92
             },
             {
               "category": "foreman_item",
@@ -171,16 +191,16 @@
               "itemCode": "OETL0W20Q9000",
               "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
               "quantity": 1,
-              "sales": 240,
-              "netSales": 240,
+              "sales": 223.35,
+              "netSales": 223.35,
               "cost": 118,
-              "grossProfit": 122
+              "grossProfit": 105.35
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:57:06.621Z"
+      "lastCollectedAt": "2026-12-01T03:03:30.495Z"
     },
     "ST": {
       "days": {
@@ -265,7 +285,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:57:06.621Z"
+      "lastCollectedAt": "2026-12-01T03:03:30.495Z"
     },
     "SK": {
       "days": {
@@ -300,9 +320,9 @@
               "key": "other",
               "sales": 30,
               "netSales": 30,
-              "cost": 0,
-              "grossProfit": 30,
-              "quantity": 1
+              "cost": 334.8,
+              "grossProfit": -304.8,
+              "quantity": 8
             }
           ],
           "items": [
@@ -310,17 +330,47 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 4.78,
+              "netSales": 4.78,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 4.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 1.6,
+              "netSales": 1.6,
+              "cost": 0,
+              "grossProfit": 1.6
+            },
+            {
+              "category": "other",
+              "itemCode": "TPGN176514ALTGC5-26",
+              "itemName": "GENERAL 175/65/14 ALTIMAX GC5 82H TL(2026)",
+              "quantity": 2,
+              "sales": 22.02,
+              "netSales": 22.02,
+              "cost": 334,
+              "grossProfit": -311.98
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "Tubeless Valve-Rubber",
+              "quantity": 2,
+              "sales": 1.6,
+              "netSales": 1.6,
+              "cost": 0.8,
+              "grossProfit": 0.8
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:57:06.621Z"
+      "lastCollectedAt": "2026-12-01T03:03:30.495Z"
     },
     "KM": {
       "days": {
@@ -364,8 +414,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:57:06.621Z"
+      "lastCollectedAt": "2026-12-01T03:03:30.495Z"
     }
   },
-  "updatedAt": "2026-12-01T02:57:06.621Z"
+  "updatedAt": "2026-12-01T03:03:30.495Z"
 }
