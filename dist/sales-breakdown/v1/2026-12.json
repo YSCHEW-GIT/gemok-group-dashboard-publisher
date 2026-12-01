@@ -5,7 +5,7 @@
     "SI": {
       "days": {
         "2026-12-01": {
-          "documents": 2,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -33,14 +33,34 @@
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
+              "sales": 210,
+              "netSales": 199.64,
               "cost": 14.65,
-              "grossProfit": 55.35,
-              "quantity": 3
+              "grossProfit": 184.99,
+              "quantity": 13
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 55.56,
+              "cost": 0,
+              "grossProfit": 55.56
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 74.08,
+              "cost": 0,
+              "grossProfit": 74.08
+            },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH205016V701-26",
@@ -95,20 +115,20 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
+      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
     },
     "SR": {
       "days": {
         "2026-12-01": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 622,
-              "netSales": 622,
-              "cost": 684,
-              "grossProfit": -62,
-              "quantity": 4
+              "sales": 822,
+              "netSales": 822,
+              "cost": 849,
+              "grossProfit": -27,
+              "quantity": 5
             },
             {
               "key": "sport_rim",
@@ -177,6 +197,16 @@
               "grossProfit": -62
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPAT205516XS86-26",
+              "itemName": "ATLANDER 205/55/16 XSPORT-86 BSW 91W (2026)",
+              "quantity": 1,
+              "sales": 200,
+              "netSales": 200,
+              "cost": 165,
+              "grossProfit": 35
+            },
+            {
               "category": "foreman_item",
               "itemCode": "PAFHDCTT9A",
               "itemName": "AIR FILTER HONDA CITY 13-19 T9A JAZZ T5A BRV HRV 17220-55A-Z01",
@@ -230,7 +260,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
+      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
     },
     "ST": {
       "days": {
@@ -315,7 +345,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
+      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
     },
     "SK": {
       "days": {
@@ -400,7 +430,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
+      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
     },
     "KM": {
       "days": {
@@ -444,8 +474,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T03:16:24.639Z"
+      "lastCollectedAt": "2026-12-01T03:22:48.353Z"
     }
   },
-  "updatedAt": "2026-12-01T03:16:24.639Z"
+  "updatedAt": "2026-12-01T03:22:48.353Z"
 }
