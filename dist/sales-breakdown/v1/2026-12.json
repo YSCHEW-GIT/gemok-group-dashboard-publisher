@@ -75,12 +75,12 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:27:56.707Z"
+      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
     },
     "SR": {
       "days": {
         "2026-12-01": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -108,11 +108,11 @@
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 70,
-              "quantity": 5
+              "grossProfit": 80,
+              "quantity": 6
             }
           ],
           "items": [
@@ -137,6 +137,16 @@
               "grossProfit": 40
             },
             {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPGN195515GS5",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
@@ -150,7 +160,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:27:56.707Z"
+      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
     },
     "ST": {
       "days": {
@@ -235,12 +245,12 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:27:56.707Z"
+      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
     },
     "SK": {
       "days": {
         "2026-12-01": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -268,18 +278,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 30,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:27:56.707Z"
+      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
     },
     "KM": {
       "days": {
@@ -323,8 +344,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:27:56.707Z"
+      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
     }
   },
-  "updatedAt": "2026-12-01T02:27:56.707Z"
+  "updatedAt": "2026-12-01T02:34:19.142Z"
 }
