@@ -75,12 +75,12 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
+      "lastCollectedAt": "2026-12-01T02:50:42.862Z"
     },
     "SR": {
       "days": {
         "2026-12-01": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -100,11 +100,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 240,
+              "netSales": 240,
+              "cost": 126.5,
+              "grossProfit": 113.5,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -155,12 +155,32 @@
               "netSales": 552,
               "cost": 684,
               "grossProfit": -132
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFCMHD",
+              "itemName": "OIL FILTER HONDA 15400-RTA-003",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 8.5,
+              "grossProfit": -8.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL0W20Q9000",
+              "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
+              "quantity": 1,
+              "sales": 240,
+              "netSales": 240,
+              "cost": 118,
+              "grossProfit": 122
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
+      "lastCollectedAt": "2026-12-01T02:50:42.862Z"
     },
     "ST": {
       "days": {
@@ -245,7 +265,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
+      "lastCollectedAt": "2026-12-01T02:50:42.862Z"
     },
     "SK": {
       "days": {
@@ -300,7 +320,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
+      "lastCollectedAt": "2026-12-01T02:50:42.862Z"
     },
     "KM": {
       "days": {
@@ -344,8 +364,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T02:34:19.142Z"
+      "lastCollectedAt": "2026-12-01T02:50:42.862Z"
     }
   },
-  "updatedAt": "2026-12-01T02:34:19.142Z"
+  "updatedAt": "2026-12-01T02:50:42.862Z"
 }
