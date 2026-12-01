@@ -165,7 +165,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
+      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
     },
     "SR": {
       "days": {
@@ -310,7 +310,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
+      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
     },
     "ST": {
       "days": {
@@ -319,10 +319,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 422,
-              "netSales": 422,
+              "sales": 396.78,
+              "netSales": 396.78,
               "cost": 344,
-              "grossProfit": 78,
+              "grossProfit": 52.78,
               "quantity": 4
             },
             {
@@ -343,11 +343,11 @@
             },
             {
               "key": "other",
-              "sales": 50,
-              "netSales": 50,
+              "sales": 75.22,
+              "netSales": 75.22,
               "cost": 6.6,
-              "grossProfit": 43.4,
-              "quantity": 10
+              "grossProfit": 68.62,
+              "quantity": 11
             }
           ],
           "items": [
@@ -355,11 +355,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 2,
+              "sales": 28.21,
+              "netSales": 28.21,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 28.21
             },
             {
               "category": "other",
@@ -376,20 +376,20 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 9.4,
+              "netSales": 9.4,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 9.4
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 422,
-              "netSales": 422,
+              "sales": 396.78,
+              "netSales": 396.78,
               "cost": 344,
-              "grossProfit": 78
+              "grossProfit": 52.78
             },
             {
               "category": "foreman_item",
@@ -406,29 +406,29 @@
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 37.61,
+              "netSales": 37.61,
               "cost": 6.6,
-              "grossProfit": 33.4
+              "grossProfit": 31.01
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
+      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
     },
     "SK": {
       "days": {
         "2026-12-01": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 90,
-              "netSales": 90,
-              "cost": 0,
+              "sales": 430,
+              "netSales": 430,
+              "cost": 340,
               "grossProfit": 90,
-              "quantity": 1
+              "quantity": 5
             },
             {
               "key": "sport_rim",
@@ -448,11 +448,11 @@
             },
             {
               "key": "other",
-              "sales": 376,
-              "netSales": 376,
-              "cost": 334.8,
-              "grossProfit": 41.2,
-              "quantity": 8
+              "sales": 496,
+              "netSales": 496,
+              "cost": 336.4,
+              "grossProfit": 159.6,
+              "quantity": 17
             }
           ],
           "items": [
@@ -470,20 +470,30 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 3,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 70
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 6,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR185515R330-26",
+              "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 340,
+              "netSales": 340,
+              "cost": 340,
               "grossProfit": 0
             },
             {
@@ -530,17 +540,17 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 0.8,
-              "grossProfit": 19.2
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 2.4,
+              "grossProfit": 57.6
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
+      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
     },
     "KM": {
       "days": {
@@ -584,8 +594,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-01T04:10:58.717Z"
+      "lastCollectedAt": "2026-12-01T04:17:24.627Z"
     }
   },
-  "updatedAt": "2026-12-01T04:10:58.717Z"
+  "updatedAt": "2026-12-01T04:17:24.627Z"
 }
