@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-02T04:51:27.966Z",
+  "updatedAt": "2026-12-02T05:58:27.115Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 222,
-      "quantity": 1942,
-      "stockValue": 393813.02999999997
+      "sku": 223,
+      "quantity": 1940,
+      "stockValue": 395201.02999999997
     },
     {
       "key": "sport-rim",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 8843,
-      "stockValue": 56532.26
+      "quantity": 8841,
+      "stockValue": 56528.96
     },
     {
       "key": "non-stock-item",
@@ -881,7 +881,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 250,
           "price": 290
         }
@@ -966,7 +966,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 2,
           "cost": 212,
           "price": 218
         },
@@ -2590,6 +2590,25 @@
           "quantity": 10,
           "cost": 280,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "TPMC234018PS5-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "MICHELIN 235/40/18 PILOT SPORT 5 95Y CN (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 684,
+          "price": 730
         }
       ]
     },
@@ -54276,7 +54295,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 157,
+          "quantity": 155,
           "cost": 1.65,
           "price": 10
         },
