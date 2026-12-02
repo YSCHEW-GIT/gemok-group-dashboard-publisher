@@ -413,7 +413,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T06:02:06.705Z"
+      "lastCollectedAt": "2026-12-02T06:09:44.631Z"
     },
     "SR": {
       "days": {
@@ -707,14 +707,14 @@
           ]
         },
         "2026-12-02": {
-          "documents": 6,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1971.32,
-              "netSales": 1971.32,
+              "sales": 2084,
+              "netSales": 2084,
               "cost": 1860,
-              "grossProfit": 111.32,
+              "grossProfit": 224,
               "quantity": 10
             },
             {
@@ -727,19 +727,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1715.87,
-              "netSales": 1715.87,
+              "sales": 1753,
+              "netSales": 1753,
               "cost": 879.5,
-              "grossProfit": 836.37,
+              "grossProfit": 873.5,
               "quantity": 13
             },
             {
               "key": "other",
-              "sales": 469.81,
-              "netSales": 469.81,
+              "sales": 420,
+              "netSales": 420,
               "cost": 86.5,
-              "grossProfit": 383.31,
-              "quantity": 32
+              "grossProfit": 333.5,
+              "quantity": 33
             }
           ],
           "items": [
@@ -748,90 +748,100 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 4,
-              "sales": 88.08,
-              "netSales": 88.08,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 88.08
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 14,
-              "sales": 117.45,
-              "netSales": 117.45,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 117.45
+              "grossProfit": 80
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 1,
-              "sales": 293.64,
-              "netSales": 293.64,
+              "sales": 300,
+              "netSales": 300,
               "cost": 0,
-              "grossProfit": 293.64
+              "grossProfit": 300
             },
             {
               "category": "other",
               "itemCode": "ADJCHM",
               "itemName": "ADJUST CAMBER",
               "quantity": 2,
-              "sales": 58.73,
-              "netSales": 58.73,
+              "sales": 60,
+              "netSales": 60,
               "cost": 50,
-              "grossProfit": 8.73
+              "grossProfit": 10
+            },
+            {
+              "category": "other",
+              "itemCode": "SRVCHG",
+              "itemName": "SERVICE CHARGE",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPZT195515VD-26",
               "itemName": "ZETA 195/55/15 VERDANT 85V TL THAI (2026)",
               "quantity": 4,
-              "sales": 501.15,
-              "netSales": 501.15,
+              "sales": 582,
+              "netSales": 582,
               "cost": 512,
-              "grossProfit": -10.85
+              "grossProfit": 70
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPBS195515RE005",
               "itemName": "BRIDGESTONE 195/55/15 POTENZA RE005 85W TH (2026)",
               "quantity": 4,
-              "sales": 853.52,
-              "netSales": 853.52,
+              "sales": 872,
+              "netSales": 872,
               "cost": 848,
-              "grossProfit": 5.52
+              "grossProfit": 24
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPAT235018XS86-26",
               "itemName": "ATLANDER 235/50/18 XSPORT-86 BSW 101W XL (2026)",
               "quantity": 2,
-              "sales": 616.65,
-              "netSales": 616.65,
+              "sales": 630,
+              "netSales": 630,
               "cost": 500,
-              "grossProfit": 116.65
+              "grossProfit": 130
             },
             {
               "category": "foreman_item",
               "itemCode": "PAFHRV1.8",
               "itemName": "AIR FILTER HONDA HRV T7A 1.8 17220-51B",
               "quantity": 1,
-              "sales": 34.26,
-              "netSales": 34.26,
+              "sales": 35,
+              "netSales": 35,
               "cost": 32.5,
-              "grossProfit": 1.76
+              "grossProfit": 2.5
             },
             {
               "category": "foreman_item",
               "itemCode": "PAFCBHD002",
               "itemName": "CABIN AIR COND FILTER CITY T9A JAZZ GE8/GK5 HRV TMO T5A TAO TFO CRZ BRV CIVIC TC TEA CFH002",
               "quantity": 1,
-              "sales": 29.36,
-              "netSales": 29.36,
+              "sales": 30,
+              "netSales": 30,
               "cost": 15,
-              "grossProfit": 14.36
+              "grossProfit": 15
             },
             {
               "category": "foreman_item",
@@ -848,30 +858,30 @@
               "itemCode": "OAT-CVTF-FE",
               "itemName": "OIL ATF TOYOTA CVT FE 4L",
               "quantity": 1,
-              "sales": 195.76,
-              "netSales": 195.76,
+              "sales": 200,
+              "netSales": 200,
               "cost": 144,
-              "grossProfit": 51.76
+              "grossProfit": 56
             },
             {
               "category": "foreman_item",
               "itemCode": "OEHX5W40Q9000",
               "itemName": "HELIX ULTRA 4V4L SP A3/B4 5W40 9000 FULLY SYTHENTIC ENG OIL",
               "quantity": 1,
-              "sales": 274.07,
-              "netSales": 274.07,
+              "sales": 280,
+              "netSales": 280,
               "cost": 200.5,
-              "grossProfit": 73.57
+              "grossProfit": 79.5
             },
             {
               "category": "foreman_item",
               "itemCode": "OBFSRD4",
               "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
               "quantity": 1,
-              "sales": 88.09,
-              "netSales": 88.09,
+              "sales": 90,
+              "netSales": 90,
               "cost": 29,
-              "grossProfit": 59.09
+              "grossProfit": 61
             },
             {
               "category": "foreman_item",
@@ -888,76 +898,76 @@
               "itemCode": "POATFHCF",
               "itemName": "HONDA AUTO OIL HCF-2 3.5L",
               "quantity": 1,
-              "sales": 195.76,
-              "netSales": 195.76,
+              "sales": 200,
+              "netSales": 200,
               "cost": 120,
-              "grossProfit": 75.76
+              "grossProfit": 80
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120003",
               "itemName": "FMK AUTO FILTER KIT ATIVA 1.0 TURBO, MYVI 22y, ALZA 22y, AXIA23y, VIOS NGC102 (CVT G/BOX) (SUSA)",
               "quantity": 1,
-              "sales": 117.46,
-              "netSales": 117.46,
+              "sales": 120,
+              "netSales": 120,
               "cost": 60,
-              "grossProfit": 57.46
+              "grossProfit": 60
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120004",
               "itemName": "TRW ROTOR DISC FRT BEZZA, MYVI LG BEST, AXIA, (SUSA)",
               "quantity": 1,
-              "sales": 274.07,
-              "netSales": 274.07,
+              "sales": 280,
+              "netSales": 280,
               "cost": 120,
-              "grossProfit": 154.07
+              "grossProfit": 160
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120005",
               "itemName": "BRAKE PAD FRT HONDA HRV (SYKA)",
               "quantity": 1,
-              "sales": 146.82,
-              "netSales": 146.82,
+              "sales": 150,
+              "netSales": 150,
               "cost": 90,
-              "grossProfit": 56.82
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 10,
-              "sales": 97.88,
-              "netSales": 97.88,
+              "sales": 100,
+              "netSales": 100,
               "cost": 16.5,
-              "grossProfit": 81.38
+              "grossProfit": 83.5
             },
             {
               "category": "other",
               "itemCode": "MNCHDCT",
               "itemName": "CAMBER NUT HONDA CITY 1.5 (22mm)/ JAZZ (NEW)",
               "quantity": 2,
-              "sales": 107.67,
-              "netSales": 107.67,
+              "sales": 110,
+              "netSales": 110,
               "cost": 20,
-              "grossProfit": 87.67
+              "grossProfit": 90
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNC0046FPLT",
               "itemName": "BRAKE PAD BNC MYVI LG BEST 1.3/1.5,AXIA 1.0,BEZZA CD0046 FR-PLT",
               "quantity": 1,
-              "sales": 66.58,
-              "netSales": 66.58,
+              "sales": 68,
+              "netSales": 68,
               "cost": 32,
-              "grossProfit": 34.58
+              "grossProfit": 36
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T06:02:06.705Z"
+      "lastCollectedAt": "2026-12-02T06:09:44.631Z"
     },
     "ST": {
       "days": {
@@ -1240,7 +1250,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T06:02:06.705Z"
+      "lastCollectedAt": "2026-12-02T06:09:44.631Z"
     },
     "SK": {
       "days": {
@@ -1595,8 +1605,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T06:02:06.705Z"
+      "lastCollectedAt": "2026-12-02T06:09:44.631Z"
     }
   },
-  "updatedAt": "2026-12-02T06:02:06.705Z"
+  "updatedAt": "2026-12-02T06:09:44.631Z"
 }
