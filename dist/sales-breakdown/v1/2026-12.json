@@ -413,7 +413,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T03:35:39.036Z"
+      "lastCollectedAt": "2026-12-02T03:48:16.326Z"
     },
     "SR": {
       "days": {
@@ -711,11 +711,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 281.23,
+              "netSales": 281.23,
+              "cost": 512,
+              "grossProfit": -230.77,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -727,77 +727,117 @@
             },
             {
               "key": "foreman_item",
-              "sales": 758,
-              "netSales": 758,
+              "sales": 416.35,
+              "netSales": 416.35,
               "cost": 385,
-              "grossProfit": 373,
+              "grossProfit": 31.35,
               "quantity": 5
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 60.42,
+              "netSales": 60.42,
+              "cost": 6.6,
+              "grossProfit": 53.82,
+              "quantity": 9
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 16.48,
+              "netSales": 16.48,
+              "cost": 0,
+              "grossProfit": 16.48
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 21.97,
+              "netSales": 21.97,
+              "cost": 0,
+              "grossProfit": 21.97
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPZT195515VD-26",
+              "itemName": "ZETA 195/55/15 VERDANT 85V TL THAI (2026)",
+              "quantity": 4,
+              "sales": 281.23,
+              "netSales": 281.23,
+              "cost": 512,
+              "grossProfit": -230.77
+            },
             {
               "category": "foreman_item",
               "itemCode": "OAT-CVTF-FE",
               "itemName": "OIL ATF TOYOTA CVT FE 4L",
               "quantity": 1,
-              "sales": 200,
-              "netSales": 200,
+              "sales": 109.86,
+              "netSales": 109.86,
               "cost": 144,
-              "grossProfit": 56
+              "grossProfit": -34.14
             },
             {
               "category": "foreman_item",
               "itemCode": "OBFSRD4",
               "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
               "quantity": 1,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 49.43,
+              "netSales": 49.43,
               "cost": 29,
-              "grossProfit": 61
+              "grossProfit": 20.43
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120003",
               "itemName": "FMK AUTO FILTER KIT ATIVA 1.0 TURBO, MYVI 22y, ALZA 22y, AXIA23y, VIOS NGC102 (CVT G/BOX) (SUSA)",
               "quantity": 1,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 65.91,
+              "netSales": 65.91,
               "cost": 60,
-              "grossProfit": 60
+              "grossProfit": 5.91
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120004",
               "itemName": "TRW ROTOR DISC FRT BEZZA, MYVI LG BEST, AXIA, (SUSA)",
               "quantity": 1,
-              "sales": 280,
-              "netSales": 280,
+              "sales": 153.8,
+              "netSales": 153.8,
               "cost": 120,
-              "grossProfit": 160
+              "grossProfit": 33.8
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 21.97,
+              "netSales": 21.97,
+              "cost": 6.6,
+              "grossProfit": 15.37
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNC0046FPLT",
               "itemName": "BRAKE PAD BNC MYVI LG BEST 1.3/1.5,AXIA 1.0,BEZZA CD0046 FR-PLT",
               "quantity": 1,
-              "sales": 68,
-              "netSales": 68,
+              "sales": 37.35,
+              "netSales": 37.35,
               "cost": 32,
-              "grossProfit": 36
+              "grossProfit": 5.35
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T03:35:39.036Z"
+      "lastCollectedAt": "2026-12-02T03:48:16.326Z"
     },
     "ST": {
       "days": {
@@ -1080,7 +1120,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T03:35:39.036Z"
+      "lastCollectedAt": "2026-12-02T03:48:16.326Z"
     },
     "SK": {
       "days": {
@@ -1353,7 +1393,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T03:35:39.036Z"
+      "lastCollectedAt": "2026-12-02T03:48:16.326Z"
     },
     "KM": {
       "days": {
@@ -1435,8 +1475,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-02T03:35:39.036Z"
+      "lastCollectedAt": "2026-12-02T03:48:16.326Z"
     }
   },
-  "updatedAt": "2026-12-02T03:35:39.036Z"
+  "updatedAt": "2026-12-02T03:48:16.326Z"
 }
