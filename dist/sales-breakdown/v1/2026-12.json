@@ -632,7 +632,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:13:48.016Z"
+      "lastCollectedAt": "2026-12-03T03:19:56.354Z"
     },
     "SR": {
       "days": {
@@ -1355,7 +1355,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:13:48.016Z"
+      "lastCollectedAt": "2026-12-03T03:19:56.354Z"
     },
     "ST": {
       "days": {
@@ -1637,15 +1637,15 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 660,
-              "netSales": 660,
-              "cost": 488,
-              "grossProfit": 172,
-              "quantity": 2
+              "sales": 836,
+              "netSales": 836,
+              "cost": 660,
+              "grossProfit": 176,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -1657,19 +1657,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 10,
+              "quantity": 1
             },
             {
               "key": "other",
-              "sales": 80,
-              "netSales": 80,
-              "cost": 3.3,
-              "grossProfit": 76.7,
-              "quantity": 5
+              "sales": 150,
+              "netSales": 150,
+              "cost": 6.6,
+              "grossProfit": 143.4,
+              "quantity": 10
             }
           ],
           "items": [
@@ -1687,11 +1687,31 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
@@ -1704,20 +1724,30 @@
               "grossProfit": 172
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 2,
+              "sales": 176,
+              "netSales": 176,
+              "cost": 172,
+              "grossProfit": 4
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:13:48.016Z"
+      "lastCollectedAt": "2026-12-03T03:19:56.354Z"
     },
     "SK": {
       "days": {
@@ -1993,10 +2023,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 950,
-              "netSales": 950,
+              "sales": 1010,
+              "netSales": 1010,
               "cost": 760,
-              "grossProfit": 190,
+              "grossProfit": 250,
               "quantity": 3
             },
             {
@@ -2017,10 +2047,10 @@
             },
             {
               "key": "other",
-              "sales": 90,
-              "netSales": 90,
+              "sales": 30,
+              "netSales": 30,
               "cost": 2.45,
-              "grossProfit": 87.55,
+              "grossProfit": 27.55,
               "quantity": 6
             }
           ],
@@ -2040,30 +2070,30 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 0
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH236018V61-26",
               "itemName": "YOKOHAMA 235/60/18 V61 (2026)",
               "quantity": 2,
-              "sales": 880,
-              "netSales": 880,
+              "sales": 940,
+              "netSales": 940,
               "cost": 760,
-              "grossProfit": 120
+              "grossProfit": 180
             },
             {
               "category": "other",
@@ -2089,7 +2119,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:13:48.016Z"
+      "lastCollectedAt": "2026-12-03T03:19:56.354Z"
     },
     "KM": {
       "days": {
@@ -2209,8 +2239,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:13:48.016Z"
+      "lastCollectedAt": "2026-12-03T03:19:56.354Z"
     }
   },
-  "updatedAt": "2026-12-03T03:13:48.016Z"
+  "updatedAt": "2026-12-03T03:19:56.354Z"
 }
