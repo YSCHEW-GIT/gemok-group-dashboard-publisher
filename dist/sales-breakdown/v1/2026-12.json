@@ -872,7 +872,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T08:20:29.314Z"
+      "lastCollectedAt": "2026-12-03T08:32:35.001Z"
     },
     "SR": {
       "days": {
@@ -1675,7 +1675,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T08:20:29.314Z"
+      "lastCollectedAt": "2026-12-03T08:32:35.001Z"
     },
     "ST": {
       "days": {
@@ -1957,14 +1957,14 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4880,
-              "netSales": 4880,
+              "sales": 4950,
+              "netSales": 4950,
               "cost": 4282,
-              "grossProfit": 598,
+              "grossProfit": 668,
               "quantity": 26
             },
             {
@@ -1985,11 +1985,11 @@
             },
             {
               "key": "other",
-              "sales": 442,
-              "netSales": 442,
+              "sales": 402,
+              "netSales": 402,
               "cost": 33.9,
-              "grossProfit": 408.1,
-              "quantity": 63
+              "grossProfit": 368.1,
+              "quantity": 64
             }
           ],
           "items": [
@@ -2008,16 +2008,16 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 26,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 40
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 8,
+              "quantity": 9,
               "sales": 60,
               "netSales": 60,
               "cost": 0,
@@ -2098,10 +2098,10 @@
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 4,
-              "sales": 632,
-              "netSales": 632,
+              "sales": 702,
+              "netSales": 702,
               "cost": 692,
-              "grossProfit": -60
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
@@ -2167,7 +2167,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T08:20:29.314Z"
+      "lastCollectedAt": "2026-12-03T08:32:35.001Z"
     },
     "SK": {
       "days": {
@@ -2459,11 +2459,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1098,
-              "netSales": 1098,
-              "cost": 687.5,
-              "grossProfit": 410.5,
-              "quantity": 9
+              "sales": 1293,
+              "netSales": 1293,
+              "cost": 782.5,
+              "grossProfit": 510.5,
+              "quantity": 10
             },
             {
               "key": "other",
@@ -2636,6 +2636,16 @@
               "grossProfit": -36
             },
             {
+              "category": "foreman_item",
+              "itemCode": "NSK26120002",
+              "itemName": "DISC PAD T/V ACR50,VELLFIRE 2.4/3.5",
+              "quantity": 1,
+              "sales": 195,
+              "netSales": 195,
+              "cost": 95,
+              "grossProfit": 100
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
@@ -2669,7 +2679,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T08:20:29.314Z"
+      "lastCollectedAt": "2026-12-03T08:32:35.001Z"
     },
     "KM": {
       "days": {
@@ -2789,8 +2799,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T08:20:29.314Z"
+      "lastCollectedAt": "2026-12-03T08:32:35.001Z"
     }
   },
-  "updatedAt": "2026-12-03T08:20:29.314Z"
+  "updatedAt": "2026-12-03T08:32:35.001Z"
 }
