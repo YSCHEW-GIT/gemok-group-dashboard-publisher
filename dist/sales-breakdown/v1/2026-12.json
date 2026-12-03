@@ -412,7 +412,7 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -440,11 +440,11 @@
             },
             {
               "key": "other",
-              "sales": 180,
-              "netSales": 169.64,
+              "sales": 260,
+              "netSales": 243.72,
               "cost": 6.6,
-              "grossProfit": 163.04,
-              "quantity": 14
+              "grossProfit": 237.12,
+              "quantity": 19
             }
           ],
           "items": [
@@ -462,11 +462,21 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 8,
-              "sales": 80,
-              "netSales": 74.08,
+              "quantity": 12,
+              "sales": 120,
+              "netSales": 111.12,
               "cost": 0,
-              "grossProfit": 74.08
+              "grossProfit": 111.12
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
             },
             {
               "category": "passenger_tire",
@@ -552,7 +562,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:25:21.469Z"
+      "lastCollectedAt": "2026-12-03T02:32:28.178Z"
     },
     "SR": {
       "days": {
@@ -1265,7 +1275,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:25:21.469Z"
+      "lastCollectedAt": "2026-12-03T02:32:28.178Z"
     },
     "ST": {
       "days": {
@@ -1586,7 +1596,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:25:21.469Z"
+      "lastCollectedAt": "2026-12-03T02:32:28.178Z"
     },
     "SK": {
       "days": {
@@ -1897,7 +1907,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:25:21.469Z"
+      "lastCollectedAt": "2026-12-03T02:32:28.178Z"
     },
     "KM": {
       "days": {
@@ -2017,8 +2027,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:25:21.469Z"
+      "lastCollectedAt": "2026-12-03T02:32:28.178Z"
     }
   },
-  "updatedAt": "2026-12-03T02:25:21.469Z"
+  "updatedAt": "2026-12-03T02:32:28.178Z"
 }
