@@ -412,15 +412,15 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2166,
-              "netSales": 2166,
-              "cost": 2118,
-              "grossProfit": 48,
-              "quantity": 14
+              "sales": 3192.35,
+              "netSales": 3192.35,
+              "cost": 3318,
+              "grossProfit": -125.65,
+              "quantity": 20
             },
             {
               "key": "sport_rim",
@@ -432,19 +432,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1040,
-              "netSales": 1040,
+              "sales": 1022.19,
+              "netSales": 1022.19,
               "cost": 549.25,
-              "grossProfit": 490.75,
+              "grossProfit": 472.94,
               "quantity": 9
             },
             {
               "key": "other",
-              "sales": 730,
-              "netSales": 703.36,
-              "cost": 85.1,
-              "grossProfit": 618.26,
-              "quantity": 46
+              "sales": 983.46,
+              "netSales": 947.94,
+              "cost": 115,
+              "grossProfit": 832.94,
+              "quantity": 62
             }
           ],
           "items": [
@@ -452,81 +452,101 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 5,
-              "sales": 120,
-              "netSales": 111.12,
+              "quantity": 7,
+              "sales": 177.12,
+              "netSales": 163.8,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 163.8
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 22,
-              "sales": 180,
-              "netSales": 166.68,
+              "quantity": 28,
+              "sales": 236.21,
+              "netSales": 218.45,
               "cost": 0,
-              "grossProfit": 166.68
+              "grossProfit": 218.45
             },
             {
               "category": "other",
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 50,
-              "netSales": 46.3,
+              "sales": 49.21,
+              "netSales": 45.51,
               "cost": 0,
-              "grossProfit": 46.3
+              "grossProfit": 45.51
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 9.26,
+              "sales": 9.84,
+              "netSales": 9.1,
               "cost": 0,
-              "grossProfit": 9.26
+              "grossProfit": 9.1
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR185515R330-26",
               "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 422,
-              "netSales": 422,
+              "sales": 414.77,
+              "netSales": 414.77,
               "cost": 340,
-              "grossProfit": 82
+              "grossProfit": 74.77
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR214517R330-26",
               "itemName": "WINRUN 215/45/17 R330 91W XL TL CN (2026)",
               "quantity": 4,
-              "sales": 512,
-              "netSales": 512,
+              "sales": 503.23,
+              "netSales": 503.23,
               "cost": 464,
-              "grossProfit": 48
+              "grossProfit": 39.23
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY195016CR1-26",
               "itemName": "TOYO 195/50/16 PROXES CR1 84V MY (2026)",
               "quantity": 2,
-              "sales": 520,
-              "netSales": 520,
+              "sales": 511.09,
+              "netSales": 511.09,
               "cost": 506,
-              "grossProfit": 14
+              "grossProfit": 5.09
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT176514CC7-26",
               "itemName": "CONTINENTAL 175/65/14 COMFORT CONTACT CC7 82H CN (2026)",
               "quantity": 4,
-              "sales": 712,
-              "netSales": 712,
+              "sales": 699.8,
+              "netSales": 699.8,
               "cost": 808,
-              "grossProfit": -96
+              "grossProfit": -108.2
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT195515CC7",
+              "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V CN (2026)",
+              "quantity": 4,
+              "sales": 778.43,
+              "netSales": 778.43,
+              "cost": 924,
+              "grossProfit": -145.57
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPAT195015AX77-26",
+              "itemName": "ATLANDER 195/50/15 AX77 BSW 82V TH (2026)",
+              "quantity": 2,
+              "sales": 285.03,
+              "netSales": 285.03,
+              "cost": 276,
+              "grossProfit": 9.03
             },
             {
               "category": "foreman_item",
@@ -543,96 +563,106 @@
               "itemCode": "PAFCMYVI",
               "itemName": "CABIN AIRCOND FILTER ALZA/AXIA/MYVI LAGI BEST",
               "quantity": 2,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 88.46,
+              "netSales": 88.46,
               "cost": 11,
-              "grossProfit": 79
+              "grossProfit": 77.46
             },
             {
               "category": "foreman_item",
               "itemCode": "OETL5W30Q9000",
               "itemName": "TOTAL 5W30 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 300,
-              "netSales": 300,
+              "sales": 294.86,
+              "netSales": 294.86,
               "cost": 169,
-              "grossProfit": 131
+              "grossProfit": 125.86
             },
             {
               "category": "foreman_item",
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 190,
-              "netSales": 190,
+              "sales": 186.74,
+              "netSales": 186.74,
               "cost": 99,
-              "grossProfit": 91
+              "grossProfit": 87.74
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKBRAKEOIL",
               "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
               "quantity": 1,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 88.46,
+              "netSales": 88.46,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 88.46
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKBRAKEPADRR",
               "itemName": "BRAKE PAD FRT MYVI",
               "quantity": 1,
-              "sales": 150,
-              "netSales": 150,
+              "sales": 147.43,
+              "netSales": 147.43,
               "cost": 55,
-              "grossProfit": 95
+              "grossProfit": 92.43
             },
             {
               "category": "other",
               "itemCode": "MPWKNR",
               "itemName": "BRAKE CALIPER PIN /SILICONE MYVI OLD 8MM",
               "quantity": 1,
-              "sales": 140,
-              "netSales": 140,
+              "sales": 137.6,
+              "netSales": 137.6,
               "cost": 55,
-              "grossProfit": 85
+              "grossProfit": 82.6
             },
             {
               "category": "other",
               "itemCode": "MNC019",
               "itemName": "CAMBER NUT PERODUA/PROTON",
               "quantity": 2,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 88.46,
+              "netSales": 88.46,
               "cost": 7,
-              "grossProfit": 83
+              "grossProfit": 81.46
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 14,
-              "sales": 140,
-              "netSales": 140,
-              "cost": 23.1,
-              "grossProfit": 116.9
+              "quantity": 20,
+              "sales": 196.56,
+              "netSales": 196.56,
+              "cost": 33,
+              "grossProfit": 163.56
+            },
+            {
+              "category": "other",
+              "itemCode": "MNCTYTB",
+              "itemName": "CAMBER NUT TOYOTA",
+              "quantity": 2,
+              "sales": 88.46,
+              "netSales": 88.46,
+              "cost": 20,
+              "grossProfit": 68.46
             },
             {
               "category": "foreman_item",
               "itemCode": "BAMHLMF50B20L",
               "itemName": "AMARON HI-LIFE 50B20L NS40ZL",
               "quantity": 1,
-              "sales": 220,
-              "netSales": 220,
+              "sales": 216.24,
+              "netSales": 216.24,
               "cost": 196.25,
-              "grossProfit": 23.75
+              "grossProfit": 19.99
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:32:13.912Z"
+      "lastCollectedAt": "2026-12-03T03:44:28.775Z"
     },
     "SR": {
       "days": {
@@ -1365,7 +1395,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:38:24.376Z"
+      "lastCollectedAt": "2026-12-03T03:44:28.775Z"
     },
     "ST": {
       "days": {
@@ -1757,7 +1787,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:38:24.376Z"
+      "lastCollectedAt": "2026-12-03T03:44:28.775Z"
     },
     "SK": {
       "days": {
@@ -2169,7 +2199,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:38:24.376Z"
+      "lastCollectedAt": "2026-12-03T03:44:28.775Z"
     },
     "KM": {
       "days": {
@@ -2289,8 +2319,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:38:24.376Z"
+      "lastCollectedAt": "2026-12-03T03:44:28.775Z"
     }
   },
-  "updatedAt": "2026-12-03T03:38:24.376Z"
+  "updatedAt": "2026-12-03T03:44:28.775Z"
 }
