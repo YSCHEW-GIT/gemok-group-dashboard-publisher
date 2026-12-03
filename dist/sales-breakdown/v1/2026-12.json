@@ -712,7 +712,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T04:07:48.231Z"
+      "lastCollectedAt": "2026-12-03T04:13:55.232Z"
     },
     "SR": {
       "days": {
@@ -1345,7 +1345,7 @@
           ]
         },
         "2026-12-03": {
-          "documents": 3,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -1365,19 +1365,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 10,
-              "netSales": 10,
-              "cost": 0,
-              "grossProfit": 10,
-              "quantity": 1
+              "sales": 320,
+              "netSales": 320,
+              "cost": 127.5,
+              "grossProfit": 192.5,
+              "quantity": 4
             },
             {
               "key": "other",
-              "sales": 90,
-              "netSales": 90,
-              "cost": 53.3,
-              "grossProfit": 36.7,
-              "quantity": 8
+              "sales": 180,
+              "netSales": 180,
+              "cost": 78.3,
+              "grossProfit": 101.7,
+              "quantity": 11
             }
           ],
           "items": [
@@ -1385,11 +1385,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 3,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 60
             },
             {
               "category": "other",
@@ -1405,11 +1405,11 @@
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
-              "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "quantity": 2,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 80
             },
             {
               "category": "other",
@@ -1425,11 +1425,11 @@
               "category": "other",
               "itemCode": "ADJCHM",
               "itemName": "ADJUST CAMBER",
-              "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
-              "cost": 50,
-              "grossProfit": 10
+              "quantity": 3,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 75,
+              "grossProfit": 15
             },
             {
               "category": "passenger_tire",
@@ -1440,6 +1440,26 @@
               "netSales": 226,
               "cost": 172,
               "grossProfit": 54
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFCMAXIA",
+              "itemName": "OIL FILTER AXIA BEZZA P2A12",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 9.5,
+              "grossProfit": -9.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL0W20Q9000",
+              "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT",
+              "quantity": 1,
+              "sales": 240,
+              "netSales": 240,
+              "cost": 118,
+              "grossProfit": 122
             },
             {
               "category": "other",
@@ -1455,7 +1475,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T04:07:48.231Z"
+      "lastCollectedAt": "2026-12-03T04:13:55.232Z"
     },
     "ST": {
       "days": {
@@ -1867,7 +1887,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T04:07:48.231Z"
+      "lastCollectedAt": "2026-12-03T04:13:55.232Z"
     },
     "SK": {
       "days": {
@@ -2309,7 +2329,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T04:07:48.231Z"
+      "lastCollectedAt": "2026-12-03T04:13:55.232Z"
     },
     "KM": {
       "days": {
@@ -2429,8 +2449,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T04:07:48.231Z"
+      "lastCollectedAt": "2026-12-03T04:13:55.232Z"
     }
   },
-  "updatedAt": "2026-12-03T04:07:48.231Z"
+  "updatedAt": "2026-12-03T04:13:55.232Z"
 }
