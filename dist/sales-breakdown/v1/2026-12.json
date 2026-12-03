@@ -832,7 +832,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T06:44:05.203Z"
+      "lastCollectedAt": "2026-12-03T06:50:11.244Z"
     },
     "SR": {
       "days": {
@@ -1469,10 +1469,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 226,
-              "netSales": 226,
+              "sales": 214.6,
+              "netSales": 214.6,
               "cost": 172,
-              "grossProfit": 54,
+              "grossProfit": 42.6,
               "quantity": 2
             },
             {
@@ -1485,18 +1485,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 920,
-              "netSales": 920,
-              "cost": 347.8,
-              "grossProfit": 572.2,
-              "quantity": 11
+              "sales": 949.56,
+              "netSales": 949.56,
+              "cost": 377.3,
+              "grossProfit": 572.26,
+              "quantity": 13
             },
             {
               "key": "other",
-              "sales": 360,
-              "netSales": 360,
+              "sales": 341.84,
+              "netSales": 341.84,
               "cost": 178.3,
-              "grossProfit": 181.7,
+              "grossProfit": 163.54,
               "quantity": 17
             }
           ],
@@ -1506,10 +1506,10 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 5,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 113.96,
+              "netSales": 113.96,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 113.96
             },
             {
               "category": "other",
@@ -1526,40 +1526,40 @@
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 3,
-              "sales": 260,
-              "netSales": 260,
+              "sales": 246.89,
+              "netSales": 246.89,
               "cost": 0,
-              "grossProfit": 260
+              "grossProfit": 246.89
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 9.5,
+              "netSales": 9.5,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 9.5
             },
             {
               "category": "other",
               "itemCode": "ADJCHM",
               "itemName": "ADJUST CAMBER",
               "quantity": 7,
-              "sales": 210,
-              "netSales": 210,
+              "sales": 199.4,
+              "netSales": 199.4,
               "cost": 175,
-              "grossProfit": 35
+              "grossProfit": 24.4
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR185515R330-26",
               "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
               "quantity": 2,
-              "sales": 226,
-              "netSales": 226,
+              "sales": 214.6,
+              "netSales": 214.6,
               "cost": 172,
-              "grossProfit": 54
+              "grossProfit": 42.6
             },
             {
               "category": "foreman_item",
@@ -1576,10 +1576,10 @@
               "itemCode": "OETL0W20Q9000",
               "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT",
               "quantity": 2,
-              "sales": 480,
-              "netSales": 480,
+              "sales": 455.78,
+              "netSales": 455.78,
               "cost": 236,
-              "grossProfit": 244
+              "grossProfit": 219.78
             },
             {
               "category": "foreman_item",
@@ -1596,26 +1596,46 @@
               "itemCode": "PAOFP2D3GR",
               "itemName": "PERODUA AUTO OIL D3-SP 1L GREEN (20K)",
               "quantity": 3,
-              "sales": 180,
-              "netSales": 180,
+              "sales": 170.92,
+              "netSales": 170.92,
               "cost": 64.8,
-              "grossProfit": 115.2
+              "grossProfit": 106.12
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKGREASE",
+              "itemName": "DRIVE SHAFT GREASE <400G>GSP",
+              "quantity": 1,
+              "sales": 23.74,
+              "netSales": 23.74,
+              "cost": 11.5,
+              "grossProfit": 12.24
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSR26120007",
+              "itemName": "DRIVE SHAFT BOOT IN RH SAGA BLM/FLX, IRIZ (SUSA)",
+              "quantity": 1,
+              "sales": 52.23,
+              "netSales": 52.23,
+              "cost": 18,
+              "grossProfit": 34.23
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 18.98,
+              "netSales": 18.98,
               "cost": 3.3,
-              "grossProfit": 16.7
+              "grossProfit": 15.68
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T06:44:05.203Z"
+      "lastCollectedAt": "2026-12-03T06:50:11.244Z"
     },
     "ST": {
       "days": {
@@ -1897,15 +1917,15 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 3498,
-              "netSales": 3498,
-              "cost": 3146,
-              "grossProfit": 352,
-              "quantity": 20
+              "sales": 4200,
+              "netSales": 4200,
+              "cost": 3838,
+              "grossProfit": 362,
+              "quantity": 24
             },
             {
               "key": "sport_rim",
@@ -1925,11 +1945,11 @@
             },
             {
               "key": "other",
-              "sales": 360,
-              "netSales": 360,
-              "cost": 23,
-              "grossProfit": 337,
-              "quantity": 47
+              "sales": 388,
+              "netSales": 388,
+              "cost": 25.6,
+              "grossProfit": 362.4,
+              "quantity": 56
             }
           ],
           "items": [
@@ -1947,7 +1967,7 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 20,
+              "quantity": 24,
               "sales": 100,
               "netSales": 100,
               "cost": 0,
@@ -1957,7 +1977,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 6,
+              "quantity": 7,
               "sales": 90,
               "netSales": 90,
               "cost": 0,
@@ -1988,10 +2008,10 @@
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 85V (2026)",
               "quantity": 4,
-              "sales": 792,
-              "netSales": 792,
+              "sales": 862,
+              "netSales": 862,
               "cost": 892,
-              "grossProfit": -100
+              "grossProfit": -30
             },
             {
               "category": "passenger_tire",
@@ -2025,6 +2045,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPGN185515GC5",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
+              "quantity": 4,
+              "sales": 632,
+              "netSales": 632,
+              "cost": 692,
+              "grossProfit": -60
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPWR195015R330-26",
               "itemName": "WINRUN 195/50/15 R330 82V TL (2026)",
               "quantity": 2,
@@ -2047,17 +2077,17 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 10,
-              "sales": 70,
-              "netSales": 70,
-              "cost": 6.5,
-              "grossProfit": 63.5
+              "quantity": 14,
+              "sales": 98,
+              "netSales": 98,
+              "cost": 9.1,
+              "grossProfit": 88.9
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T06:44:05.203Z"
+      "lastCollectedAt": "2026-12-03T06:50:11.244Z"
     },
     "SK": {
       "days": {
@@ -2529,7 +2559,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T06:44:05.203Z"
+      "lastCollectedAt": "2026-12-03T06:50:11.244Z"
     },
     "KM": {
       "days": {
@@ -2649,8 +2679,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T06:44:05.203Z"
+      "lastCollectedAt": "2026-12-03T06:50:11.244Z"
     }
   },
-  "updatedAt": "2026-12-03T06:44:05.203Z"
+  "updatedAt": "2026-12-03T06:50:11.244Z"
 }
