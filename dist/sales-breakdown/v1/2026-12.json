@@ -412,7 +412,7 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 6,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
@@ -440,11 +440,11 @@
             },
             {
               "key": "other",
-              "sales": 650,
-              "netSales": 618.92,
+              "sales": 660,
+              "netSales": 628.18,
               "cost": 30.1,
-              "grossProfit": 588.82,
-              "quantity": 44
+              "grossProfit": 598.08,
+              "quantity": 45
             }
           ],
           "items": [
@@ -477,6 +477,16 @@
               "netSales": 46.3,
               "cost": 0,
               "grossProfit": 46.3
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 9.26,
+              "cost": 0,
+              "grossProfit": 9.26
             },
             {
               "category": "passenger_tire",
@@ -602,7 +612,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
+      "lastCollectedAt": "2026-12-03T03:01:33.348Z"
     },
     "SR": {
       "days": {
@@ -1325,7 +1335,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
+      "lastCollectedAt": "2026-12-03T03:01:33.348Z"
     },
     "ST": {
       "days": {
@@ -1607,15 +1617,15 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 660,
+              "netSales": 660,
+              "cost": 488,
+              "grossProfit": 172,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -1635,18 +1645,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 80,
+              "netSales": 80,
+              "cost": 3.3,
+              "grossProfit": 76.7,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPZT235018ML-26",
+              "itemName": "ZETA 235/50/18 MEGLIO 101W TL (2026)",
+              "quantity": 2,
+              "sales": 660,
+              "netSales": 660,
+              "cost": 488,
+              "grossProfit": 172
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
+      "lastCollectedAt": "2026-12-03T03:01:33.348Z"
     },
     "SK": {
       "days": {
@@ -1918,15 +1969,15 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 70,
-              "netSales": 70,
-              "cost": 0,
-              "grossProfit": 70,
-              "quantity": 1
+              "sales": 950,
+              "netSales": 950,
+              "cost": 760,
+              "grossProfit": 190,
+              "quantity": 3
             },
             {
               "key": "sport_rim",
@@ -1946,11 +1997,11 @@
             },
             {
               "key": "other",
-              "sales": 10,
-              "netSales": 10,
-              "cost": 1.65,
-              "grossProfit": 8.35,
-              "quantity": 1
+              "sales": 90,
+              "netSales": 90,
+              "cost": 2.45,
+              "grossProfit": 87.55,
+              "quantity": 6
             }
           ],
           "items": [
@@ -1966,6 +2017,36 @@
             },
             {
               "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH236018V61-26",
+              "itemName": "YOKOHAMA 235/60/18 V61 (2026)",
+              "quantity": 2,
+              "sales": 880,
+              "netSales": 880,
+              "cost": 760,
+              "grossProfit": 120
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 1,
@@ -1973,12 +2054,22 @@
               "netSales": 10,
               "cost": 1.65,
               "grossProfit": 8.35
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "Tubeless Valve-Rubber",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0.8,
+              "grossProfit": 19.2
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
+      "lastCollectedAt": "2026-12-03T03:01:33.348Z"
     },
     "KM": {
       "days": {
@@ -2098,8 +2189,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
+      "lastCollectedAt": "2026-12-03T03:01:33.348Z"
     }
   },
-  "updatedAt": "2026-12-03T02:45:48.583Z"
+  "updatedAt": "2026-12-03T03:01:33.348Z"
 }
