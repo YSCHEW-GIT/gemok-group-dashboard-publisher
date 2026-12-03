@@ -412,15 +412,15 @@
           "items": []
         },
         "2026-12-03": {
-          "documents": 5,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1380,
-              "netSales": 1380,
-              "cost": 1310,
-              "grossProfit": 70,
-              "quantity": 10
+              "sales": 2096,
+              "netSales": 2096,
+              "cost": 2118,
+              "grossProfit": -22,
+              "quantity": 14
             },
             {
               "key": "sport_rim",
@@ -440,11 +440,11 @@
             },
             {
               "key": "other",
-              "sales": 440,
-              "netSales": 414.84,
-              "cost": 16.5,
-              "grossProfit": 398.34,
-              "quantity": 33
+              "sales": 650,
+              "netSales": 618.92,
+              "cost": 30.1,
+              "grossProfit": 588.82,
+              "quantity": 44
             }
           ],
           "items": [
@@ -452,31 +452,31 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 120,
-              "netSales": 111.12,
+              "quantity": 5,
+              "sales": 150,
+              "netSales": 138.9,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 138.9
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 18,
-              "sales": 180,
-              "netSales": 166.68,
+              "quantity": 22,
+              "sales": 220,
+              "netSales": 203.72,
               "cost": 0,
-              "grossProfit": 166.68
+              "grossProfit": 203.72
             },
             {
               "category": "other",
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 40,
-              "netSales": 37.04,
+              "sales": 50,
+              "netSales": 46.3,
               "cost": 0,
-              "grossProfit": 37.04
+              "grossProfit": 46.3
             },
             {
               "category": "passenger_tire",
@@ -503,10 +503,20 @@
               "itemCode": "TPTY195016CR1-26",
               "itemName": "TOYO 195/50/16 PROXES CR1 84V MY (2026)",
               "quantity": 2,
-              "sales": 516,
-              "netSales": 516,
+              "sales": 520,
+              "netSales": 520,
               "cost": 506,
-              "grossProfit": 10
+              "grossProfit": 14
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT176514CC7-26",
+              "itemName": "CONTINENTAL 175/65/14 COMFORT CONTACT CC7 82H CN (2026)",
+              "quantity": 4,
+              "sales": 712,
+              "netSales": 712,
+              "cost": 808,
+              "grossProfit": -96
             },
             {
               "category": "foreman_item",
@@ -560,13 +570,23 @@
             },
             {
               "category": "other",
+              "itemCode": "MNC019",
+              "itemName": "CAMBER NUT PERODUA/PROTON",
+              "quantity": 2,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 7,
+              "grossProfit": 83
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 10,
-              "sales": 100,
-              "netSales": 100,
-              "cost": 16.5,
-              "grossProfit": 83.5
+              "quantity": 14,
+              "sales": 140,
+              "netSales": 140,
+              "cost": 23.1,
+              "grossProfit": 116.9
             },
             {
               "category": "foreman_item",
@@ -582,7 +602,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:39:12.595Z"
+      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
     },
     "SR": {
       "days": {
@@ -1243,11 +1263,11 @@
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
-              "cost": 3.3,
-              "grossProfit": 66.7,
-              "quantity": 5
+              "sales": 130,
+              "netSales": 130,
+              "cost": 53.3,
+              "grossProfit": 76.7,
+              "quantity": 7
             }
           ],
           "items": [
@@ -1270,6 +1290,16 @@
               "netSales": 20,
               "cost": 0,
               "grossProfit": 20
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 50,
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
@@ -1295,7 +1325,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:39:12.595Z"
+      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
     },
     "ST": {
       "days": {
@@ -1616,7 +1646,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:39:12.595Z"
+      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
     },
     "SK": {
       "days": {
@@ -1948,7 +1978,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:39:12.595Z"
+      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
     },
     "KM": {
       "days": {
@@ -2068,8 +2098,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T02:39:12.595Z"
+      "lastCollectedAt": "2026-12-03T02:45:48.583Z"
     }
   },
-  "updatedAt": "2026-12-03T02:39:12.595Z"
+  "updatedAt": "2026-12-03T02:45:48.583Z"
 }
