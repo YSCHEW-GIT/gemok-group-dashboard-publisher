@@ -1265,7 +1265,7 @@
           ]
         },
         "2026-12-03": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -1285,11 +1285,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 10,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -1320,6 +1320,16 @@
               "netSales": 0,
               "cost": 0,
               "grossProfit": 0
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
             },
             {
               "category": "other",
@@ -1355,7 +1365,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:32:13.912Z"
+      "lastCollectedAt": "2026-12-03T03:38:24.376Z"
     },
     "ST": {
       "days": {
@@ -1747,7 +1757,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:32:13.912Z"
+      "lastCollectedAt": "2026-12-03T03:38:24.376Z"
     },
     "SK": {
       "days": {
@@ -2159,7 +2169,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:32:13.912Z"
+      "lastCollectedAt": "2026-12-03T03:38:24.376Z"
     },
     "KM": {
       "days": {
@@ -2279,8 +2289,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-03T03:32:13.912Z"
+      "lastCollectedAt": "2026-12-03T03:38:24.376Z"
     }
   },
-  "updatedAt": "2026-12-03T03:32:13.912Z"
+  "updatedAt": "2026-12-03T03:38:24.376Z"
 }
