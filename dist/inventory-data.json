@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-04T09:57:21.961Z",
+  "updatedAt": "2026-12-04T11:03:24.216Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 227,
-      "quantity": 2234,
-      "stockValue": 445962.07
+      "quantity": 2229,
+      "stockValue": 445224.07
     },
     {
       "key": "sport-rim",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 788,
-      "quantity": 2034,
-      "stockValue": 180533.75
+      "sku": 789,
+      "quantity": 2035,
+      "stockValue": 180833.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 11288,
-      "stockValue": 61054.56
+      "quantity": 11282,
+      "stockValue": 61048.659999999996
     },
     {
       "key": "non-stock-item",
@@ -3056,7 +3056,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 163,
           "price": 168
         }
@@ -4782,7 +4782,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 28,
+          "quantity": 27,
           "cost": 86,
           "price": 88
         },
@@ -48994,6 +48994,25 @@
       ]
     },
     {
+      "code": "US2621375",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 17X7.5 5X114",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 300,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -54542,7 +54561,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 967,
+          "quantity": 963,
           "cost": 0.65,
           "price": 7
         }
@@ -54561,7 +54580,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 584,
+          "quantity": 582,
           "cost": 1.65,
           "price": 10
         },
