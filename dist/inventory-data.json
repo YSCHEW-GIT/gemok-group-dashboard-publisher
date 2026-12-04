@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-04T02:14:10.642Z",
+  "updatedAt": "2026-12-04T03:20:43.012Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 229,
-      "quantity": 2166,
-      "stockValue": 435024.79000000004
+      "quantity": 2150,
+      "stockValue": 432060.79000000004
     },
     {
       "key": "sport-rim",
@@ -85,15 +85,15 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2081,
-      "stockValue": 150622.87999999998
+      "quantity": 2080,
+      "stockValue": 150522.87999999998
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 174,
-      "stockValue": 1618
+      "quantity": 173,
+      "stockValue": 1611.5
     },
     {
       "key": "parts",
@@ -105,9 +105,9 @@
     {
       "key": "battery",
       "name": "Battery",
-      "sku": 47,
-      "quantity": 79,
-      "stockValue": 16753.32
+      "sku": 46,
+      "quantity": 78,
+      "stockValue": 16307.030000000002
     },
     {
       "key": "flap",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 11430,
-      "stockValue": 61288.59
+      "quantity": 11410,
+      "stockValue": 61262.09
     },
     {
       "key": "non-stock-item",
@@ -627,7 +627,7 @@
           "location": "",
           "quantity": 4,
           "cost": 190,
-          "price": 0
+          "price": 200
         }
       ]
     },
@@ -693,7 +693,7 @@
           "location": "",
           "quantity": 4,
           "cost": 208,
-          "price": 0
+          "price": 230
         },
         {
           "rowKey": "default#1",
@@ -1284,7 +1284,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 6,
           "cost": 304,
           "price": 310
         }
@@ -2359,6 +2359,25 @@
       ]
     },
     {
+      "code": "TPGY196016MAX-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "GOODYEAR 195/60/16 ASSURANCE MAXGUARD 89V ID (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 286,
+          "price": 300
+        }
+      ]
+    },
+    {
       "code": "TPHK195515K435",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -2502,7 +2521,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 26,
+          "quantity": 24,
           "cost": 111,
           "price": 110
         },
@@ -2728,7 +2747,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 8,
           "cost": 139,
           "price": 160
         }
@@ -2749,7 +2768,7 @@
           "location": "",
           "quantity": 8,
           "cost": 138,
-          "price": 0
+          "price": 129
         }
       ]
     },
@@ -2794,7 +2813,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 179,
           "price": 0
         }
@@ -2862,7 +2881,7 @@
           "location": "",
           "quantity": 4,
           "cost": 180,
-          "price": 0
+          "price": 148
         }
       ]
     },
@@ -2984,7 +3003,7 @@
           "location": "",
           "quantity": 8,
           "cost": 232,
-          "price": 248
+          "price": 148
         },
         {
           "rowKey": "default#1",
@@ -5124,25 +5143,6 @@
       ]
     },
     {
-      "code": "TPYH235018RV03-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "YOKOHAMA 235/50/18 RV03 (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SK",
-          "company": "G Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 300,
-          "price": 310
-        }
-      ]
-    },
-    {
       "code": "TPZT176514VD",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -5202,7 +5202,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 7,
           "cost": 128,
           "price": 128
         }
@@ -19136,7 +19136,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 100,
           "price": 180
         }
@@ -20551,7 +20551,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 6.5,
           "price": 25
         }
@@ -33650,25 +33650,6 @@
           "location": "",
           "quantity": 1,
           "cost": 262.97,
-          "price": 0
-        }
-      ]
-    },
-    {
-      "code": "BAMHLPRDIN74",
-      "groupKey": "battery",
-      "groupName": "Battery",
-      "brand": "",
-      "name": "AMARON HI-LIFE BATTERY MF PRO DIN74L",
-      "spec": "79",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 446.29,
           "price": 0
         }
       ]
@@ -54562,7 +54543,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 165,
+          "quantity": 163,
           "cost": 0.4,
           "price": 10
         },
@@ -54571,7 +54552,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 337,
+          "quantity": 335,
           "cost": 0.65,
           "price": 7
         },
@@ -54580,7 +54561,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 983,
+          "quantity": 981,
           "cost": 0.65,
           "price": 7
         }
@@ -54599,7 +54580,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 620,
+          "quantity": 612,
           "cost": 1.65,
           "price": 10
         },
@@ -54608,7 +54589,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 141,
+          "quantity": 139,
           "cost": 1.65,
           "price": 10
         },
@@ -54617,7 +54598,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 449,
+          "quantity": 445,
           "cost": 1.65,
           "price": 10
         },
