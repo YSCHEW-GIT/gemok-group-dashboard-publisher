@@ -1201,7 +1201,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T04:17:51.638Z"
+      "lastCollectedAt": "2026-12-04T04:28:56.750Z"
     },
     "SR": {
       "days": {
@@ -2053,7 +2053,7 @@
           ]
         },
         "2026-12-04": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -2073,11 +2073,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 35,
-              "netSales": 35,
-              "cost": 0,
-              "grossProfit": 35,
-              "quantity": 1
+              "sales": 385,
+              "netSales": 385,
+              "cost": 167.5,
+              "grossProfit": 217.5,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -2140,6 +2140,36 @@
               "grossProfit": 48
             },
             {
+              "category": "foreman_item",
+              "itemCode": "POFTYTE2",
+              "itemName": "OIL FILTER YZZE2 TOYOTA AE101",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAOATFIV",
+              "itemName": "TOYOTA ATF 4LT TYPE T-IV",
+              "quantity": 1,
+              "sales": 200,
+              "netSales": 200,
+              "cost": 80,
+              "grossProfit": 120
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL15W40Q5000",
+              "itemName": "TOTAL 15W40 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 150,
+              "netSales": 150,
+              "cost": 80,
+              "grossProfit": 70
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
@@ -2163,7 +2193,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T04:17:51.638Z"
+      "lastCollectedAt": "2026-12-04T04:28:56.750Z"
     },
     "ST": {
       "days": {
@@ -2702,11 +2732,11 @@
             },
             {
               "key": "other",
-              "sales": 348,
-              "netSales": 348,
-              "cost": 21.2,
+              "sales": 398,
+              "netSales": 398,
+              "cost": 71.2,
               "grossProfit": 326.8,
-              "quantity": 23
+              "quantity": 25
             }
           ],
           "items": [
@@ -2749,6 +2779,16 @@
               "netSales": 60,
               "cost": 0,
               "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 50,
+              "grossProfit": 0
             },
             {
               "category": "passenger_tire",
@@ -2844,7 +2884,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T04:17:51.638Z"
+      "lastCollectedAt": "2026-12-04T04:28:56.750Z"
     },
     "SK": {
       "days": {
@@ -3395,7 +3435,7 @@
           ]
         },
         "2026-12-04": {
-          "documents": 5,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
@@ -3415,11 +3455,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 315,
-              "netSales": 315,
-              "cost": 171,
-              "grossProfit": 144,
-              "quantity": 2
+              "sales": 495,
+              "netSales": 495,
+              "cost": 231,
+              "grossProfit": 264,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -3503,6 +3543,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "PBPPLTMYVLGB",
+              "itemName": "BRAKE PAD P CD0046 LANTINUM MYV LG BEST AXIZ1.0 BEZZA",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 32,
+              "grossProfit": 58
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OETL5W30Q9000",
               "itemName": "TOTAL 5W30 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
               "quantity": 1,
@@ -3510,6 +3560,16 @@
               "netSales": 260,
               "cost": 171,
               "grossProfit": 89
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 28,
+              "grossProfit": 62
             },
             {
               "category": "foreman_item",
@@ -3545,7 +3605,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T04:17:51.638Z"
+      "lastCollectedAt": "2026-12-04T04:28:56.750Z"
     },
     "KM": {
       "days": {
@@ -3703,8 +3763,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T04:17:51.638Z"
+      "lastCollectedAt": "2026-12-04T04:28:56.750Z"
     }
   },
-  "updatedAt": "2026-12-04T04:17:51.638Z"
+  "updatedAt": "2026-12-04T04:28:56.750Z"
 }
