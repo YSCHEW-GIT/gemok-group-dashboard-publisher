@@ -951,7 +951,7 @@
           ]
         },
         "2026-12-04": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -971,11 +971,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 140,
+              "netSales": 140,
+              "cost": 55,
+              "grossProfit": 85,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -986,11 +986,22 @@
               "quantity": 0
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKBRAKEPADHD",
+              "itemName": "JTH BRAKE PAD FRT PERSONA VVT",
+              "quantity": 1,
+              "sales": 140,
+              "netSales": 140,
+              "cost": 55,
+              "grossProfit": 85
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:10:00.231Z"
+      "lastCollectedAt": "2026-12-04T02:18:05.193Z"
     },
     "SR": {
       "days": {
@@ -1881,7 +1892,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:10:00.231Z"
+      "lastCollectedAt": "2026-12-04T02:18:05.193Z"
     },
     "ST": {
       "days": {
@@ -2431,7 +2442,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:10:00.231Z"
+      "lastCollectedAt": "2026-12-04T02:18:05.193Z"
     },
     "SK": {
       "days": {
@@ -2982,15 +2993,15 @@
           ]
         },
         "2026-12-04": {
-          "documents": 1,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 396,
-              "netSales": 396,
-              "cost": 460,
-              "grossProfit": -64,
-              "quantity": 2
+              "sales": 1636,
+              "netSales": 1636,
+              "cost": 1660,
+              "grossProfit": -24,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -3010,11 +3021,11 @@
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
-              "cost": 0.8,
-              "grossProfit": 69.2,
-              "quantity": 5
+              "sales": 270,
+              "netSales": 270,
+              "cost": 4.9,
+              "grossProfit": 265.1,
+              "quantity": 15
             }
           ],
           "items": [
@@ -3032,11 +3043,21 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 2,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 0,
+              "grossProfit": 120
             },
             {
               "category": "passenger_tire",
@@ -3049,20 +3070,40 @@
               "grossProfit": -64
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPYH235018RV03-26",
+              "itemName": "YOKOHAMA 235/50/18 RV03 (2026)",
+              "quantity": 4,
+              "sales": 1240,
+              "netSales": 1240,
+              "cost": 1200,
+              "grossProfit": 40
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 1.6,
+              "grossProfit": 38.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
               "quantity": 2,
               "sales": 20,
               "netSales": 20,
-              "cost": 0.8,
-              "grossProfit": 19.2
+              "cost": 3.3,
+              "grossProfit": 16.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:10:00.231Z"
+      "lastCollectedAt": "2026-12-04T02:18:05.193Z"
     },
     "KM": {
       "days": {
@@ -3220,8 +3261,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:10:00.231Z"
+      "lastCollectedAt": "2026-12-04T02:18:05.193Z"
     }
   },
-  "updatedAt": "2026-12-04T02:10:00.231Z"
+  "updatedAt": "2026-12-04T02:18:05.193Z"
 }
