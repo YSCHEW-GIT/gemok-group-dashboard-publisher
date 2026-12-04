@@ -951,177 +951,217 @@
           ]
         },
         "2026-12-04": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2381.09,
-              "netSales": 2381.09,
-              "cost": 2258,
-              "grossProfit": 123.09,
-              "quantity": 12
+              "sales": 3482.56,
+              "netSales": 3482.56,
+              "cost": 3230,
+              "grossProfit": 252.56,
+              "quantity": 16
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 687.86,
+              "netSales": 687.86,
+              "cost": 300,
+              "grossProfit": 387.86,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
-              "sales": 1393.29,
-              "netSales": 1393.29,
-              "cost": 900.29,
-              "grossProfit": 493,
-              "quantity": 8
+              "sales": 1154.61,
+              "netSales": 1154.61,
+              "cost": 770.29,
+              "grossProfit": 384.32,
+              "quantity": 7
             },
             {
               "key": "other",
-              "sales": 339.62,
-              "netSales": 323.34,
-              "cost": 19.8,
-              "grossProfit": 303.54,
-              "quantity": 29
+              "sales": 648.97,
+              "netSales": 626.77,
+              "cost": 78.4,
+              "grossProfit": 548.37,
+              "quantity": 62
             }
           ],
           "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "US2620293",
+              "itemName": "USED SPORT RIM 18X8 5X114",
+              "quantity": 1,
+              "sales": 687.86,
+              "netSales": 687.86,
+              "cost": 300,
+              "grossProfit": 387.86
+            },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 5,
-              "sales": 119.88,
-              "netSales": 111,
+              "sales": 118.08,
+              "netSales": 109.2,
               "cost": 0,
-              "grossProfit": 111
+              "grossProfit": 109.2
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 12,
-              "sales": 99.88,
-              "netSales": 92.48,
+              "quantity": 16,
+              "sales": 137.76,
+              "netSales": 127.4,
               "cost": 0,
-              "grossProfit": 92.48
+              "grossProfit": 127.4
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 39.36,
+              "netSales": 36.4,
+              "cost": 0,
+              "grossProfit": 36.4
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPZT185515VR-26",
               "itemName": "ZETA 185/55/15 VERDANT 82V TL TH (2026)",
               "quantity": 4,
-              "sales": 551.33,
-              "netSales": 551.33,
+              "sales": 542.43,
+              "netSales": 542.43,
               "cost": 512,
-              "grossProfit": 39.33
+              "grossProfit": 30.43
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY185515CR1-26",
               "itemName": "TOYO 185/55/15 82V PXCR1 82V (2026)",
               "quantity": 4,
-              "sales": 711.13,
-              "netSales": 711.13,
+              "sales": 699.66,
+              "netSales": 699.66,
               "cost": 716,
-              "grossProfit": -4.87
+              "grossProfit": -16.34
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPLS224518RS009-26",
+              "itemName": "LANDSAIL 225/45/18 RS009 95W XL TH (2026)",
+              "quantity": 4,
+              "sales": 1139.89,
+              "netSales": 1139.89,
+              "cost": 972,
+              "grossProfit": 167.89
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT195016UC7-26",
               "itemName": "CONTINENTAL 195/50/16 ULTRA CONTACT UC7 88V TH (2026)",
               "quantity": 2,
-              "sales": 619.24,
-              "netSales": 619.24,
+              "sales": 609.25,
+              "netSales": 609.25,
               "cost": 608,
-              "grossProfit": 11.24
+              "grossProfit": 1.25
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPBS185516TS-26",
               "itemName": "BRIDGESTONE 185/55/16 TECHNO SPORTS 83V TH (2026)",
               "quantity": 2,
-              "sales": 499.39,
-              "netSales": 499.39,
+              "sales": 491.33,
+              "netSales": 491.33,
               "cost": 422,
-              "grossProfit": 77.39
-            },
-            {
-              "category": "foreman_item",
-              "itemCode": "PBPASKD2523",
-              "itemName": "ASIMCO BRAKE PAD TYT NCP93 / NCP150 FRT KD2523",
-              "quantity": 1,
-              "sales": 219.73,
-              "netSales": 219.73,
-              "cost": 130,
-              "grossProfit": 89.73
+              "grossProfit": 69.33
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKBRAKEPADHD",
               "itemName": "JTH BRAKE PAD FRT PERSONA VVT",
               "quantity": 1,
-              "sales": 139.83,
-              "netSales": 139.83,
+              "sales": 137.57,
+              "netSales": 137.57,
               "cost": 55,
-              "grossProfit": 84.83
+              "grossProfit": 82.57
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKORINGINJECTOR",
               "itemName": "ORG O-RING CAM SHAFT / VALVE COVER TYT VIOS",
               "quantity": 3,
-              "sales": 164.8,
-              "netSales": 164.8,
+              "sales": 162.14,
+              "netSales": 162.14,
               "cost": 54,
-              "grossProfit": 110.8
+              "grossProfit": 108.14
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKPLUGSEAL",
               "itemName": "ORG PLUG TYT VIOS NCP150 (SC16HR11)",
               "quantity": 1,
-              "sales": 279.66,
-              "netSales": 279.66,
+              "sales": 275.15,
+              "netSales": 275.15,
               "cost": 160,
-              "grossProfit": 119.66
+              "grossProfit": 115.15
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKVALVECOVERGASKET",
               "itemName": "ORG VALVE COVER GASKET TYT VIOS NCP150",
               "quantity": 1,
-              "sales": 119.85,
-              "netSales": 119.85,
+              "sales": 117.92,
+              "netSales": 117.92,
               "cost": 55,
-              "grossProfit": 64.85
+              "grossProfit": 62.92
+            },
+            {
+              "category": "other",
+              "itemCode": "MNRWRY150BLK",
+              "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
+              "quantity": 20,
+              "sales": 98.27,
+              "netSales": 98.27,
+              "cost": 40,
+              "grossProfit": 58.27
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 12,
-              "sales": 119.86,
-              "netSales": 119.86,
-              "cost": 19.8,
-              "grossProfit": 100.06
+              "quantity": 16,
+              "sales": 157.23,
+              "netSales": 157.23,
+              "cost": 26.4,
+              "grossProfit": 130.83
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7360",
+              "itemName": "RINGCONE 7360 (CH12) - AVANZA SYLPHY",
+              "quantity": 4,
+              "sales": 98.27,
+              "netSales": 98.27,
+              "cost": 12,
+              "grossProfit": 86.27
             },
             {
               "category": "foreman_item",
               "itemCode": "BAMHLPRDIN74",
               "itemName": "AMARON HI-LIFE BATTERY MF PRO DIN74L",
               "quantity": 1,
-              "sales": 469.42,
-              "netSales": 469.42,
+              "sales": 461.83,
+              "netSales": 461.83,
               "cost": 446.29,
-              "grossProfit": 23.13
+              "grossProfit": 15.54
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T03:47:22.427Z"
+      "lastCollectedAt": "2026-12-04T03:53:27.890Z"
     },
     "SR": {
       "days": {
@@ -2083,7 +2123,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T03:47:22.427Z"
+      "lastCollectedAt": "2026-12-04T03:53:27.890Z"
     },
     "ST": {
       "days": {
@@ -2754,7 +2794,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T03:47:22.427Z"
+      "lastCollectedAt": "2026-12-04T03:53:27.890Z"
     },
     "SK": {
       "days": {
@@ -3455,7 +3495,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T03:47:22.427Z"
+      "lastCollectedAt": "2026-12-04T03:53:27.890Z"
     },
     "KM": {
       "days": {
@@ -3613,8 +3653,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T03:47:22.427Z"
+      "lastCollectedAt": "2026-12-04T03:53:27.890Z"
     }
   },
-  "updatedAt": "2026-12-04T03:47:22.427Z"
+  "updatedAt": "2026-12-04T03:53:27.890Z"
 }
