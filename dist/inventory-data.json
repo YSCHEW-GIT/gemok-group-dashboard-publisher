@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-04T05:32:55.126Z",
+  "updatedAt": "2026-12-04T06:39:11.329Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 229,
-      "quantity": 2142,
-      "stockValue": 429988.07
+      "sku": 230,
+      "quantity": 2136,
+      "stockValue": 429620.07
     },
     {
       "key": "sport-rim",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 787,
-      "quantity": 2033,
-      "stockValue": 180533.75
+      "sku": 789,
+      "quantity": 2035,
+      "stockValue": 180933.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 11345,
-      "stockValue": 61136.61
+      "quantity": 11339,
+      "stockValue": 61128.71
     },
     {
       "key": "non-stock-item",
@@ -1745,6 +1745,25 @@
       ]
     },
     {
+      "code": "TPCT226018UX7-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "CONTINENTAL 225/60/18 ULTRA CONTACT UX7 104V FR (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 548,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "TPCT226517UX7",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -2390,7 +2409,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 34,
+          "quantity": 30,
           "cost": 145,
           "price": 0
         }
@@ -2813,7 +2832,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 179,
           "price": 0
         }
@@ -4997,7 +5016,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 6,
           "cost": 263,
           "price": 268
         }
@@ -36438,6 +36457,25 @@
       ]
     },
     {
+      "code": "US2612224",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 16X6JJ PCD100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US2612234",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -48985,6 +49023,25 @@
       ]
     },
     {
+      "code": "US2621364",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 8X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -54533,7 +54590,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 981,
+          "quantity": 979,
           "cost": 0.65,
           "price": 7
         }
@@ -54552,7 +54609,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 600,
+          "quantity": 596,
           "cost": 1.65,
           "price": 10
         },
