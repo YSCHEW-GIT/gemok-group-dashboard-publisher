@@ -955,26 +955,26 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 9104.4,
-              "netSales": 9104.4,
+              "sales": 9104.41,
+              "netSales": 9104.41,
               "cost": 8170,
-              "grossProfit": 934.4,
+              "grossProfit": 934.41,
               "quantity": 30
             },
             {
               "key": "sport_rim",
-              "sales": 2943.21,
-              "netSales": 2943.21,
+              "sales": 2943.22,
+              "netSales": 2943.22,
               "cost": 2320,
-              "grossProfit": 623.21,
+              "grossProfit": 623.22,
               "quantity": 3
             },
             {
               "key": "foreman_item",
-              "sales": 4301.4,
-              "netSales": 4301.4,
+              "sales": 4321.38,
+              "netSales": 4321.38,
               "cost": 2598.09,
-              "grossProfit": 1703.31,
+              "grossProfit": 1723.29,
               "quantity": 25
             },
             {
@@ -1022,10 +1022,10 @@
               "itemCode": "SIMPPB1581CE28",
               "itemName": "SPORT RIM 15X6.5 8X100/114.3 ET40 PIANO BLACK CE28",
               "quantity": 1,
-              "sales": 857.28,
-              "netSales": 857.28,
+              "sales": 857.29,
+              "netSales": 857.29,
               "cost": 720,
-              "grossProfit": 137.28
+              "grossProfit": 137.29
             },
             {
               "category": "sport_rim",
@@ -1142,10 +1142,10 @@
               "itemCode": "TPCT226018UX7-26",
               "itemName": "CONTINENTAL 225/60/18 ULTRA CONTACT UX7 104V FR (2026)",
               "quantity": 4,
-              "sales": 2368.02,
-              "netSales": 2368.02,
+              "sales": 2368.03,
+              "netSales": 2368.03,
               "cost": 2192,
-              "grossProfit": 176.02
+              "grossProfit": 176.03
             },
             {
               "category": "passenger_tire",
@@ -1342,10 +1342,10 @@
               "itemCode": "NSKBRAKEOIL",
               "itemName": "SARAMOLY BRAKE FLUID OIL D-4",
               "quantity": 1,
-              "sales": 89.92,
-              "netSales": 89.92,
+              "sales": 89.93,
+              "netSales": 89.93,
               "cost": 0,
-              "grossProfit": 89.92
+              "grossProfit": 89.93
             },
             {
               "category": "foreman_item",
@@ -1362,10 +1362,10 @@
               "itemCode": "NSKBRAKEPADTYT",
               "itemName": "GAMA BRAKE PAD REAR TYT CAMRY",
               "quantity": 1,
-              "sales": 279.77,
-              "netSales": 279.77,
+              "sales": 299.75,
+              "netSales": 299.75,
               "cost": 140,
-              "grossProfit": 139.77
+              "grossProfit": 159.75
             },
             {
               "category": "other",
@@ -1432,16 +1432,16 @@
               "itemCode": "BAMHLPRDIN74",
               "itemName": "AMARON HI-LIFE BATTERY MF PRO DIN74L",
               "quantity": 1,
-              "sales": 469.6,
-              "netSales": 469.6,
+              "sales": 469.59,
+              "netSales": 469.59,
               "cost": 446.29,
-              "grossProfit": 23.31
+              "grossProfit": 23.3
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T09:48:23.133Z"
+      "lastCollectedAt": "2026-12-04T09:59:28.786Z"
     },
     "SR": {
       "days": {
@@ -2293,15 +2293,15 @@
           ]
         },
         "2026-12-04": {
-          "documents": 10,
+          "documents": 13,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1322,
-              "netSales": 1322,
-              "cost": 1064,
-              "grossProfit": 258,
-              "quantity": 9
+              "sales": 1432,
+              "netSales": 1432,
+              "cost": 1150,
+              "grossProfit": 282,
+              "quantity": 10
             },
             {
               "key": "sport_rim",
@@ -2321,11 +2321,11 @@
             },
             {
               "key": "other",
-              "sales": 204,
-              "netSales": 204,
+              "sales": 224,
+              "netSales": 224,
               "cost": 19.45,
-              "grossProfit": 184.55,
-              "quantity": 35
+              "grossProfit": 204.55,
+              "quantity": 37
             }
           ],
           "items": [
@@ -2390,6 +2390,16 @@
               "grossProfit": 135
             },
             {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPZT185515VD-26",
               "itemName": "ZETA 185/55/15 VERDANT 82V TL THAI (2026)",
@@ -2398,6 +2408,16 @@
               "netSales": 582,
               "cost": 512,
               "grossProfit": 70
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 1,
+              "sales": 110,
+              "netSales": 110,
+              "cost": 86,
+              "grossProfit": 24
             },
             {
               "category": "passenger_tire",
@@ -2513,7 +2533,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T09:48:23.133Z"
+      "lastCollectedAt": "2026-12-04T09:59:28.786Z"
     },
     "ST": {
       "days": {
@@ -3274,7 +3294,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T09:48:23.133Z"
+      "lastCollectedAt": "2026-12-04T09:59:28.786Z"
     },
     "SK": {
       "days": {
@@ -4015,7 +4035,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T09:48:23.133Z"
+      "lastCollectedAt": "2026-12-04T09:59:28.786Z"
     },
     "KM": {
       "days": {
@@ -4173,8 +4193,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T09:48:23.133Z"
+      "lastCollectedAt": "2026-12-04T09:59:28.786Z"
     }
   },
-  "updatedAt": "2026-12-04T09:48:23.133Z"
+  "updatedAt": "2026-12-04T09:59:28.786Z"
 }
