@@ -1341,7 +1341,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T07:36:50.159Z"
+      "lastCollectedAt": "2026-12-04T07:47:58.377Z"
     },
     "SR": {
       "days": {
@@ -2193,15 +2193,15 @@
           ]
         },
         "2026-12-04": {
-          "documents": 7,
+          "documents": 9,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1282,
-              "netSales": 1282,
+              "sales": 1322,
+              "netSales": 1322,
               "cost": 1064,
-              "grossProfit": 218,
-              "quantity": 8
+              "grossProfit": 258,
+              "quantity": 9
             },
             {
               "key": "sport_rim",
@@ -2213,22 +2213,32 @@
             },
             {
               "key": "foreman_item",
-              "sales": 385,
-              "netSales": 385,
-              "cost": 167.5,
-              "grossProfit": 217.5,
-              "quantity": 4
+              "sales": 585,
+              "netSales": 585,
+              "cost": 311.5,
+              "grossProfit": 273.5,
+              "quantity": 5
             },
             {
               "key": "other",
-              "sales": 184,
-              "netSales": 184,
-              "cost": 17.8,
-              "grossProfit": 166.2,
-              "quantity": 33
+              "sales": 204,
+              "netSales": 204,
+              "cost": 19.45,
+              "grossProfit": 184.55,
+              "quantity": 35
             }
           ],
           "items": [
+            {
+              "category": "passenger_tire",
+              "itemCode": "NSR195515",
+              "itemName": "USED TAYAR 195/55/15 -911",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
             {
               "category": "sport_rim",
               "itemCode": "US2617506",
@@ -2263,11 +2273,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 16,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 17,
+              "sales": 50,
+              "netSales": 50,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 50
             },
             {
               "category": "foreman_item",
@@ -2331,6 +2341,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "OAT-CVTF-FE",
+              "itemName": "OIL ATF TOYOTA CVT FE 4L",
+              "quantity": 1,
+              "sales": 200,
+              "netSales": 200,
+              "cost": 144,
+              "grossProfit": 56
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OETL15W40Q5000",
               "itemName": "TOTAL 15W40 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
@@ -2353,17 +2373,17 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 10,
-              "sales": 100,
-              "netSales": 100,
-              "cost": 16.5,
-              "grossProfit": 83.5
+              "quantity": 11,
+              "sales": 110,
+              "netSales": 110,
+              "cost": 18.15,
+              "grossProfit": 91.85
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T07:36:50.159Z"
+      "lastCollectedAt": "2026-12-04T07:47:58.377Z"
     },
     "ST": {
       "days": {
@@ -3064,7 +3084,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T07:36:50.159Z"
+      "lastCollectedAt": "2026-12-04T07:47:58.377Z"
     },
     "SK": {
       "days": {
@@ -3619,10 +3639,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2248,
-              "netSales": 2248,
+              "sales": 2298,
+              "netSales": 2298,
               "cost": 1982,
-              "grossProfit": 266,
+              "grossProfit": 316,
               "quantity": 10
             },
             {
@@ -3643,10 +3663,10 @@
             },
             {
               "key": "other",
-              "sales": 172,
-              "netSales": 172,
+              "sales": 122,
+              "netSales": 122,
               "cost": 6.5,
-              "grossProfit": 165.5,
+              "grossProfit": 115.5,
               "quantity": 27
             }
           ],
@@ -3656,20 +3676,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 3,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 0
             },
             {
               "category": "other",
@@ -3736,10 +3756,10 @@
               "itemCode": "TPWR185515R330-26",
               "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
               "quantity": 2,
-              "sales": 176,
-              "netSales": 176,
+              "sales": 226,
+              "netSales": 226,
               "cost": 170,
-              "grossProfit": 6
+              "grossProfit": 56
             },
             {
               "category": "foreman_item",
@@ -3805,7 +3825,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T07:36:50.159Z"
+      "lastCollectedAt": "2026-12-04T07:47:58.377Z"
     },
     "KM": {
       "days": {
@@ -3963,8 +3983,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T07:36:50.159Z"
+      "lastCollectedAt": "2026-12-04T07:47:58.377Z"
     }
   },
-  "updatedAt": "2026-12-04T07:36:50.159Z"
+  "updatedAt": "2026-12-04T07:47:58.377Z"
 }
