@@ -1211,7 +1211,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T05:23:46.487Z"
+      "lastCollectedAt": "2026-12-04T05:35:52.832Z"
     },
     "SR": {
       "days": {
@@ -2223,7 +2223,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T05:23:46.487Z"
+      "lastCollectedAt": "2026-12-04T05:35:52.832Z"
     },
     "ST": {
       "days": {
@@ -2734,23 +2734,23 @@
           ]
         },
         "2026-12-04": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1696,
-              "netSales": 1696,
-              "cost": 1628,
-              "grossProfit": 68,
+              "sales": 1986,
+              "netSales": 1986,
+              "cost": 1820,
+              "grossProfit": 166,
               "quantity": 8
             },
             {
               "key": "sport_rim",
               "sales": 688,
               "netSales": 688,
-              "cost": 887,
-              "grossProfit": -199,
-              "quantity": 1
+              "cost": 687,
+              "grossProfit": 1,
+              "quantity": 0
             },
             {
               "key": "foreman_item",
@@ -2762,23 +2762,33 @@
             },
             {
               "key": "other",
-              "sales": 398,
-              "netSales": 398,
-              "cost": 71.2,
-              "grossProfit": 326.8,
-              "quantity": 25
+              "sales": 308,
+              "netSales": 308,
+              "cost": 21.2,
+              "grossProfit": 286.8,
+              "quantity": 24
             }
           ],
           "items": [
             {
               "category": "sport_rim",
+              "itemCode": "US2612224",
+              "itemName": "USED SPORT RIM 16X6JJ PCD100",
+              "quantity": -1,
+              "sales": -200,
+              "netSales": -200,
+              "cost": -200,
+              "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SIMPGB1641TC105X",
               "itemName": "SPORT RIM 16X7 4X100 ET38 GLOSSY BLACK TC105X-02929-1317",
               "quantity": 1,
-              "sales": 688,
-              "netSales": 688,
+              "sales": 888,
+              "netSales": 888,
               "cost": 887,
-              "grossProfit": -199
+              "grossProfit": 1
             },
             {
               "category": "other",
@@ -2795,30 +2805,30 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 40
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
+              "quantity": 4,
               "sales": 60,
               "netSales": 60,
               "cost": 0,
               "grossProfit": 60
             },
             {
-              "category": "other",
-              "itemCode": "ADJCHM",
-              "itemName": "ADJUST CAMBER",
+              "category": "passenger_tire",
+              "itemCode": "TPYH195016V701-26",
+              "itemName": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 JP (2026)",
               "quantity": 2,
-              "sales": 50,
-              "netSales": 50,
-              "cost": 50,
-              "grossProfit": 0
+              "sales": 536,
+              "netSales": 536,
+              "cost": 526,
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
@@ -2835,20 +2845,10 @@
               "itemCode": "TPTY195016CR1",
               "itemName": "TOYO 195/50/16 PXCR1 84V (2026)",
               "quantity": 4,
-              "sales": 1072,
-              "netSales": 1072,
+              "sales": 1142,
+              "netSales": 1142,
               "cost": 1016,
-              "grossProfit": 56
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPGN176514GC5-26",
-              "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
-              "quantity": 2,
-              "sales": 316,
-              "netSales": 316,
-              "cost": 334,
-              "grossProfit": -18
+              "grossProfit": 126
             },
             {
               "category": "foreman_item",
@@ -2914,7 +2914,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T05:23:46.487Z"
+      "lastCollectedAt": "2026-12-04T05:35:52.832Z"
     },
     "SK": {
       "days": {
@@ -3635,7 +3635,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T05:23:46.487Z"
+      "lastCollectedAt": "2026-12-04T05:35:52.832Z"
     },
     "KM": {
       "days": {
@@ -3793,8 +3793,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T05:23:46.487Z"
+      "lastCollectedAt": "2026-12-04T05:35:52.832Z"
     }
   },
-  "updatedAt": "2026-12-04T05:23:46.487Z"
+  "updatedAt": "2026-12-04T05:35:52.832Z"
 }
