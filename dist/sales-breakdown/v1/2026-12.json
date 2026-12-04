@@ -955,11 +955,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1070,
-              "netSales": 1070,
-              "cost": 1030,
-              "grossProfit": 40,
-              "quantity": 4
+              "sales": 1230.73,
+              "netSales": 1230.73,
+              "cost": 1746,
+              "grossProfit": -515.27,
+              "quantity": 8
             },
             {
               "key": "sport_rim",
@@ -971,19 +971,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 610,
-              "netSales": 610,
+              "sales": 421.3,
+              "netSales": 421.3,
               "cost": 501.29,
-              "grossProfit": 108.71,
+              "grossProfit": -79.99,
               "quantity": 2
             },
             {
               "key": "other",
-              "sales": 170,
-              "netSales": 160.38,
-              "cost": 6.6,
-              "grossProfit": 153.78,
-              "quantity": 11
+              "sales": 197.97,
+              "netSales": 183.17,
+              "cost": 13.2,
+              "grossProfit": 169.97,
+              "quantity": 20
             }
           ],
           "items": [
@@ -991,77 +991,87 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 90,
-              "netSales": 83.34,
+              "quantity": 4,
+              "sales": 85.64,
+              "netSales": 76.76,
               "cost": 0,
-              "grossProfit": 83.34
+              "grossProfit": 76.76
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 37.04,
+              "quantity": 8,
+              "sales": 57.08,
+              "netSales": 51.16,
               "cost": 0,
-              "grossProfit": 37.04
+              "grossProfit": 51.16
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY185515CR1-26",
+              "itemName": "TOYO 185/55/15 82V PXCR1 82V (2026)",
+              "quantity": 4,
+              "sales": 491.74,
+              "netSales": 491.74,
+              "cost": 716,
+              "grossProfit": -224.26
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT195016UC7-26",
               "itemName": "CONTINENTAL 195/50/16 ULTRA CONTACT UC7 88V TH (2026)",
               "quantity": 2,
-              "sales": 620,
-              "netSales": 620,
+              "sales": 428.2,
+              "netSales": 428.2,
               "cost": 608,
-              "grossProfit": 12
+              "grossProfit": -179.8
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPBS185516TS-26",
               "itemName": "BRIDGESTONE 185/55/16 TECHNO SPORTS 83V TH (2026)",
               "quantity": 2,
-              "sales": 450,
-              "netSales": 450,
+              "sales": 310.79,
+              "netSales": 310.79,
               "cost": 422,
-              "grossProfit": 28
+              "grossProfit": -111.21
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKBRAKEPADHD",
               "itemName": "JTH BRAKE PAD FRT PERSONA VVT",
               "quantity": 1,
-              "sales": 140,
-              "netSales": 140,
+              "sales": 96.69,
+              "netSales": 96.69,
               "cost": 55,
-              "grossProfit": 85
+              "grossProfit": 41.69
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "quantity": 8,
+              "sales": 55.25,
+              "netSales": 55.25,
+              "cost": 13.2,
+              "grossProfit": 42.05
             },
             {
               "category": "foreman_item",
               "itemCode": "BAMHLPRDIN74",
               "itemName": "AMARON HI-LIFE BATTERY MF PRO DIN74L",
               "quantity": 1,
-              "sales": 470,
-              "netSales": 470,
+              "sales": 324.61,
+              "netSales": 324.61,
               "cost": 446.29,
-              "grossProfit": 23.71
+              "grossProfit": -121.68
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:45:03.416Z"
+      "lastCollectedAt": "2026-12-04T02:51:38.014Z"
     },
     "SR": {
       "days": {
@@ -1913,14 +1923,14 @@
           ]
         },
         "2026-12-04": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 195.86,
-              "netSales": 195.86,
+              "sales": 220,
+              "netSales": 220,
               "cost": 222,
-              "grossProfit": -26.14,
+              "grossProfit": -2,
               "quantity": 2
             },
             {
@@ -1933,18 +1943,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 31.16,
-              "netSales": 31.16,
+              "sales": 35,
+              "netSales": 35,
               "cost": 0,
-              "grossProfit": 31.16,
+              "grossProfit": 35,
               "quantity": 1
             },
             {
               "key": "other",
-              "sales": 56.98,
-              "netSales": 56.98,
+              "sales": 64,
+              "netSales": 64,
               "cost": 1.3,
-              "grossProfit": 55.68,
+              "grossProfit": 62.7,
               "quantity": 5
             }
           ],
@@ -1954,56 +1964,56 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 26.71,
-              "netSales": 26.71,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 26.71
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 2,
-              "sales": 17.81,
-              "netSales": 17.81,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 17.81
+              "grossProfit": 20
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 1,
-              "sales": 31.16,
-              "netSales": 31.16,
+              "sales": 35,
+              "netSales": 35,
               "cost": 0,
-              "grossProfit": 31.16
+              "grossProfit": 35
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPLF756514LH41",
               "itemName": "LAUFENN 175/65/14 LH41 82H (2026)",
               "quantity": 2,
-              "sales": 195.86,
-              "netSales": 195.86,
+              "sales": 220,
+              "netSales": 220,
               "cost": 222,
-              "grossProfit": -26.14
+              "grossProfit": -2
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 2,
-              "sales": 12.46,
-              "netSales": 12.46,
+              "sales": 14,
+              "netSales": 14,
               "cost": 1.3,
-              "grossProfit": 11.16
+              "grossProfit": 12.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:45:03.416Z"
+      "lastCollectedAt": "2026-12-04T02:51:38.014Z"
     },
     "ST": {
       "days": {
@@ -2553,7 +2563,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:45:03.416Z"
+      "lastCollectedAt": "2026-12-04T02:51:38.014Z"
     },
     "SK": {
       "days": {
@@ -3214,7 +3224,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:45:03.416Z"
+      "lastCollectedAt": "2026-12-04T02:51:38.014Z"
     },
     "KM": {
       "days": {
@@ -3372,8 +3382,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-04T02:45:03.416Z"
+      "lastCollectedAt": "2026-12-04T02:51:38.014Z"
     }
   },
-  "updatedAt": "2026-12-04T02:45:03.416Z"
+  "updatedAt": "2026-12-04T02:51:38.014Z"
 }
