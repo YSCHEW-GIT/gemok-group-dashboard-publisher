@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-05T05:47:27.794Z",
+  "updatedAt": "2026-12-05T06:52:48.462Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 229,
-      "quantity": 2222,
-      "stockValue": 446076.47000000003
+      "sku": 230,
+      "quantity": 2280,
+      "stockValue": 457512.47
     },
     {
       "key": "sport-rim",
@@ -42,9 +42,9 @@
     {
       "key": "absorber",
       "name": "Absorber",
-      "sku": 80,
-      "quantity": 131.5,
-      "stockValue": 25176.1
+      "sku": 79,
+      "quantity": 130.5,
+      "stockValue": 24986.1
     },
     {
       "key": "adj-absorber",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 75,
-      "quantity": 244,
-      "stockValue": 12635.95
+      "quantity": 243,
+      "stockValue": 12607.95
     },
     {
       "key": "brake-pump",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 793,
-      "quantity": 2039,
-      "stockValue": 181333.75
+      "sku": 794,
+      "quantity": 2040,
+      "stockValue": 181482.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 11113,
-      "stockValue": 60640.259999999995
+      "quantity": 11107,
+      "stockValue": 60630.35999999999
     },
     {
       "key": "non-stock-item",
@@ -1003,8 +1003,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 209,
+          "quantity": 12,
+          "cost": 212,
           "price": 218
         },
         {
@@ -1013,7 +1013,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 22,
-          "cost": 209,
+          "cost": 212,
           "price": 218
         }
       ]
@@ -1350,7 +1350,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 44,
+          "quantity": 42,
           "cost": 231,
           "price": 198
         },
@@ -1360,6 +1360,15 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 36,
+          "cost": 232,
+          "price": 208
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 12,
           "cost": 232,
           "price": 208
         }
@@ -2106,7 +2115,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 18,
           "cost": 167,
           "price": 138
         }
@@ -2142,6 +2151,15 @@
         {
           "rowKey": "default#1",
           "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 20,
+          "cost": 173,
+          "price": 148
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 20,
@@ -2185,6 +2203,25 @@
           "quantity": 16,
           "cost": 171,
           "price": 148
+        }
+      ]
+    },
+    {
+      "code": "TPGN195515GS5",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 14,
+          "cost": 171,
+          "price": 138
         }
       ]
     },
@@ -2389,7 +2426,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 67,
           "price": 78
         }
@@ -12513,25 +12550,6 @@
       ]
     },
     {
-      "code": "PABSVKAXIARR",
-      "groupKey": "absorber",
-      "groupName": "Absorber",
-      "brand": "",
-      "name": "VERKE ABSORBER P/AXIA VRM 14 RR 341M065 VR01 8013",
-      "spec": "83",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 190,
-          "price": 280
-        }
-      ]
-    },
-    {
       "code": "PABSVKBLMFRT",
       "groupKey": "absorber",
       "groupName": "Absorber",
@@ -16409,7 +16427,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 28,
           "price": 130
         }
@@ -43398,25 +43416,6 @@
       ]
     },
     {
-      "code": "US2617469",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X7 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 251,
-          "price": 251
-        }
-      ]
-    },
-    {
       "code": "US2617474",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -43755,6 +43754,25 @@
           "quantity": 1,
           "cost": 150,
           "price": 150
+        }
+      ]
+    },
+    {
+      "code": "US2617660",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 200
         }
       ]
     },
@@ -49004,6 +49022,25 @@
     },
     {
       "code": "US2621385",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US2621402",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
       "brand": "",
@@ -54608,7 +54645,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 524,
+          "quantity": 526,
           "cost": 1.65,
           "price": 10
         },
@@ -54626,7 +54663,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 422,
+          "quantity": 414,
           "cost": 1.65,
           "price": 10
         },
