@@ -1550,7 +1550,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:04:57.079Z"
+      "lastCollectedAt": "2026-12-05T02:11:04.062Z"
     },
     "SR": {
       "days": {
@@ -2641,15 +2641,15 @@
           ]
         },
         "2026-12-05": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 832,
-              "netSales": 832,
-              "cost": 928,
-              "grossProfit": -96,
-              "quantity": 4
+              "sales": 988,
+              "netSales": 988,
+              "cost": 1082,
+              "grossProfit": -94,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -2661,19 +2661,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 140,
+              "netSales": 140,
+              "cost": 92.5,
+              "grossProfit": 47.5,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 110,
-              "netSales": 110,
-              "cost": 6.6,
-              "grossProfit": 103.4,
-              "quantity": 9
+              "sales": 180,
+              "netSales": 180,
+              "cost": 9.9,
+              "grossProfit": 170.1,
+              "quantity": 14
             }
           ],
           "items": [
@@ -2681,21 +2681,31 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 60
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 2,
+              "sales": 156,
+              "netSales": 156,
+              "cost": 154,
+              "grossProfit": 2
             },
             {
               "category": "passenger_tire",
@@ -2708,20 +2718,40 @@
               "grossProfit": -96
             },
             {
+              "category": "foreman_item",
+              "itemCode": "POFCMAXIA",
+              "itemName": "OIL FILTER AXIA BEZZA P2A12",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 9.5,
+              "grossProfit": -9.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W30Q5000",
+              "itemName": "TOTAL 10W30 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 140,
+              "netSales": 140,
+              "cost": 83,
+              "grossProfit": 57
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 9.9,
+              "grossProfit": 50.1
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:04:57.079Z"
+      "lastCollectedAt": "2026-12-05T02:11:04.062Z"
     },
     "ST": {
       "days": {
@@ -3491,7 +3521,7 @@
           ]
         },
         "2026-12-05": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -3511,11 +3541,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 50,
+              "netSales": 50,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 50,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -3526,11 +3556,22 @@
               "quantity": 0
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 0,
+              "grossProfit": 50
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:04:57.079Z"
+      "lastCollectedAt": "2026-12-05T02:11:04.062Z"
     },
     "SK": {
       "days": {
@@ -4330,7 +4371,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:04:57.079Z"
+      "lastCollectedAt": "2026-12-05T02:11:04.062Z"
     },
     "KM": {
       "days": {
@@ -4526,8 +4567,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:04:57.079Z"
+      "lastCollectedAt": "2026-12-05T02:11:04.062Z"
     }
   },
-  "updatedAt": "2026-12-05T02:04:57.079Z"
+  "updatedAt": "2026-12-05T02:11:04.062Z"
 }
