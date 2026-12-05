@@ -1610,7 +1610,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:37:29.668Z"
+      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
     },
     "SR": {
       "days": {
@@ -2701,15 +2701,15 @@
           ]
         },
         "2026-12-05": {
-          "documents": 4,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2140,
-              "netSales": 2140,
-              "cost": 2186,
-              "grossProfit": -46,
-              "quantity": 14
+              "sales": 2620,
+              "netSales": 2620,
+              "cost": 2604,
+              "grossProfit": 16,
+              "quantity": 16
             },
             {
               "key": "sport_rim",
@@ -2721,19 +2721,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 140,
-              "netSales": 140,
-              "cost": 92.5,
-              "grossProfit": 47.5,
-              "quantity": 2
+              "sales": 340,
+              "netSales": 340,
+              "cost": 132.5,
+              "grossProfit": 207.5,
+              "quantity": 5
             },
             {
               "key": "other",
-              "sales": 510,
-              "netSales": 510,
+              "sales": 560,
+              "netSales": 560,
               "cost": 48.5,
-              "grossProfit": 461.5,
-              "quantity": 30
+              "grossProfit": 511.5,
+              "quantity": 33
             }
           ],
           "items": [
@@ -2761,21 +2761,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 5,
+              "sales": 150,
+              "netSales": 150,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 150
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 14,
-              "sales": 140,
-              "netSales": 140,
+              "quantity": 16,
+              "sales": 160,
+              "netSales": 160,
               "cost": 0,
-              "grossProfit": 140
+              "grossProfit": 160
             },
             {
               "category": "passenger_tire",
@@ -2818,6 +2818,16 @@
               "grossProfit": 40
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPAT215017XSPT",
+              "itemName": "ATLANDER 215/50/17 X SPORT 86W 95W XL (2026)",
+              "quantity": 2,
+              "sales": 480,
+              "netSales": 480,
+              "cost": 418,
+              "grossProfit": 62
+            },
+            {
               "category": "foreman_item",
               "itemCode": "POFCMAXIA",
               "itemName": "OIL FILTER AXIA BEZZA P2A12",
@@ -2836,6 +2846,36 @@
               "netSales": 140,
               "cost": 83,
               "grossProfit": 57
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKGREASE",
+              "itemName": "DRIVE SHAFT GREASE <400G>GSP",
+              "quantity": 1,
+              "sales": 25,
+              "netSales": 25,
+              "cost": 13,
+              "grossProfit": 12
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSR26120011",
+              "itemName": "DRIVE SHAFT COVER OUT VIOS NCP150 (SUSA)",
+              "quantity": 1,
+              "sales": 175,
+              "netSales": 175,
+              "cost": 23,
+              "grossProfit": 152
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSR26120012",
+              "itemName": "DRIVE SHAFT CLIP (SET) (SUSA)",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 4,
+              "grossProfit": -4
             },
             {
               "category": "other",
@@ -2871,7 +2911,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:37:29.668Z"
+      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
     },
     "ST": {
       "days": {
@@ -3701,7 +3741,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:37:29.668Z"
+      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
     },
     "SK": {
       "days": {
@@ -4541,7 +4581,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:37:29.668Z"
+      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
     },
     "KM": {
       "days": {
@@ -4737,8 +4777,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:37:29.668Z"
+      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
     }
   },
-  "updatedAt": "2026-12-05T02:37:29.668Z"
+  "updatedAt": "2026-12-05T02:43:35.652Z"
 }
