@@ -1970,7 +1970,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:25:13.896Z"
+      "lastCollectedAt": "2026-12-05T08:31:19.579Z"
     },
     "SR": {
       "days": {
@@ -3061,7 +3061,7 @@
           ]
         },
         "2026-12-05": {
-          "documents": 23,
+          "documents": 24,
           "categories": [
             {
               "key": "passenger_tire",
@@ -3230,7 +3230,7 @@
             {
               "category": "passenger_tire",
               "itemCode": "TPZT185515VD-26",
-              "itemName": "ZETA 185/55/15 VERDANT 82V TL THAI (2026)",
+              "itemName": "ZETA 185/55/15 VERDANT 82V TL (2026)",
               "quantity": 6,
               "sales": 838,
               "netSales": 838,
@@ -3551,7 +3551,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:25:13.896Z"
+      "lastCollectedAt": "2026-12-05T08:31:19.579Z"
     },
     "ST": {
       "days": {
@@ -4601,7 +4601,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:25:13.896Z"
+      "lastCollectedAt": "2026-12-05T08:31:19.579Z"
     },
     "SK": {
       "days": {
@@ -5345,35 +5345,35 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 3996,
-              "netSales": 3996,
-              "cost": 3742.08,
-              "grossProfit": 253.92,
-              "quantity": 26
+              "sales": 3759.36,
+              "netSales": 3759.36,
+              "cost": 4254.08,
+              "grossProfit": -494.72,
+              "quantity": 30
             },
             {
               "key": "sport_rim",
-              "sales": 770,
-              "netSales": 770,
-              "cost": 971,
-              "grossProfit": -201,
-              "quantity": 0
+              "sales": 1152.77,
+              "netSales": 1152.77,
+              "cost": 1721,
+              "grossProfit": -568.23,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
-              "sales": 981,
-              "netSales": 981,
+              "sales": 818.07,
+              "netSales": 818.07,
               "cost": 528,
-              "grossProfit": 453,
+              "grossProfit": 290.07,
               "quantity": 9
             },
             {
               "key": "other",
-              "sales": 853,
-              "netSales": 853,
-              "cost": 64.1,
-              "grossProfit": 788.9,
-              "quantity": 76
+              "sales": 869.8,
+              "netSales": 869.8,
+              "cost": 89.7,
+              "grossProfit": 780.1,
+              "quantity": 86
             }
           ],
           "items": [
@@ -5382,55 +5382,215 @@
               "itemCode": "US268372",
               "itemName": "USED SPORT RIM 16X7 5X114.3",
               "quantity": -1,
-              "sales": -318,
-              "netSales": -318,
+              "sales": -370.81,
+              "netSales": -370.81,
               "cost": 0,
-              "grossProfit": -318
+              "grossProfit": -370.81
             },
             {
               "category": "sport_rim",
               "itemCode": "SR7165113ET40-GM-ADVGT",
               "itemName": "SPORT RIM X350 HT 7X16 5X113 ET40 GUNMETAL MACHINE LIP MILLING WORD",
               "quantity": 1,
-              "sales": 1088,
-              "netSales": 1088,
+              "sales": 907.31,
+              "netSales": 907.31,
               "cost": 971,
-              "grossProfit": 117
+              "grossProfit": -63.69
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "SIMPLGM1541TNP7022",
+              "itemName": "TNP 7022 LIGHT GUNMETAL 15X6.5 4H100 ET40",
+              "quantity": 1,
+              "sales": 616.27,
+              "netSales": 616.27,
+              "cost": 750,
+              "grossProfit": -133.73
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 10,
-              "sales": 110,
-              "netSales": 110,
+              "quantity": 11,
+              "sales": 116.76,
+              "netSales": 116.76,
               "cost": 0,
-              "grossProfit": 110
+              "grossProfit": 116.76
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 30,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 34,
+              "sales": 133.44,
+              "netSales": 133.44,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 133.44
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 8.34,
+              "netSales": 8.34,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 8.34
             },
             {
               "category": "other",
               "itemCode": "SRVCHG",
               "itemName": "SERVICE CHARGE",
+              "quantity": 1,
+              "sales": 4.17,
+              "netSales": 4.17,
+              "cost": 0,
+              "grossProfit": 4.17
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "Adjust Camber",
+              "quantity": 4,
+              "sales": 83.4,
+              "netSales": 83.4,
+              "cost": 0,
+              "grossProfit": 83.4
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 37.53,
+              "netSales": 37.53,
+              "cost": 0,
+              "grossProfit": 37.53
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPZT185515VD-26",
+              "itemName": "ZETA 185/55/15 VERDANT 82V TL (2026)",
+              "quantity": 4,
+              "sales": 426.97,
+              "netSales": 426.97,
+              "cost": 512,
+              "grossProfit": -85.03
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 4,
+              "sales": 351.92,
+              "netSales": 351.92,
+              "cost": 304,
+              "grossProfit": 47.92
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWL186015ZFZ117",
+              "itemName": "WEST LAKE 185/60/15 84H ZUPER FLEX Z-117 (2026)",
+              "quantity": 2,
+              "sales": 288.54,
+              "netSales": 288.54,
+              "cost": 292.8,
+              "grossProfit": -4.26
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY185515PXCR1-26",
+              "itemName": "TOYO 185/55/15 PXCR1 82V M'SIA (2026)",
+              "quantity": 2,
+              "sales": 298.55,
+              "netSales": 298.55,
+              "cost": 380,
+              "grossProfit": -81.45
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY195515CR1",
+              "itemName": "TOYO 195/55/15 85V PXCR1 M'SIA (2026)",
+              "quantity": 8,
+              "sales": 994.04,
+              "netSales": 994.04,
+              "cost": 1304,
+              "grossProfit": -309.96
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPPT205516P01-26",
+              "itemName": "POWERTRAC 205/55/16 ECOCOMFORT P01 (2026)",
+              "quantity": 4,
+              "sales": 525.38,
+              "netSales": 525.38,
+              "cost": 427.28,
+              "grossProfit": 98.1
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN195515ALTGS5-26",
+              "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V (2026)",
+              "quantity": 2,
+              "sales": 280.2,
+              "netSales": 280.2,
+              "cost": 342,
+              "grossProfit": -61.8
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN185515ALTGC5-26",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GS5 85V (2026)",
+              "quantity": 4,
+              "sales": 593.76,
+              "netSales": 593.76,
+              "cost": 692,
+              "grossProfit": -98.24
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFCMPRT",
+              "itemName": "OIL FILTER PROTON SAGA 12V WIRA",
+              "quantity": 2,
+              "sales": 16.68,
+              "netSales": 16.68,
+              "cost": 9,
+              "grossProfit": 7.68
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPPLTMYVLGB",
+              "itemName": "BRAKE PAD P CD0046 LANTINUM MYV LG BEST AXIZ1.0 BEZZA",
+              "quantity": 1,
+              "sales": 75.05,
+              "netSales": 75.05,
+              "cost": 32,
+              "grossProfit": 43.05
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL5W30Q9000",
+              "itemName": "TOTAL 5W30 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 208.48,
+              "netSales": 208.48,
+              "cost": 171,
+              "grossProfit": 37.48
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
+              "quantity": 2,
+              "sales": 150.1,
+              "netSales": 150.1,
+              "cost": 56,
+              "grossProfit": 94.1
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSK26120004",
+              "itemName": "BULP 911",
               "quantity": 1,
               "sales": 5,
               "netSales": 5,
@@ -5438,210 +5598,70 @@
               "grossProfit": 5
             },
             {
-              "category": "other",
-              "itemCode": "ADJCHM",
-              "itemName": "Adjust Camber",
-              "quantity": 4,
-              "sales": 100,
-              "netSales": 100,
-              "cost": 0,
-              "grossProfit": 100
-            },
-            {
-              "category": "foreman_item",
-              "itemCode": "PWMSHP",
-              "itemName": "WORKMANSHIP",
-              "quantity": 1,
-              "sales": 45,
-              "netSales": 45,
-              "cost": 0,
-              "grossProfit": 45
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPWR176514R330-26",
-              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
-              "quantity": 4,
-              "sales": 422,
-              "netSales": 422,
-              "cost": 304,
-              "grossProfit": 118
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPWL186015ZFZ117",
-              "itemName": "WEST LAKE 185/60/15 84H ZUPER FLEX Z-117 (2026)",
-              "quantity": 2,
-              "sales": 346,
-              "netSales": 346,
-              "cost": 292.8,
-              "grossProfit": 53.2
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPTY185515PXCR1-26",
-              "itemName": "TOYO 185/55/15 PXCR1 82V M'SIA (2026)",
-              "quantity": 2,
-              "sales": 358,
-              "netSales": 358,
-              "cost": 380,
-              "grossProfit": -22
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPTY195515CR1",
-              "itemName": "TOYO 195/55/15 85V PXCR1 M'SIA (2026)",
-              "quantity": 8,
-              "sales": 1192,
-              "netSales": 1192,
-              "cost": 1304,
-              "grossProfit": -112
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPPT205516P01-26",
-              "itemName": "POWERTRAC 205/55/16 ECOCOMFORT P01 (2026)",
-              "quantity": 4,
-              "sales": 630,
-              "netSales": 630,
-              "cost": 427.28,
-              "grossProfit": 202.72
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPGN195515ALTGS5-26",
-              "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V (2026)",
-              "quantity": 2,
-              "sales": 336,
-              "netSales": 336,
-              "cost": 342,
-              "grossProfit": -6
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPGN185515ALTGC5-26",
-              "itemName": "GENERAL 185/55/15 ALTIMAX GS5 85V (2026)",
-              "quantity": 4,
-              "sales": 712,
-              "netSales": 712,
-              "cost": 692,
-              "grossProfit": 20
-            },
-            {
-              "category": "foreman_item",
-              "itemCode": "POFCMPRT",
-              "itemName": "OIL FILTER PROTON SAGA 12V WIRA",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 9,
-              "grossProfit": 11
-            },
-            {
-              "category": "foreman_item",
-              "itemCode": "PBPPLTMYVLGB",
-              "itemName": "BRAKE PAD P CD0046 LANTINUM MYV LG BEST AXIZ1.0 BEZZA",
-              "quantity": 1,
-              "sales": 90,
-              "netSales": 90,
-              "cost": 32,
-              "grossProfit": 58
-            },
-            {
-              "category": "foreman_item",
-              "itemCode": "OETL5W30Q9000",
-              "itemName": "TOTAL 5W30 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
-              "quantity": 1,
-              "sales": 250,
-              "netSales": 250,
-              "cost": 171,
-              "grossProfit": 79
-            },
-            {
-              "category": "foreman_item",
-              "itemCode": "OBFSRD4",
-              "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
-              "quantity": 2,
-              "sales": 180,
-              "netSales": 180,
-              "cost": 56,
-              "grossProfit": 124
-            },
-            {
-              "category": "foreman_item",
-              "itemCode": "NSK26120004",
-              "itemName": "BULP 911",
-              "quantity": 1,
-              "sales": 6,
-              "netSales": 6,
-              "cost": 0,
-              "grossProfit": 6
-            },
-            {
               "category": "foreman_item",
               "itemCode": "NSK26120005",
               "itemName": "DRIVE SHAFT LH ODM 8106 PROTON SAGA",
               "quantity": 1,
-              "sales": 390,
-              "netSales": 390,
+              "sales": 325.23,
+              "netSales": 325.23,
               "cost": 260,
-              "grossProfit": 130
+              "grossProfit": 65.23
             },
             {
               "category": "other",
               "itemCode": "MNCPR12V",
               "itemName": "CAMBER NUT PROTON (17MM)",
               "quantity": 2,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 75.05,
+              "netSales": 75.05,
               "cost": 5.2,
-              "grossProfit": 84.8
+              "grossProfit": 69.85
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 12,
-              "sales": 118,
-              "netSales": 118,
+              "sales": 98.41,
+              "netSales": 98.41,
               "cost": 4.8,
-              "grossProfit": 113.2
+              "grossProfit": 93.61
             },
             {
               "category": "other",
               "itemCode": "MNW2150S",
               "itemName": "RAYS WHEEL NUT 1.50 (20) SHORT",
-              "quantity": 1,
-              "sales": 80,
-              "netSales": 80,
-              "cost": 19,
-              "grossProfit": 61
+              "quantity": 2,
+              "sales": 133.42,
+              "netSales": 133.42,
+              "cost": 38,
+              "grossProfit": 95.42
             },
             {
               "category": "other",
               "itemCode": "MRC7367",
               "itemName": "RINGCONE 7367 (CH13) - WAJA GEN2 CITRA KIA MAZDA3 PERSONA",
               "quantity": 1,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 66.71,
+              "netSales": 66.71,
               "cost": 12,
-              "grossProfit": 68
+              "grossProfit": 54.71
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 14,
-              "sales": 140,
-              "netSales": 140,
-              "cost": 23.1,
-              "grossProfit": 116.9
+              "quantity": 18,
+              "sales": 150.1,
+              "netSales": 150.1,
+              "cost": 29.7,
+              "grossProfit": 120.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:25:13.896Z"
+      "lastCollectedAt": "2026-12-05T08:31:19.579Z"
     },
     "KM": {
       "days": {
@@ -5837,8 +5857,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:25:13.896Z"
+      "lastCollectedAt": "2026-12-05T08:31:19.579Z"
     }
   },
-  "updatedAt": "2026-12-05T08:25:13.896Z"
+  "updatedAt": "2026-12-05T08:31:19.579Z"
 }
