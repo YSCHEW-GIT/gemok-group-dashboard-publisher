@@ -1970,7 +1970,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:49:38.727Z"
+      "lastCollectedAt": "2026-12-05T08:55:45.148Z"
     },
     "SR": {
       "days": {
@@ -3061,15 +3061,15 @@
           ]
         },
         "2026-12-05": {
-          "documents": 24,
+          "documents": 25,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4738,
-              "netSales": 4738,
-              "cost": 4222,
-              "grossProfit": 516,
-              "quantity": 32
+              "sales": 5570,
+              "netSales": 5570,
+              "cost": 5150,
+              "grossProfit": 420,
+              "quantity": 36
             },
             {
               "key": "sport_rim",
@@ -3089,11 +3089,11 @@
             },
             {
               "key": "other",
-              "sales": 1354,
-              "netSales": 1354,
-              "cost": 348.8,
-              "grossProfit": 1005.2,
-              "quantity": 109
+              "sales": 1452,
+              "netSales": 1452,
+              "cost": 351.4,
+              "grossProfit": 1100.6,
+              "quantity": 118
             }
           ],
           "items": [
@@ -3161,21 +3161,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 15,
-              "sales": 180,
-              "netSales": 180,
+              "quantity": 16,
+              "sales": 210,
+              "netSales": 210,
               "cost": 0,
-              "grossProfit": 180
+              "grossProfit": 210
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 44,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 48,
+              "sales": 160,
+              "netSales": 160,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 160
             },
             {
               "category": "other",
@@ -3271,11 +3271,11 @@
               "category": "passenger_tire",
               "itemCode": "TPCT195515CC7",
               "itemName": "CONTINENTAL 195/55/15 CC7 (2026)",
-              "quantity": 4,
-              "sales": 902,
-              "netSales": 902,
-              "cost": 928,
-              "grossProfit": -26
+              "quantity": 8,
+              "sales": 1734,
+              "netSales": 1734,
+              "cost": 1856,
+              "grossProfit": -122
             },
             {
               "category": "passenger_tire",
@@ -3511,11 +3511,11 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 2,
-              "sales": 14,
-              "netSales": 14,
-              "cost": 1.3,
-              "grossProfit": 12.7
+              "quantity": 6,
+              "sales": 42,
+              "netSales": 42,
+              "cost": 3.9,
+              "grossProfit": 38.1
             },
             {
               "category": "foreman_item",
@@ -3551,7 +3551,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:49:38.727Z"
+      "lastCollectedAt": "2026-12-05T08:55:45.148Z"
     },
     "ST": {
       "days": {
@@ -4601,7 +4601,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:49:38.727Z"
+      "lastCollectedAt": "2026-12-05T08:55:45.148Z"
     },
     "SK": {
       "days": {
@@ -5353,10 +5353,10 @@
             },
             {
               "key": "sport_rim",
-              "sales": 1258,
-              "netSales": 1258,
-              "cost": 1721,
-              "grossProfit": -463,
+              "sales": 1158,
+              "netSales": 1158,
+              "cost": 1570,
+              "grossProfit": -412,
               "quantity": 0
             },
             {
@@ -5369,23 +5369,23 @@
             },
             {
               "key": "other",
-              "sales": 1023,
-              "netSales": 1023,
-              "cost": 89.7,
-              "grossProfit": 933.3,
-              "quantity": 91
+              "sales": 1093,
+              "netSales": 1093,
+              "cost": 101.7,
+              "grossProfit": 991.3,
+              "quantity": 92
             }
           ],
           "items": [
             {
               "category": "sport_rim",
               "itemCode": "US268381",
-              "itemName": "USED SPORT RIM 15X6.5 4X100",
+              "itemName": "USED SPORT RIM 14X5.5 4X100",
               "quantity": -1,
-              "sales": -251,
-              "netSales": -251,
-              "cost": 0,
-              "grossProfit": -251
+              "sales": -151,
+              "netSales": -151,
+              "cost": -151,
+              "grossProfit": 0
             },
             {
               "category": "sport_rim",
@@ -5412,10 +5412,10 @@
               "itemCode": "SIMPLGM1541TNP7022",
               "itemName": "TNP 7022 LIGHT GUNMETAL 15X6.5 4H100 ET40",
               "quantity": 1,
-              "sales": 739,
-              "netSales": 739,
+              "sales": 539,
+              "netSales": 539,
               "cost": 750,
-              "grossProfit": -11
+              "grossProfit": -211
             },
             {
               "category": "other",
@@ -5666,12 +5666,22 @@
               "netSales": 180,
               "cost": 29.7,
               "grossProfit": 150.3
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 1,
+              "sales": 70,
+              "netSales": 70,
+              "cost": 12,
+              "grossProfit": 58
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:49:38.727Z"
+      "lastCollectedAt": "2026-12-05T08:55:45.148Z"
     },
     "KM": {
       "days": {
@@ -5867,8 +5877,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T08:49:38.727Z"
+      "lastCollectedAt": "2026-12-05T08:55:45.148Z"
     }
   },
-  "updatedAt": "2026-12-05T08:49:38.727Z"
+  "updatedAt": "2026-12-05T08:55:45.148Z"
 }
