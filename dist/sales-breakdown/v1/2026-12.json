@@ -1528,11 +1528,11 @@
             },
             {
               "key": "other",
-              "sales": 1389.21,
-              "netSales": 1358.87,
+              "sales": 1407.21,
+              "netSales": 1375.54,
               "cost": 197.7,
-              "grossProfit": 1161.17,
-              "quantity": 184
+              "grossProfit": 1177.84,
+              "quantity": 185
             }
           ],
           "items": [
@@ -1655,6 +1655,16 @@
               "netSales": 37.02,
               "cost": 0,
               "grossProfit": 37.02
+            },
+            {
+              "category": "other",
+              "itemCode": "SRVCHG",
+              "itemName": "SERVICE CHARGE",
+              "quantity": 1,
+              "sales": 17.99,
+              "netSales": 16.66,
+              "cost": 0,
+              "grossProfit": 16.66
             },
             {
               "category": "other",
@@ -1891,10 +1901,10 @@
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 56,
-              "sales": 559.69,
-              "netSales": 559.69,
+              "sales": 559.7,
+              "netSales": 559.7,
               "cost": 92.4,
-              "grossProfit": 467.29
+              "grossProfit": 467.3
             },
             {
               "category": "other",
@@ -1920,7 +1930,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T06:07:51.616Z"
+      "lastCollectedAt": "2026-12-05T06:13:57.233Z"
     },
     "SR": {
       "days": {
@@ -3031,11 +3041,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1167,
-              "netSales": 1167,
-              "cost": 556,
-              "grossProfit": 611,
-              "quantity": 13
+              "sales": 1417,
+              "netSales": 1417,
+              "cost": 709,
+              "grossProfit": 708,
+              "quantity": 15
             },
             {
               "key": "other",
@@ -3339,6 +3349,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "NSR26120015",
+              "itemName": "555 TIE ROD END TOYOTA AVANZA (SUSA)",
+              "quantity": 1,
+              "sales": 150,
+              "netSales": 150,
+              "cost": 125,
+              "grossProfit": 25
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "NSR26120014",
               "itemName": "STEERING RACK RUBBER KIT (3PCS) MYVI, MYVI LB, VIVA, ALZA (SUSA)",
               "quantity": 1,
@@ -3426,12 +3446,22 @@
               "netSales": 5,
               "cost": 1,
               "grossProfit": 4
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPBNC0038FPLT",
+              "itemName": "BNC BRAKE PAD KENARI KELISA CD0038 FR-PLT",
+              "quantity": 1,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 28,
+              "grossProfit": 72
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T06:07:51.616Z"
+      "lastCollectedAt": "2026-12-05T06:13:57.233Z"
     },
     "ST": {
       "days": {
@@ -4201,7 +4231,7 @@
           ]
         },
         "2026-12-05": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
@@ -4221,19 +4251,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 770,
-              "netSales": 770,
-              "cost": 220,
-              "grossProfit": 550,
-              "quantity": 6
+              "sales": 850,
+              "netSales": 850,
+              "cost": 275,
+              "grossProfit": 575,
+              "quantity": 7
             },
             {
               "key": "other",
-              "sales": 478,
-              "netSales": 478,
+              "sales": 518,
+              "netSales": 518,
               "cost": 38.1,
-              "grossProfit": 439.9,
-              "quantity": 38
+              "grossProfit": 479.9,
+              "quantity": 39
             }
           ],
           "items": [
@@ -4278,6 +4308,16 @@
               "grossProfit": 40
             },
             {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
@@ -4306,6 +4346,16 @@
               "netSales": 596,
               "cost": 716,
               "grossProfit": -120
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSK121025",
+              "itemName": "BRAKE PIN",
+              "quantity": 1,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 55,
+              "grossProfit": 25
             },
             {
               "category": "foreman_item",
@@ -4381,7 +4431,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T06:07:51.616Z"
+      "lastCollectedAt": "2026-12-05T06:13:57.233Z"
     },
     "SK": {
       "days": {
@@ -5381,7 +5431,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T06:07:51.616Z"
+      "lastCollectedAt": "2026-12-05T06:13:57.233Z"
     },
     "KM": {
       "days": {
@@ -5577,8 +5627,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T06:07:51.616Z"
+      "lastCollectedAt": "2026-12-05T06:13:57.233Z"
     }
   },
-  "updatedAt": "2026-12-05T06:07:51.616Z"
+  "updatedAt": "2026-12-05T06:13:57.233Z"
 }
