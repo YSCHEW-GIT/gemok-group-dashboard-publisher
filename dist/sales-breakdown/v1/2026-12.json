@@ -1500,23 +1500,23 @@
           ]
         },
         "2026-12-05": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1376,
-              "netSales": 1376,
-              "cost": 1194,
-              "grossProfit": 182,
-              "quantity": 8
+              "sales": 2008,
+              "netSales": 2008,
+              "cost": 1882,
+              "grossProfit": 126,
+              "quantity": 12
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 588,
+              "netSales": 588,
+              "cost": 650,
+              "grossProfit": -62,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -1528,11 +1528,11 @@
             },
             {
               "key": "other",
-              "sales": 190,
-              "netSales": 180.38,
-              "cost": 9.9,
-              "grossProfit": 170.48,
-              "quantity": 14
+              "sales": 540,
+              "netSales": 522.98,
+              "cost": 68.5,
+              "grossProfit": 454.48,
+              "quantity": 48
             }
           ],
           "items": [
@@ -1545,6 +1545,26 @@
               "netSales": 100,
               "cost": 0,
               "grossProfit": 100
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "SIMPDB2T1581CE28",
+              "itemName": "SPORT RIM 15X6.5 8X100/114 ET40 DARK BRONZE-CE28",
+              "quantity": 1,
+              "sales": 588,
+              "netSales": 588,
+              "cost": 650,
+              "grossProfit": -62
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 3,
+              "sales": 90,
+              "netSales": 83.34,
+              "cost": 0,
+              "grossProfit": 83.34
             },
             {
               "category": "other",
@@ -1560,21 +1580,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 55.56,
+              "quantity": 10,
+              "sales": 100,
+              "netSales": 92.6,
               "cost": 0,
-              "grossProfit": 55.56
-            },
-            {
-              "category": "other",
-              "itemCode": "ALGNF",
-              "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 27.78,
-              "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 92.6
             },
             {
               "category": "passenger_tire",
@@ -1588,6 +1598,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPGN185515GC5-26",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V CN (2026)",
+              "quantity": 4,
+              "sales": 632,
+              "netSales": 632,
+              "cost": 688,
+              "grossProfit": -56
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPAT215017X86-26",
               "itemName": "ATLANDER 215/50/17 XSPORT-86 BSW 95W TH (2026)",
               "quantity": 4,
@@ -1598,19 +1618,39 @@
             },
             {
               "category": "other",
+              "itemCode": "MNRWRY150BLK",
+              "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
+              "quantity": 20,
+              "sales": 110,
+              "netSales": 110,
+              "cost": 40,
+              "grossProfit": 70
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
-              "cost": 9.9,
-              "grossProfit": 50.1
+              "quantity": 10,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 16.5,
+              "grossProfit": 83.5
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 4,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 12,
+              "grossProfit": 88
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
+      "lastCollectedAt": "2026-12-05T02:49:40.975Z"
     },
     "SR": {
       "days": {
@@ -2911,7 +2951,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
+      "lastCollectedAt": "2026-12-05T02:49:40.975Z"
     },
     "ST": {
       "days": {
@@ -3741,7 +3781,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
+      "lastCollectedAt": "2026-12-05T02:49:40.975Z"
     },
     "SK": {
       "days": {
@@ -4481,15 +4521,15 @@
           ]
         },
         "2026-12-05": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 298,
-              "netSales": 298,
-              "cost": 380,
-              "grossProfit": -82,
-              "quantity": 2
+              "sales": 650,
+              "netSales": 650,
+              "cost": 684,
+              "grossProfit": -34,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -4501,19 +4541,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 250,
-              "netSales": 250,
-              "cost": 175.5,
-              "grossProfit": 74.5,
-              "quantity": 2
+              "sales": 340,
+              "netSales": 340,
+              "cost": 203.5,
+              "grossProfit": 136.5,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 150,
-              "netSales": 150,
-              "cost": 0.8,
-              "grossProfit": 149.2,
-              "quantity": 10
+              "sales": 258,
+              "netSales": 258,
+              "cost": 2.4,
+              "grossProfit": 255.6,
+              "quantity": 19
             }
           ],
           "items": [
@@ -4521,21 +4561,31 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 70,
-              "netSales": 70,
+              "quantity": 3,
+              "sales": 100,
+              "netSales": 100,
               "cost": 0,
-              "grossProfit": 70
+              "grossProfit": 100
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 10,
+              "sales": 100,
+              "netSales": 100,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 100
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 4,
+              "sales": 352,
+              "netSales": 352,
+              "cost": 304,
+              "grossProfit": 48
             },
             {
               "category": "passenger_tire",
@@ -4568,20 +4618,30 @@
               "grossProfit": 79
             },
             {
+              "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 28,
+              "grossProfit": 62
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 0.8,
-              "grossProfit": 19.2
+              "quantity": 6,
+              "sales": 58,
+              "netSales": 58,
+              "cost": 2.4,
+              "grossProfit": 55.6
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
+      "lastCollectedAt": "2026-12-05T02:49:40.975Z"
     },
     "KM": {
       "days": {
@@ -4777,8 +4837,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T02:43:35.652Z"
+      "lastCollectedAt": "2026-12-05T02:49:40.975Z"
     }
   },
-  "updatedAt": "2026-12-05T02:43:35.652Z"
+  "updatedAt": "2026-12-05T02:49:40.975Z"
 }
