@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-05T04:41:47.768Z",
+  "updatedAt": "2026-12-05T05:47:27.794Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 227,
-      "quantity": 2198,
-      "stockValue": 438876.43
+      "sku": 229,
+      "quantity": 2222,
+      "stockValue": 446076.47000000003
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 334,
-      "quantity": 634,
-      "stockValue": 344873.52
+      "sku": 333,
+      "quantity": 632,
+      "stockValue": 343293.52
     },
     {
       "key": "absorber",
@@ -57,8 +57,8 @@
       "key": "spring",
       "name": "Spring",
       "sku": 60,
-      "quantity": 216,
-      "stockValue": 42040.04
+      "quantity": 227,
+      "stockValue": 43230.04
     },
     {
       "key": "brake-caliper",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2059,
-      "stockValue": 147851.08
+      "quantity": 2058,
+      "stockValue": 147823.08
     },
     {
       "key": "oil-filter",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 639,
-      "quantity": 2942.5,
-      "stockValue": 106980.74999999999
+      "quantity": 2941.5,
+      "stockValue": 106948.74999999999
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 792,
-      "quantity": 2038,
-      "stockValue": 181183.75
+      "sku": 793,
+      "quantity": 2039,
+      "stockValue": 181333.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 11168,
-      "stockValue": 60801.159999999996
+      "quantity": 11113,
+      "stockValue": 60640.259999999995
     },
     {
       "key": "non-stock-item",
@@ -674,18 +674,9 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "ATLANDER 215/45R17 91W XSPORT-86 BSW (2026)",
+      "name": "ATLANDER 215/45/17 91W XSPORT-86 BSW (2026)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 190,
-          "price": 0
-        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -987,6 +978,15 @@
           "quantity": 4,
           "cost": 243.66,
           "price": 258
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 244,
+          "price": 278
         }
       ]
     },
@@ -1004,7 +1004,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 2,
-          "cost": 208.12,
+          "cost": 209,
           "price": 218
         },
         {
@@ -1012,8 +1012,8 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 208.12,
+          "quantity": 22,
+          "cost": 209,
           "price": 218
         }
       ]
@@ -1090,6 +1090,15 @@
           "quantity": 4,
           "cost": 316.54,
           "price": 328
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 317,
+          "price": 358
         }
       ]
     },
@@ -2116,7 +2125,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 173,
           "price": 158
         }
@@ -2286,7 +2295,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 367,
           "price": 417
         },
@@ -2637,6 +2646,25 @@
           "quantity": 8,
           "cost": 560,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "TPMC245020P5-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "MICHELIN 245/50/20 PRIMACY 5 102W CN (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 834.96,
+          "price": 880
         }
       ]
     },
@@ -3122,7 +3150,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 14,
           "cost": 200,
           "price": 0
         },
@@ -4680,7 +4708,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 33,
+          "quantity": 31,
           "cost": 86,
           "price": 88
         },
@@ -4915,7 +4943,7 @@
           "location": "",
           "quantity": 4,
           "cost": 223,
-          "price": 268
+          "price": 238
         }
       ]
     },
@@ -5092,6 +5120,25 @@
           "quantity": 4,
           "cost": 317,
           "price": 380
+        }
+      ]
+    },
+    {
+      "code": "TPYH226517V03A-25",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "YOKOHAMA 225/65/17 V03A (2025)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SK",
+          "company": "G Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 234.65,
+          "price": 238
         }
       ]
     },
@@ -9001,7 +9048,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 820,
           "price": 688
         }
@@ -9991,25 +10038,6 @@
           "location": "",
           "quantity": 1,
           "cost": 688,
-          "price": 488
-        }
-      ]
-    },
-    {
-      "code": "SR157044H-HBM-ADVGT",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7.0 4X114.3 ET38 HYPER BLACK ML WSR GT-B22 (ADV GT)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 760,
           "price": 488
         }
       ]
@@ -15155,7 +15183,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 16,
           "cost": 59.5,
           "price": 0
         }
@@ -15451,6 +15479,15 @@
       "name": "D2 SPORT SPRING MYVI NEW 2018",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 238,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -18347,7 +18384,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 40,
+          "quantity": 39,
           "cost": 28,
           "price": 90
         },
@@ -27469,7 +27506,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 32,
           "price": 80
         }
@@ -43703,6 +43740,25 @@
       ]
     },
     {
+      "code": "US2617656",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 14X6 4X114.3",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 150,
+          "price": 150
+        }
+      ]
+    },
+    {
       "code": "US2617712",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -50785,7 +50841,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 116,
+          "quantity": 114,
           "cost": 3.5,
           "price": 35
         }
@@ -51646,7 +51702,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 384,
+          "quantity": 364,
           "cost": 2,
           "price": 150
         },
@@ -52042,7 +52098,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 35,
+          "quantity": 34,
           "cost": 32,
           "price": 100
         }
@@ -53485,7 +53541,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 70,
+          "quantity": 66,
           "cost": 3,
           "price": 100
         },
@@ -53866,7 +53922,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 10,
           "cost": 12,
           "price": 80
         },
@@ -54552,7 +54608,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 544,
+          "quantity": 524,
           "cost": 1.65,
           "price": 10
         },
@@ -54561,7 +54617,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 135,
+          "quantity": 133,
           "cost": 1.65,
           "price": 10
         },
@@ -54570,7 +54626,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 424,
+          "quantity": 422,
           "cost": 1.65,
           "price": 10
         },
@@ -54579,7 +54635,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1112,
+          "quantity": 1110,
           "cost": 1.65,
           "price": 10
         }
@@ -54598,7 +54654,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 48,
+          "quantity": 47,
           "cost": 15,
           "price": 50
         },
