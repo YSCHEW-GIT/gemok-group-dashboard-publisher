@@ -1960,7 +1960,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T07:44:31.557Z"
+      "lastCollectedAt": "2026-12-05T07:50:37.784Z"
     },
     "SR": {
       "days": {
@@ -3051,7 +3051,7 @@
           ]
         },
         "2026-12-05": {
-          "documents": 20,
+          "documents": 21,
           "categories": [
             {
               "key": "passenger_tire",
@@ -3071,19 +3071,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1685,
-              "netSales": 1685,
-              "cost": 899,
-              "grossProfit": 786,
-              "quantity": 16
+              "sales": 1865,
+              "netSales": 1865,
+              "cost": 963.8,
+              "grossProfit": 901.2,
+              "quantity": 19
             },
             {
               "key": "other",
-              "sales": 1240,
-              "netSales": 1240,
+              "sales": 1290,
+              "netSales": 1290,
               "cost": 344.2,
-              "grossProfit": 895.8,
-              "quantity": 94
+              "grossProfit": 945.8,
+              "quantity": 99
             }
           ],
           "items": [
@@ -3161,21 +3161,21 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 36,
-              "sales": 80,
-              "netSales": 80,
+              "quantity": 40,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 120
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
-              "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 20
             },
             {
               "category": "foreman_item",
@@ -3336,6 +3336,16 @@
               "netSales": 150,
               "cost": 80,
               "grossProfit": 70
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAOFP2D3GR",
+              "itemName": "PERODUA AUTO OIL D3-SP 1L GREEN (20K)",
+              "quantity": 3,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 64.8,
+              "grossProfit": 115.2
             },
             {
               "category": "foreman_item",
@@ -3521,7 +3531,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T07:44:31.557Z"
+      "lastCollectedAt": "2026-12-05T07:50:37.784Z"
     },
     "ST": {
       "days": {
@@ -4291,23 +4301,23 @@
           ]
         },
         "2026-12-05": {
-          "documents": 15,
+          "documents": 16,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 5294,
-              "netSales": 5294,
-              "cost": 5468,
-              "grossProfit": -174,
-              "quantity": 28
+              "sales": 5960,
+              "netSales": 5960,
+              "cost": 6120,
+              "grossProfit": -160,
+              "quantity": 32
             },
             {
               "key": "sport_rim",
               "sales": 1176,
               "netSales": 1176,
-              "cost": 1371,
-              "grossProfit": -195,
-              "quantity": 2
+              "cost": 1171,
+              "grossProfit": 5,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -4319,14 +4329,24 @@
             },
             {
               "key": "other",
-              "sales": 988,
-              "netSales": 988,
-              "cost": 96.7,
-              "grossProfit": 891.3,
-              "quantity": 57
+              "sales": 1028,
+              "netSales": 1028,
+              "cost": 103.3,
+              "grossProfit": 924.7,
+              "quantity": 66
             }
           ],
           "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "US2612239",
+              "itemName": "USED SPORT RIM 15X5JJ PCD100",
+              "quantity": -1,
+              "sales": -200,
+              "netSales": -200,
+              "cost": -200,
+              "grossProfit": 0
+            },
             {
               "category": "sport_rim",
               "itemCode": "SR157041-DHB-RE30",
@@ -4342,10 +4362,10 @@
               "itemCode": "SR15658GM+CPLP-CE28",
               "itemName": "SPORT RIM 15X6.5 8X100/114.3 ET40 GM+CPLP (JW-C28)",
               "quantity": 1,
-              "sales": 588,
-              "netSales": 588,
+              "sales": 788,
+              "netSales": 788,
               "cost": 650,
-              "grossProfit": -62
+              "grossProfit": 138
             },
             {
               "category": "foreman_item",
@@ -4361,7 +4381,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 11,
+              "quantity": 12,
               "sales": 240,
               "netSales": 240,
               "cost": 0,
@@ -4371,7 +4391,7 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 22,
+              "quantity": 26,
               "sales": 120,
               "netSales": 120,
               "cost": 0,
@@ -4412,10 +4432,20 @@
               "itemCode": "TPTY185515CR1",
               "itemName": "TOYO 185/55/15 82V PXCR1 TOYO TIRES M'SIA (2026)",
               "quantity": 4,
+              "sales": 666,
+              "netSales": 666,
+              "cost": 716,
+              "grossProfit": -50
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY195515CR1",
+              "itemName": "TOYO 195/55/15 85V PXCR1 M'SIA (2026)",
+              "quantity": 4,
               "sales": 596,
               "netSales": 596,
-              "cost": 716,
-              "grossProfit": -120
+              "cost": 652,
+              "grossProfit": -56
             },
             {
               "category": "passenger_tire",
@@ -4511,11 +4541,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 14,
-              "sales": 140,
-              "netSales": 140,
-              "cost": 23.1,
-              "grossProfit": 116.9
+              "quantity": 18,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 29.7,
+              "grossProfit": 150.3
             },
             {
               "category": "other",
@@ -4531,7 +4561,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T07:44:31.557Z"
+      "lastCollectedAt": "2026-12-05T07:50:37.784Z"
     },
     "SK": {
       "days": {
@@ -5571,7 +5601,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T07:44:31.557Z"
+      "lastCollectedAt": "2026-12-05T07:50:37.784Z"
     },
     "KM": {
       "days": {
@@ -5767,8 +5797,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-05T07:44:31.557Z"
+      "lastCollectedAt": "2026-12-05T07:50:37.784Z"
     }
   },
-  "updatedAt": "2026-12-05T07:44:31.557Z"
+  "updatedAt": "2026-12-05T07:50:37.784Z"
 }
