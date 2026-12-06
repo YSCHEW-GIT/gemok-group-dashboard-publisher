@@ -2249,7 +2249,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T03:57:25.647Z"
+      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
     },
     "SR": {
       "days": {
@@ -3849,15 +3849,15 @@
           ]
         },
         "2026-12-06": {
-          "documents": 7,
+          "documents": 9,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2344,
-              "netSales": 2344,
-              "cost": 2422,
-              "grossProfit": -78,
-              "quantity": 14
+              "sales": 2600,
+              "netSales": 2600,
+              "cost": 2662,
+              "grossProfit": -62,
+              "quantity": 16
             },
             {
               "key": "sport_rim",
@@ -3869,19 +3869,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 768,
-              "netSales": 768,
-              "cost": 489.96,
-              "grossProfit": 278.04,
-              "quantity": 5
+              "sales": 1548,
+              "netSales": 1548,
+              "cost": 934.96,
+              "grossProfit": 613.04,
+              "quantity": 7
             },
             {
               "key": "other",
-              "sales": 675,
-              "netSales": 675,
+              "sales": 725,
+              "netSales": 725,
               "cost": 148.78,
-              "grossProfit": 526.22,
-              "quantity": 34
+              "grossProfit": 576.22,
+              "quantity": 37
             }
           ],
           "items": [
@@ -3929,21 +3929,31 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 5,
+              "quantity": 6,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 0,
+              "grossProfit": 90
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 16,
               "sales": 60,
               "netSales": 60,
               "cost": 0,
               "grossProfit": 60
             },
             {
-              "category": "other",
-              "itemCode": "BLCOFF",
-              "itemName": "Balancing (Off Wheel)",
-              "quantity": 14,
-              "sales": 40,
-              "netSales": 40,
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 30
             },
             {
               "category": "other",
@@ -3979,11 +3989,11 @@
               "category": "passenger_tire",
               "itemCode": "TPLF185515TL",
               "itemName": "LAUFENN 185/55/15 LK01 82H (2026)",
-              "quantity": 4,
-              "sales": 512,
-              "netSales": 512,
-              "cost": 480,
-              "grossProfit": 32
+              "quantity": 6,
+              "sales": 768,
+              "netSales": 768,
+              "cost": 720,
+              "grossProfit": 48
             },
             {
               "category": "passenger_tire",
@@ -4034,6 +4044,16 @@
               "netSales": 120,
               "cost": 70,
               "grossProfit": 50
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSR26120019",
+              "itemName": "ALTERNATOR NEW/C 110A 6PK 1P CP (BO) IRIZ, SAGA VVT, PERSONA VVT (SUSA)",
+              "quantity": 1,
+              "sales": 750,
+              "netSales": 750,
+              "cost": 445,
+              "grossProfit": 305
             },
             {
               "category": "other",
@@ -4119,7 +4139,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T03:57:25.647Z"
+      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
     },
     "ST": {
       "days": {
@@ -5252,10 +5272,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 908,
-              "netSales": 908,
+              "sales": 1028,
+              "netSales": 1028,
               "cost": 1030,
-              "grossProfit": -122,
+              "grossProfit": -2,
               "quantity": 6
             },
             {
@@ -5276,10 +5296,10 @@
             },
             {
               "key": "other",
-              "sales": 247,
-              "netSales": 247,
+              "sales": 127,
+              "netSales": 127,
               "cost": 7.4,
-              "grossProfit": 239.6,
+              "grossProfit": 119.6,
               "quantity": 17
             }
           ],
@@ -5289,20 +5309,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 3,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 0
             },
             {
               "category": "other",
@@ -5319,20 +5339,20 @@
               "itemCode": "TPGN195515GS5",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
               "quantity": 4,
-              "sales": 592,
-              "netSales": 592,
+              "sales": 662,
+              "netSales": 662,
               "cost": 684,
-              "grossProfit": -92
+              "grossProfit": -22
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 2,
-              "sales": 316,
-              "netSales": 316,
+              "sales": 366,
+              "netSales": 366,
               "cost": 346,
-              "grossProfit": -30
+              "grossProfit": 20
             },
             {
               "category": "other",
@@ -5358,7 +5378,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T03:57:25.647Z"
+      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
     },
     "SK": {
       "days": {
@@ -6577,7 +6597,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T03:57:25.647Z"
+      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
     },
     "KM": {
       "days": {
@@ -6811,8 +6831,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T03:57:25.647Z"
+      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
     }
   },
-  "updatedAt": "2026-12-06T03:57:25.647Z"
+  "updatedAt": "2026-12-06T04:03:31.807Z"
 }
