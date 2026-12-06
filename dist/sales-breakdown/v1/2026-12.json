@@ -2009,15 +2009,15 @@
           ]
         },
         "2026-12-06": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 792,
-              "netSales": 792,
-              "cost": 888,
-              "grossProfit": -96,
-              "quantity": 4
+              "sales": 948,
+              "netSales": 948,
+              "cost": 1040,
+              "grossProfit": -92,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -2037,11 +2037,11 @@
             },
             {
               "key": "other",
-              "sales": 110,
-              "netSales": 104.82,
-              "cost": 6.6,
-              "grossProfit": 98.22,
-              "quantity": 9
+              "sales": 180,
+              "netSales": 171.12,
+              "cost": 9.9,
+              "grossProfit": 161.22,
+              "quantity": 14
             }
           ],
           "items": [
@@ -2049,26 +2049,26 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 27.78,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 55.56
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 37.04,
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 37.04
+              "grossProfit": 55.56
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
-              "itemName": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V (2026)",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 4,
               "sales": 792,
               "netSales": 792,
@@ -2076,20 +2076,30 @@
               "grossProfit": -96
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 2,
+              "sales": 156,
+              "netSales": 156,
+              "cost": 152,
+              "grossProfit": 4
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "Tubeless Valve-Steel",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 9.9,
+              "grossProfit": 50.1
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T02:02:31.881Z"
+      "lastCollectedAt": "2026-12-06T02:09:36.203Z"
     },
     "SR": {
       "days": {
@@ -3689,23 +3699,23 @@
           ]
         },
         "2026-12-06": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 982.46,
+              "netSales": 982.46,
+              "cost": 1584,
+              "grossProfit": -601.54,
+              "quantity": 8
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": -328.83,
+              "netSales": -328.83,
+              "cost": -251,
+              "grossProfit": -77.83,
+              "quantity": -1
             },
             {
               "key": "foreman_item",
@@ -3717,18 +3727,99 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 248.37,
+              "netSales": 248.37,
+              "cost": 50.6,
+              "grossProfit": 197.77,
+              "quantity": 16
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "US2617673",
+              "itemName": "USED SPORT RIM 15X6 4X100",
+              "quantity": -1,
+              "sales": -328.83,
+              "netSales": -328.83,
+              "cost": -251,
+              "grossProfit": -77.83
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 2,
+              "sales": 41.4,
+              "netSales": 41.4,
+              "cost": 0,
+              "grossProfit": 41.4
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 8,
+              "sales": 55.2,
+              "netSales": 55.2,
+              "cost": 0,
+              "grossProfit": 55.2
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195515V701",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
+              "quantity": 4,
+              "sales": 574.02,
+              "netSales": 574.02,
+              "cost": 892,
+              "grossProfit": -317.98
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN185515GC5",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
+              "quantity": 4,
+              "sales": 408.44,
+              "netSales": 408.44,
+              "cost": 692,
+              "grossProfit": -283.56
+            },
+            {
+              "category": "other",
+              "itemCode": "MNRYSN15S",
+              "itemName": "RAYS RACING STEEL N 103G NUT 1.50 20' SHORT",
+              "quantity": 1,
+              "sales": 68.99,
+              "netSales": 68.99,
+              "cost": 32,
+              "grossProfit": 36.99
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 1,
+              "sales": 55.19,
+              "netSales": 55.19,
+              "cost": 12,
+              "grossProfit": 43.19
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 27.59,
+              "netSales": 27.59,
+              "cost": 6.6,
+              "grossProfit": 20.99
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T02:02:31.881Z"
+      "lastCollectedAt": "2026-12-06T02:09:36.203Z"
     },
     "ST": {
       "days": {
@@ -4896,7 +4987,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T02:02:31.881Z"
+      "lastCollectedAt": "2026-12-06T02:09:36.203Z"
     },
     "SK": {
       "days": {
@@ -6034,7 +6125,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T02:02:31.881Z"
+      "lastCollectedAt": "2026-12-06T02:09:36.203Z"
     },
     "KM": {
       "days": {
@@ -6268,8 +6359,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T02:02:31.881Z"
+      "lastCollectedAt": "2026-12-06T02:09:36.203Z"
     }
   },
-  "updatedAt": "2026-12-06T02:02:31.881Z"
+  "updatedAt": "2026-12-06T02:09:36.203Z"
 }
