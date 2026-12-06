@@ -2009,39 +2009,39 @@
           ]
         },
         "2026-12-06": {
-          "documents": 12,
+          "documents": 13,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 8167.06,
-              "netSales": 8167.06,
+              "sales": 8167.12,
+              "netSales": 8167.12,
               "cost": 7854,
-              "grossProfit": 313.06,
+              "grossProfit": 313.12,
               "quantity": 38
             },
             {
               "key": "sport_rim",
-              "sales": 587.64,
-              "netSales": 587.64,
+              "sales": 587.65,
+              "netSales": 587.65,
               "cost": 820,
-              "grossProfit": -232.36,
+              "grossProfit": -232.35,
               "quantity": 1
             },
             {
               "key": "foreman_item",
-              "sales": 249.86,
-              "netSales": 231.34,
+              "sales": 379.79,
+              "netSales": 358.31,
               "cost": 0,
-              "grossProfit": 231.34,
-              "quantity": 1
+              "grossProfit": 358.31,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 939.44,
-              "netSales": 916.5,
+              "sales": 949.44,
+              "netSales": 925.76,
               "cost": 124.8,
-              "grossProfit": 791.7,
-              "quantity": 112
+              "grossProfit": 800.96,
+              "quantity": 113
             }
           ],
           "items": [
@@ -2050,10 +2050,10 @@
               "itemCode": "SR1541ET35-DG-TE37",
               "itemName": "SPORT RIM 15X7 4X100 ET35 DARK GOLD SAND -TE37",
               "quantity": 1,
-              "sales": 587.64,
-              "netSales": 587.64,
+              "sales": 587.65,
+              "netSales": 587.65,
               "cost": 820,
-              "grossProfit": -232.36
+              "grossProfit": -232.35
             },
             {
               "category": "other",
@@ -2099,11 +2099,21 @@
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
-              "quantity": 1,
-              "sales": 249.86,
-              "netSales": 231.34,
+              "quantity": 2,
+              "sales": 289.84,
+              "netSales": 268.36,
               "cost": 0,
-              "grossProfit": 231.34
+              "grossProfit": 268.36
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 9.99,
+              "netSales": 9.25,
+              "cost": 0,
+              "grossProfit": 9.25
             },
             {
               "category": "passenger_tire",
@@ -2120,10 +2130,10 @@
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 12,
-              "sales": 2444.52,
-              "netSales": 2444.52,
+              "sales": 2444.55,
+              "netSales": 2444.55,
               "cost": 2664,
-              "grossProfit": -219.48
+              "grossProfit": -219.45
             },
             {
               "category": "passenger_tire",
@@ -2160,10 +2170,10 @@
               "itemCode": "TPTY196015CR1-26",
               "itemName": "TOYO 195/60/15 PXCR1 88H (MY) (2026)",
               "quantity": 4,
-              "sales": 909.45,
-              "netSales": 909.45,
+              "sales": 909.46,
+              "netSales": 909.46,
               "cost": 792,
-              "grossProfit": 117.45
+              "grossProfit": 117.46
             },
             {
               "category": "passenger_tire",
@@ -2180,20 +2190,20 @@
               "itemCode": "TPDL195016BLUE-26",
               "itemName": "DUNLOP 195/50/16 BLUE RESPONSE TG EV 88V TH (2026)",
               "quantity": 2,
-              "sales": 457.72,
-              "netSales": 457.72,
+              "sales": 457.73,
+              "netSales": 457.73,
               "cost": 438,
-              "grossProfit": 19.72
+              "grossProfit": 19.73
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT205017UC7-26",
               "itemName": "CONTINENTAL 205/50/17 93W UC7 XL FR TH (2026)",
               "quantity": 4,
-              "sales": 1599.03,
-              "netSales": 1599.03,
+              "sales": 1599.04,
+              "netSales": 1599.04,
               "cost": 1500,
-              "grossProfit": 99.03
+              "grossProfit": 99.04
             },
             {
               "category": "passenger_tire",
@@ -2204,6 +2214,16 @@
               "netSales": 515.69,
               "cost": 534,
               "grossProfit": -18.31
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKBRAKEOIL",
+              "itemName": "SARAMOLY BRAKE FLUID OIL",
+              "quantity": 1,
+              "sales": 89.95,
+              "netSales": 89.95,
+              "cost": 0,
+              "grossProfit": 89.95
             },
             {
               "category": "other",
@@ -2220,10 +2240,10 @@
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 32,
-              "sales": 319.81,
-              "netSales": 319.81,
+              "sales": 319.82,
+              "netSales": 319.82,
               "cost": 52.8,
-              "grossProfit": 267.01
+              "grossProfit": 267.02
             },
             {
               "category": "other",
@@ -2249,7 +2269,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
+      "lastCollectedAt": "2026-12-06T04:09:36.377Z"
     },
     "SR": {
       "days": {
@@ -4139,7 +4159,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
+      "lastCollectedAt": "2026-12-06T04:09:36.377Z"
     },
     "ST": {
       "days": {
@@ -5378,7 +5398,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
+      "lastCollectedAt": "2026-12-06T04:09:36.377Z"
     },
     "SK": {
       "days": {
@@ -6477,7 +6497,7 @@
           ]
         },
         "2026-12-06": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -6505,11 +6525,11 @@
             },
             {
               "key": "other",
-              "sales": 271,
-              "netSales": 271,
+              "sales": 301,
+              "netSales": 301,
               "cost": 27.2,
-              "grossProfit": 243.8,
-              "quantity": 21
+              "grossProfit": 273.8,
+              "quantity": 22
             }
           ],
           "items": [
@@ -6517,11 +6537,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 3,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
@@ -6597,7 +6617,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
+      "lastCollectedAt": "2026-12-06T04:09:36.377Z"
     },
     "KM": {
       "days": {
@@ -6831,8 +6851,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T04:03:31.807Z"
+      "lastCollectedAt": "2026-12-06T04:09:36.377Z"
     }
   },
-  "updatedAt": "2026-12-06T04:03:31.807Z"
+  "updatedAt": "2026-12-06T04:09:36.377Z"
 }
