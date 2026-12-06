@@ -2589,7 +2589,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T09:31:51.038Z"
+      "lastCollectedAt": "2026-12-06T09:37:59.541Z"
     },
     "SR": {
       "days": {
@@ -4189,7 +4189,7 @@
           ]
         },
         "2026-12-06": {
-          "documents": 26,
+          "documents": 27,
           "categories": [
             {
               "key": "passenger_tire",
@@ -4201,10 +4201,10 @@
             },
             {
               "key": "sport_rim",
-              "sales": 1936,
-              "netSales": 1936,
+              "sales": 2024,
+              "netSales": 2024,
               "cost": 1686,
-              "grossProfit": 250,
+              "grossProfit": 338,
               "quantity": 1
             },
             {
@@ -4217,11 +4217,11 @@
             },
             {
               "key": "other",
-              "sales": 1329,
-              "netSales": 1329,
-              "cost": 328.58,
-              "grossProfit": 1000.42,
-              "quantity": 94
+              "sales": 1439,
+              "netSales": 1439,
+              "cost": 335.18,
+              "grossProfit": 1103.82,
+              "quantity": 103
             }
           ],
           "items": [
@@ -4243,6 +4243,26 @@
               "sales": -251,
               "netSales": -251,
               "cost": -251,
+              "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2615745",
+              "itemName": "USED SPORT RIM 15X7 8H (US2615745)",
+              "quantity": 1,
+              "sales": 288,
+              "netSales": 288,
+              "cost": 200,
+              "grossProfit": 88
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2617698",
+              "itemName": "USED SPORT RIM 15X6 4X100",
+              "quantity": -1,
+              "sales": -200,
+              "netSales": -200,
+              "cost": -200,
               "grossProfit": 0
             },
             {
@@ -4279,21 +4299,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 16,
-              "sales": 240,
-              "netSales": 240,
+              "quantity": 17,
+              "sales": 270,
+              "netSales": 270,
               "cost": 0,
-              "grossProfit": 240
+              "grossProfit": 270
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 40,
-              "sales": 140,
-              "netSales": 140,
+              "quantity": 44,
+              "sales": 180,
+              "netSales": 180,
               "cost": 0,
-              "grossProfit": 140
+              "grossProfit": 180
             },
             {
               "category": "foreman_item",
@@ -4529,11 +4549,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 16,
-              "sales": 160,
-              "netSales": 160,
-              "cost": 26.4,
-              "grossProfit": 133.6
+              "quantity": 20,
+              "sales": 200,
+              "netSales": 200,
+              "cost": 33,
+              "grossProfit": 167
             },
             {
               "category": "other",
@@ -4609,7 +4629,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T09:31:51.038Z"
+      "lastCollectedAt": "2026-12-06T09:37:59.541Z"
     },
     "ST": {
       "days": {
@@ -6088,7 +6108,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T09:31:51.038Z"
+      "lastCollectedAt": "2026-12-06T09:37:59.541Z"
     },
     "SK": {
       "days": {
@@ -7187,7 +7207,7 @@
           ]
         },
         "2026-12-06": {
-          "documents": 11,
+          "documents": 12,
           "categories": [
             {
               "key": "passenger_tire",
@@ -7207,19 +7227,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 918,
-              "netSales": 918,
+              "sales": 938,
+              "netSales": 938,
               "cost": 440,
-              "grossProfit": 478,
-              "quantity": 5
+              "grossProfit": 498,
+              "quantity": 7
             },
             {
               "key": "other",
-              "sales": 661,
-              "netSales": 661,
+              "sales": 701,
+              "netSales": 701,
               "cost": 40.7,
-              "grossProfit": 620.3,
-              "quantity": 60
+              "grossProfit": 660.3,
+              "quantity": 61
             }
           ],
           "items": [
@@ -7247,11 +7267,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 8,
-              "sales": 170,
-              "netSales": 170,
+              "quantity": 9,
+              "sales": 210,
+              "netSales": 210,
               "cost": 0,
-              "grossProfit": 170
+              "grossProfit": 210
             },
             {
               "category": "other",
@@ -7272,6 +7292,16 @@
               "netSales": 11,
               "cost": 0,
               "grossProfit": 11
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
             },
             {
               "category": "passenger_tire",
@@ -7397,7 +7427,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T09:31:51.038Z"
+      "lastCollectedAt": "2026-12-06T09:37:59.541Z"
     },
     "KM": {
       "days": {
@@ -7631,8 +7661,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-06T09:31:51.038Z"
+      "lastCollectedAt": "2026-12-06T09:37:59.541Z"
     }
   },
-  "updatedAt": "2026-12-06T09:31:51.038Z"
+  "updatedAt": "2026-12-06T09:37:59.541Z"
 }
