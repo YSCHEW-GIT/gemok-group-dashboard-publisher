@@ -2988,7 +2988,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T09:06:47.476Z"
+      "lastCollectedAt": "2026-12-07T09:12:53.163Z"
     },
     "SR": {
       "days": {
@@ -5097,11 +5097,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1130,
-              "netSales": 1130,
-              "cost": 858.5,
-              "grossProfit": 271.5,
-              "quantity": 11
+              "sales": 1135,
+              "netSales": 1135,
+              "cost": 859.5,
+              "grossProfit": 275.5,
+              "quantity": 12
             },
             {
               "key": "other",
@@ -5355,6 +5355,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "MISWHM12A",
+              "itemName": "ALUMINIUM WASHER M12A",
+              "quantity": 1,
+              "sales": 5,
+              "netSales": 5,
+              "cost": 1,
+              "grossProfit": 4
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "PBPBNC5168PLT",
               "itemName": "BRAKE PAD BNC HONDA CITY 2.0(06-19)N TMO T9A JAZZ CD5168",
               "quantity": 1,
@@ -5377,7 +5387,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T09:06:47.476Z"
+      "lastCollectedAt": "2026-12-07T09:12:53.163Z"
     },
     "ST": {
       "days": {
@@ -6859,35 +6869,35 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 7866,
-              "netSales": 7866,
-              "cost": 7455,
-              "grossProfit": 411,
-              "quantity": 33
+              "sales": 6953.46,
+              "netSales": 6953.46,
+              "cost": 8147,
+              "grossProfit": -1193.54,
+              "quantity": 37
             },
             {
               "key": "sport_rim",
-              "sales": 688,
-              "netSales": 688,
-              "cost": 860,
-              "grossProfit": -172,
-              "quantity": 0
+              "sales": 971.38,
+              "netSales": 971.38,
+              "cost": 2010,
+              "grossProfit": -1038.62,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
-              "sales": 860,
-              "netSales": 860,
-              "cost": 228.55,
-              "grossProfit": 631.45,
-              "quantity": 5
+              "sales": 810.06,
+              "netSales": 810.06,
+              "cost": 268.55,
+              "grossProfit": 541.51,
+              "quantity": 6
             },
             {
               "key": "other",
-              "sales": 1531,
-              "netSales": 1531,
-              "cost": 281.45,
-              "grossProfit": 1249.55,
-              "quantity": 97
+              "sales": 2210.1,
+              "netSales": 2210.1,
+              "cost": 1202.45,
+              "grossProfit": 1007.65,
+              "quantity": 106
             }
           ],
           "items": [
@@ -6896,50 +6906,60 @@
               "itemCode": "US2612270",
               "itemName": "USED SPORT RIM 16X6JJ PCD100",
               "quantity": -1,
-              "sales": -200,
-              "netSales": -200,
+              "sales": -236.35,
+              "netSales": -236.35,
               "cost": -200,
-              "grossProfit": 0
+              "grossProfit": -36.35
             },
             {
               "category": "sport_rim",
               "itemCode": "SR167041ET38-GB-TE37",
               "itemName": "SPORT RIM 16X7 4X100 ET38 GLOSSY BLACK 73.1 VLF66 TE37",
               "quantity": 1,
-              "sales": 888,
-              "netSales": 888,
+              "sales": 726.6,
+              "netSales": 726.6,
               "cost": 1060,
-              "grossProfit": -172
+              "grossProfit": -333.4
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "SR1564HET40-BLK CHRM (ADV GT)",
+              "itemName": "SPORT RIM 15X6.5 4X100 ET40 BLK CHROME (ADV GT)",
+              "quantity": 1,
+              "sales": 481.13,
+              "netSales": 481.13,
+              "cost": 1150,
+              "grossProfit": -668.87
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 13,
-              "sales": 210,
-              "netSales": 210,
+              "quantity": 14,
+              "sales": 196.4,
+              "netSales": 196.4,
               "cost": 0,
-              "grossProfit": 210
+              "grossProfit": 196.4
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 33,
-              "sales": 110,
-              "netSales": 110,
+              "quantity": 37,
+              "sales": 122.73,
+              "netSales": 122.73,
               "cost": 0,
-              "grossProfit": 110
+              "grossProfit": 122.73
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 32.72,
+              "netSales": 32.72,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 32.72
             },
             {
               "category": "other",
@@ -6956,120 +6976,130 @@
               "itemCode": "ADJCHM",
               "itemName": "ADJUST CAMBER",
               "quantity": 4,
-              "sales": 100,
-              "netSales": 100,
+              "sales": 81.83,
+              "netSales": 81.83,
               "cost": 100,
-              "grossProfit": 0
+              "grossProfit": -18.17
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 5,
-              "sales": 1040,
-              "netSales": 1040,
+              "sales": 850.98,
+              "netSales": 850.98,
               "cost": 1115,
-              "grossProfit": -75
+              "grossProfit": -264.02
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR185515R330-26",
               "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
               "quantity": 2,
-              "sales": 226,
-              "netSales": 226,
+              "sales": 184.92,
+              "netSales": 184.92,
               "cost": 172,
-              "grossProfit": 54
+              "grossProfit": 12.92
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPLF185515TL",
               "itemName": "LAUFENN 185/55/15 LK01 82H (2026)",
               "quantity": 2,
-              "sales": 256,
-              "netSales": 256,
+              "sales": 209.47,
+              "netSales": 209.47,
               "cost": 240,
-              "grossProfit": 16
+              "grossProfit": -30.53
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
-              "quantity": 4,
-              "sales": 632,
-              "netSales": 632,
-              "cost": 692,
-              "grossProfit": -60
+              "quantity": 8,
+              "sales": 1034.26,
+              "netSales": 1034.26,
+              "cost": 1384,
+              "grossProfit": -349.74
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT235018UC7-26",
               "itemName": "CONTINENTAL 235/50/18 ULTRA CONTACT UC7 101W CN (2026)",
               "quantity": 4,
-              "sales": 2280,
-              "netSales": 2280,
+              "sales": 1865.6,
+              "netSales": 1865.6,
               "cost": 1936,
-              "grossProfit": 344
+              "grossProfit": -70.4
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT176514CC7",
               "itemName": "CONTINENTAL 175/65/14 CC7 82H CN (2026)",
               "quantity": 4,
-              "sales": 726,
-              "netSales": 726,
+              "sales": 594.05,
+              "netSales": 594.05,
               "cost": 812,
-              "grossProfit": -86
+              "grossProfit": -217.95
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT195515CC7",
               "itemName": "CONTINENTAL 195/55/15 CC7 (2026)",
               "quantity": 4,
-              "sales": 862,
-              "netSales": 862,
+              "sales": 705.33,
+              "netSales": 705.33,
               "cost": 928,
-              "grossProfit": -66
+              "grossProfit": -222.67
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPBS195016RE005-26",
               "itemName": "BRIDGESTONE 195/50/16 85W POTENZA RE005 88W TH (2026)",
               "quantity": 4,
-              "sales": 1182,
-              "netSales": 1182,
+              "sales": 967.17,
+              "netSales": 967.17,
               "cost": 976,
-              "grossProfit": 206
+              "grossProfit": -8.83
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPHK195515K435-26",
               "itemName": "HANKOOK 195/55/15 K435 CHINA - 2026",
               "quantity": 4,
-              "sales": 662,
-              "netSales": 662,
+              "sales": 541.68,
+              "netSales": 541.68,
               "cost": 584,
-              "grossProfit": 78
+              "grossProfit": -42.32
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKBRAKEFRT",
               "itemName": "BRAKE PAD FRT",
               "quantity": 1,
-              "sales": 140,
-              "netSales": 140,
+              "sales": 114.55,
+              "netSales": 114.55,
               "cost": 40,
-              "grossProfit": 100
+              "grossProfit": 74.55
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKSPARKPLUG",
               "itemName": "SPARK PLUG (SET)",
               "quantity": 1,
-              "sales": 280,
-              "netSales": 280,
+              "sales": 229.11,
+              "netSales": 229.11,
               "cost": 40,
-              "grossProfit": 240
+              "grossProfit": 189.11
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "MNRWRY150SVRSHORT",
+              "itemName": "RAYS RACING STEEL NUT 1.50MM SILVER",
+              "quantity": 1,
+              "sales": 106.37,
+              "netSales": 106.37,
+              "cost": 40,
+              "grossProfit": 66.37
             },
             {
               "category": "foreman_item",
@@ -7086,86 +7116,106 @@
               "itemCode": "OETL5W40Q8000",
               "itemName": "TOTAL 5W40 QUARTZ 8000 FULLY SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 280,
-              "netSales": 280,
+              "sales": 229.11,
+              "netSales": 229.11,
               "cost": 110.05,
-              "grossProfit": 169.95
+              "grossProfit": 119.06
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26080061",
               "itemName": "VC GASKET",
               "quantity": 1,
-              "sales": 160,
-              "netSales": 160,
+              "sales": 130.92,
+              "netSales": 130.92,
               "cost": 30,
-              "grossProfit": 130
+              "grossProfit": 100.92
             },
             {
               "category": "other",
               "itemCode": "MNRWRY150BLK",
               "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
               "quantity": 2,
-              "sales": 260,
-              "netSales": 260,
+              "sales": 212.74,
+              "netSales": 212.74,
               "cost": 80,
-              "grossProfit": 180
+              "grossProfit": 132.74
             },
             {
               "category": "other",
               "itemCode": "MNCHDCT",
               "itemName": "CAMBER NUT HONDA CITY 1.5 (22mm)/ JAZZ (NEW)",
               "quantity": 1,
-              "sales": 45,
-              "netSales": 45,
+              "sales": 36.82,
+              "netSales": 36.82,
               "cost": 10,
-              "grossProfit": 35
+              "grossProfit": 26.82
             },
             {
               "category": "other",
               "itemCode": "MRC7356",
               "itemName": "RINGCONE 7356(CH4) - SAGA BLM WIRA HONDA FIT CIVIC JAZZ PUTRA",
               "quantity": 4,
-              "sales": 400,
-              "netSales": 400,
+              "sales": 327.3,
+              "netSales": 327.3,
               "cost": 48,
-              "grossProfit": 352
+              "grossProfit": 279.3
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 15,
-              "sales": 150,
-              "netSales": 150,
+              "sales": 122.73,
+              "netSales": 122.73,
               "cost": 24.75,
-              "grossProfit": 125.25
+              "grossProfit": 97.98
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 18,
-              "sales": 126,
-              "netSales": 126,
+              "sales": 103.11,
+              "netSales": 103.11,
               "cost": 11.7,
-              "grossProfit": 114.3
+              "grossProfit": 91.41
             },
             {
               "category": "other",
               "itemCode": "MNCPRKNCL",
               "itemName": "CAMBER NUT PERODUA",
-              "quantity": 2,
-              "sales": 90,
-              "netSales": 90,
-              "cost": 7,
-              "grossProfit": 83
+              "quantity": 4,
+              "sales": 147.28,
+              "netSales": 147.28,
+              "cost": 14,
+              "grossProfit": 133.28
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 1,
+              "sales": 81.82,
+              "netSales": 81.82,
+              "cost": 12,
+              "grossProfit": 69.82
+            },
+            {
+              "category": "other",
+              "itemCode": "PADJD2BLM",
+              "itemName": "D2 ADJUSTABLE ABSORBER AXIA 23 BODY SHIFT FRT/REAR",
+              "quantity": 1,
+              "sales": 744.62,
+              "netSales": 744.62,
+              "cost": 902,
+              "grossProfit": -157.38
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T09:06:47.476Z"
+      "lastCollectedAt": "2026-12-07T09:12:53.163Z"
     },
     "SK": {
       "days": {
@@ -8663,7 +8713,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T09:06:47.476Z"
+      "lastCollectedAt": "2026-12-07T09:12:53.163Z"
     },
     "KM": {
       "days": {
@@ -8935,8 +8985,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T09:06:47.476Z"
+      "lastCollectedAt": "2026-12-07T09:12:53.163Z"
     }
   },
-  "updatedAt": "2026-12-07T09:06:47.476Z"
+  "updatedAt": "2026-12-07T09:12:53.163Z"
 }
