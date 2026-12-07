@@ -2598,15 +2598,15 @@
           ]
         },
         "2026-12-07": {
-          "documents": 5,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 396,
-              "netSales": 396,
-              "cost": 462,
-              "grossProfit": -66,
-              "quantity": 2
+              "sales": 1122,
+              "netSales": 1122,
+              "cost": 1333.6,
+              "grossProfit": -211.6,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -2626,11 +2626,11 @@
             },
             {
               "key": "other",
-              "sales": 110,
-              "netSales": 103.34,
-              "cost": 3.3,
-              "grossProfit": 100.04,
-              "quantity": 9
+              "sales": 320,
+              "netSales": 300.76,
+              "cost": 9.9,
+              "grossProfit": 290.86,
+              "quantity": 22
             }
           ],
           "items": [
@@ -2648,21 +2648,51 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 27.78,
+              "quantity": 3,
+              "sales": 100,
+              "netSales": 92.6,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 92.6
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
+              "quantity": 10,
+              "sales": 100,
+              "netSales": 92.6,
+              "cost": 0,
+              "grossProfit": 92.6
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
               "sales": 40,
               "netSales": 37.04,
               "cost": 0,
               "grossProfit": 37.04
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWL195515Z117",
+              "itemName": "WEST LAKE 195/55/15 ZUPER FLEX Z117 TL TH (2026)",
+              "quantity": 2,
+              "sales": 236,
+              "netSales": 236,
+              "cost": 273.6,
+              "grossProfit": -37.6
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPDL215517BLUE-26",
+              "itemName": "DUNLOP 215/55/17 BLUE RESPONSE TG EV 94V TH (2026)",
+              "quantity": 2,
+              "sales": 490,
+              "netSales": 490,
+              "cost": 598,
+              "grossProfit": -108
             },
             {
               "category": "passenger_tire",
@@ -2698,11 +2728,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 9.9,
+              "grossProfit": 50.1
             },
             {
               "category": "foreman_item",
@@ -2718,7 +2748,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T03:30:15.811Z"
+      "lastCollectedAt": "2026-12-07T03:42:27.646Z"
     },
     "SR": {
       "days": {
@@ -4947,7 +4977,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T03:36:22.175Z"
+      "lastCollectedAt": "2026-12-07T03:42:27.646Z"
     },
     "ST": {
       "days": {
@@ -6545,7 +6575,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T03:36:22.175Z"
+      "lastCollectedAt": "2026-12-07T03:42:27.646Z"
     },
     "SK": {
       "days": {
@@ -7973,7 +8003,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T03:36:22.175Z"
+      "lastCollectedAt": "2026-12-07T03:42:27.646Z"
     },
     "KM": {
       "days": {
@@ -8245,8 +8275,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T03:36:22.175Z"
+      "lastCollectedAt": "2026-12-07T03:42:27.646Z"
     }
   },
-  "updatedAt": "2026-12-07T03:36:22.175Z"
+  "updatedAt": "2026-12-07T03:42:27.646Z"
 }
