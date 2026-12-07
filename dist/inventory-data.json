@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-07T10:40:20.109Z",
+  "updatedAt": "2026-12-07T11:45:37.134Z",
   "stores": [
     {
       "code": "SI",
@@ -35,9 +35,9 @@
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 336,
+      "sku": 337,
       "quantity": 631,
-      "stockValue": 348160.52
+      "stockValue": 347906.52
     },
     {
       "key": "absorber",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 809,
-      "quantity": 2056,
-      "stockValue": 184737.75
+      "sku": 810,
+      "quantity": 2057,
+      "stockValue": 185037.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10622,
-      "stockValue": 59321.15
+      "quantity": 10618,
+      "stockValue": 59314.55
     },
     {
       "key": "non-stock-item",
@@ -5431,6 +5431,25 @@
           "location": "",
           "quantity": 1,
           "cost": 746,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SIMP1541SB",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 7X15 4X100 ET 38 (MATT BLACK) (RP01)",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 696,
           "price": 0
         }
       ]
@@ -10789,15 +10808,6 @@
       "name": "SPORT RIM 16X7 8HX100/114.3 ET40 DARK HYPER BRZ PROCE670F52 - (CE28) UL",
       "spec": "",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 950,
-          "price": 688
-        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -44042,6 +44052,25 @@
       ]
     },
     {
+      "code": "US2617725",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 16X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 300,
+          "price": 300
+        }
+      ]
+    },
+    {
       "code": "US2617732",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -55014,7 +55043,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 374,
+          "quantity": 370,
           "cost": 1.65,
           "price": 10
         },
