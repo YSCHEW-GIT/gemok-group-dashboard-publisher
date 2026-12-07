@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-07T02:55:17.400Z",
+  "updatedAt": "2026-12-07T04:02:03.430Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 226,
-      "quantity": 2081,
-      "stockValue": 425512.35
+      "sku": 227,
+      "quantity": 2069,
+      "stockValue": 423734.75
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 336,
-      "quantity": 630,
-      "stockValue": 346903.52
+      "sku": 335,
+      "quantity": 629,
+      "stockValue": 345843.52
     },
     {
       "key": "absorber",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2045,
-      "stockValue": 146313.61999999997
+      "quantity": 2044,
+      "stockValue": 146284.61999999997
     },
     {
       "key": "oil-filter",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10724,
-      "stockValue": 59639.95
+      "quantity": 10701,
+      "stockValue": 59503.55
     },
     {
       "key": "non-stock-item",
@@ -954,6 +954,25 @@
       ]
     },
     {
+      "code": "TPAT244020X86-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "ATLANDER 245/40/20 XSPORT-86 BSW 99W XL TH (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 300,
+          "price": 320
+        }
+      ]
+    },
+    {
       "code": "TPBS195016RE005-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -984,7 +1003,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 244,
           "price": 278
         }
@@ -1116,7 +1135,16 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 3,
-          "cost": 193,
+          "cost": 203,
+          "price": 168
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 12,
+          "cost": 203,
           "price": 168
         }
       ]
@@ -1350,7 +1378,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 42,
+          "quantity": 40,
           "cost": 231,
           "price": 198
         },
@@ -1945,7 +1973,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 299,
           "price": 310
         }
@@ -2068,7 +2096,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 6,
           "cost": 167,
           "price": 138
         }
@@ -2153,7 +2181,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 22,
+          "quantity": 18,
           "cost": 171,
           "price": 148
         }
@@ -4020,7 +4048,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 1,
           "cost": 136.8,
           "price": 0
         },
@@ -4958,7 +4986,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 223,
           "price": 208
         }
@@ -10389,25 +10417,6 @@
           "location": "",
           "quantity": 1,
           "cost": 880,
-          "price": 688
-        }
-      ]
-    },
-    {
-      "code": "SR167041ET38-GB-TE37",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 16X7 4X100 ET38 GLOSSY BLACK 73.1 VLF66 TE37",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1060,
           "price": 688
         }
       ]
@@ -18373,7 +18382,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 54,
+          "quantity": 53,
           "cost": 29,
           "price": 100
         },
@@ -50843,7 +50852,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 13,
           "cost": 10,
           "price": 55
         }
@@ -51938,7 +51947,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 27,
+          "quantity": 26,
           "cost": 40,
           "price": 130
         }
@@ -53832,7 +53841,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 5,
           "cost": 12,
           "price": 100
         }
@@ -54001,7 +54010,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 12,
           "price": 0
         },
@@ -54826,7 +54835,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 434,
+          "quantity": 428,
           "cost": 1.65,
           "price": 10
         },
@@ -54835,7 +54844,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 99,
+          "quantity": 95,
           "cost": 1.65,
           "price": 10
         },
@@ -54853,7 +54862,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1070,
+          "quantity": 1064,
           "cost": 1.65,
           "price": 10
         }
