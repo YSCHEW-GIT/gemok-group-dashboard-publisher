@@ -2598,7 +2598,7 @@
           ]
         },
         "2026-12-07": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
@@ -2626,11 +2626,11 @@
             },
             {
               "key": "other",
-              "sales": 320,
-              "netSales": 302.24,
-              "cost": 13.2,
-              "grossProfit": 289.04,
-              "quantity": 27
+              "sales": 640,
+              "netSales": 622.24,
+              "cost": 324.6,
+              "grossProfit": 297.64,
+              "quantity": 28
             }
           ],
           "items": [
@@ -2745,6 +2745,16 @@
               "grossProfit": 66.8
             },
             {
+              "category": "other",
+              "itemCode": "BVMDIN62L",
+              "itemName": "VARTA BATTERY BLUE DIN62L (56219) LN2",
+              "quantity": 1,
+              "sales": 320,
+              "netSales": 320,
+              "cost": 311.4,
+              "grossProfit": 8.6
+            },
+            {
               "category": "foreman_item",
               "itemCode": "BAMHLMF50B20L",
               "itemName": "AMARON HI-LIFE 50B20L NS40ZL",
@@ -2758,7 +2768,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:04:44.339Z"
+      "lastCollectedAt": "2026-12-07T04:10:49.854Z"
     },
     "SR": {
       "days": {
@@ -6465,15 +6475,15 @@
           ]
         },
         "2026-12-07": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1508,
-              "netSales": 1508,
-              "cost": 1422,
-              "grossProfit": 86,
-              "quantity": 6
+              "sales": 1684,
+              "netSales": 1684,
+              "cost": 1594,
+              "grossProfit": 90,
+              "quantity": 8
             },
             {
               "key": "sport_rim",
@@ -6493,11 +6503,11 @@
             },
             {
               "key": "other",
-              "sales": 805,
-              "netSales": 805,
-              "cost": 157.9,
-              "grossProfit": 647.1,
-              "quantity": 22
+              "sales": 869,
+              "netSales": 869,
+              "cost": 159.2,
+              "grossProfit": 709.8,
+              "quantity": 27
             }
           ],
           "items": [
@@ -6515,21 +6525,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 3,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 80
             },
             {
               "category": "other",
@@ -6550,6 +6560,16 @@
               "netSales": 396,
               "cost": 446,
               "grossProfit": -50
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR185515R330-26",
+              "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
+              "quantity": 2,
+              "sales": 176,
+              "netSales": 176,
+              "cost": 172,
+              "grossProfit": 4
             },
             {
               "category": "passenger_tire",
@@ -6600,12 +6620,22 @@
               "netSales": 60,
               "cost": 9.9,
               "grossProfit": 50.1
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "TUBELESS VALVE RUBBER",
+              "quantity": 2,
+              "sales": 14,
+              "netSales": 14,
+              "cost": 1.3,
+              "grossProfit": 12.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:04:44.339Z"
+      "lastCollectedAt": "2026-12-07T04:10:49.854Z"
     },
     "SK": {
       "days": {
@@ -7943,18 +7973,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 20,
-              "netSales": 20,
+              "sales": 75,
+              "netSales": 75,
               "cost": 0,
-              "grossProfit": 20,
-              "quantity": 2
+              "grossProfit": 75,
+              "quantity": 3
             },
             {
               "key": "other",
               "sales": 128,
               "netSales": 128,
-              "cost": 18.6,
-              "grossProfit": 109.4,
+              "cost": 16.6,
+              "grossProfit": 111.4,
               "quantity": 11
             }
           ],
@@ -8010,6 +8040,16 @@
               "grossProfit": -52
             },
             {
+              "category": "foreman_item",
+              "itemCode": "NSK26120007",
+              "itemName": "WHEEL BOLT HD CIVIC",
+              "quantity": 1,
+              "sales": 55,
+              "netSales": 55,
+              "cost": 0,
+              "grossProfit": 55
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
@@ -8021,19 +8061,19 @@
             },
             {
               "category": "other",
-              "itemCode": "MRC7364",
-              "itemName": "RINGCONE 7364 (CH10) - HONDA ACCORD CIVIC STREAM ODC",
+              "itemCode": "MRC7356",
+              "itemName": "RINGCONE 7356(CH4) - SAGA BLM WIRA HONDA FIT CIVIC JAZZ PUTRA",
               "quantity": 1,
               "sales": 80,
               "netSales": 80,
-              "cost": 12,
-              "grossProfit": 68
+              "cost": 10,
+              "grossProfit": 70
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:04:44.339Z"
+      "lastCollectedAt": "2026-12-07T04:10:49.854Z"
     },
     "KM": {
       "days": {
@@ -8305,8 +8345,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:04:44.339Z"
+      "lastCollectedAt": "2026-12-07T04:10:49.854Z"
     }
   },
-  "updatedAt": "2026-12-07T04:04:44.339Z"
+  "updatedAt": "2026-12-07T04:10:49.854Z"
 }
