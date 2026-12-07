@@ -2598,15 +2598,15 @@
           ]
         },
         "2026-12-07": {
-          "documents": 10,
+          "documents": 11,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1348,
-              "netSales": 1348,
-              "cost": 1485.6,
-              "grossProfit": -137.6,
-              "quantity": 8
+              "sales": 1750,
+              "netSales": 1750,
+              "cost": 1825.6,
+              "grossProfit": -75.6,
+              "quantity": 12
             },
             {
               "key": "sport_rim",
@@ -2626,11 +2626,11 @@
             },
             {
               "key": "other",
-              "sales": 640,
-              "netSales": 622.24,
-              "cost": 324.6,
-              "grossProfit": 297.64,
-              "quantity": 28
+              "sales": 700,
+              "netSales": 680.76,
+              "cost": 331.2,
+              "grossProfit": 349.56,
+              "quantity": 37
             }
           ],
           "items": [
@@ -2648,7 +2648,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
+              "quantity": 5,
               "sales": 100,
               "netSales": 92.6,
               "cost": 0,
@@ -2658,11 +2658,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 12,
-              "sales": 80,
-              "netSales": 74.08,
+              "quantity": 16,
+              "sales": 100,
+              "netSales": 92.6,
               "cost": 0,
-              "grossProfit": 74.08
+              "grossProfit": 92.6
             },
             {
               "category": "other",
@@ -2686,13 +2686,23 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 352,
+              "netSales": 352,
+              "cost": 340,
+              "grossProfit": 12
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPWL195515Z117",
               "itemName": "WEST LAKE 195/55/15 ZUPER FLEX Z117 TL TH (2026)",
               "quantity": 2,
-              "sales": 236,
-              "netSales": 236,
+              "sales": 286,
+              "netSales": 286,
               "cost": 273.6,
-              "grossProfit": -37.6
+              "grossProfit": 12.4
             },
             {
               "category": "passenger_tire",
@@ -2738,11 +2748,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 8,
-              "sales": 80,
-              "netSales": 80,
-              "cost": 13.2,
-              "grossProfit": 66.8
+              "quantity": 12,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 19.8,
+              "grossProfit": 100.2
             },
             {
               "category": "other",
@@ -2768,7 +2778,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:10:49.854Z"
+      "lastCollectedAt": "2026-12-07T04:16:54.626Z"
     },
     "SR": {
       "days": {
@@ -4857,15 +4867,15 @@
           ]
         },
         "2026-12-07": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1298,
-              "netSales": 1298,
-              "cost": 1232,
-              "grossProfit": 66,
-              "quantity": 8
+              "sales": 2014,
+              "netSales": 2014,
+              "cost": 2036,
+              "grossProfit": -22,
+              "quantity": 12
             },
             {
               "key": "sport_rim",
@@ -4885,11 +4895,11 @@
             },
             {
               "key": "other",
-              "sales": 160,
-              "netSales": 160,
-              "cost": 6.6,
-              "grossProfit": 153.4,
-              "quantity": 17
+              "sales": 1550,
+              "netSales": 1550,
+              "cost": 1356.6,
+              "grossProfit": 193.4,
+              "quantity": 25
             }
           ],
           "items": [
@@ -4907,21 +4917,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 4,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 8,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 12,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 80
             },
             {
               "category": "foreman_item",
@@ -4944,6 +4954,16 @@
               "grossProfit": 10
             },
             {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 50,
+              "grossProfit": 10
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPTY185515CR1",
               "itemName": "TOYO 185/55/15 82V PXCR1 TOYO TIRES M'SIA (2026)",
@@ -4952,6 +4972,16 @@
               "netSales": 716,
               "cost": 716,
               "grossProfit": 0
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY195515TR1",
+              "itemName": "TOYO 195/55/15 85V TR1 (2026)",
+              "quantity": 4,
+              "sales": 716,
+              "netSales": 716,
+              "cost": 804,
+              "grossProfit": -88
             },
             {
               "category": "passenger_tire",
@@ -4992,12 +5022,22 @@
               "netSales": 40,
               "cost": 6.6,
               "grossProfit": 33.4
+            },
+            {
+              "category": "other",
+              "itemCode": "PADJD2YARIS",
+              "itemName": "D2 ADJUSTABLE TYT VIOS 2013 FRT/REAR BODY SHIFT",
+              "quantity": 1,
+              "sales": 1260,
+              "netSales": 1260,
+              "cost": 1300,
+              "grossProfit": -40
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:04:44.339Z"
+      "lastCollectedAt": "2026-12-07T04:16:54.626Z"
     },
     "ST": {
       "days": {
@@ -6635,7 +6675,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:10:49.854Z"
+      "lastCollectedAt": "2026-12-07T04:16:54.626Z"
     },
     "SK": {
       "days": {
@@ -8073,7 +8113,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:10:49.854Z"
+      "lastCollectedAt": "2026-12-07T04:16:54.626Z"
     },
     "KM": {
       "days": {
@@ -8345,8 +8385,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-07T04:10:49.854Z"
+      "lastCollectedAt": "2026-12-07T04:16:54.626Z"
     }
   },
-  "updatedAt": "2026-12-07T04:10:49.854Z"
+  "updatedAt": "2026-12-07T04:16:54.626Z"
 }
