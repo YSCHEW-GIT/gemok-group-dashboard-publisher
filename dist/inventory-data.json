@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-08T08:45:32.426Z",
+  "updatedAt": "2026-12-08T09:51:43.790Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 231,
-      "quantity": 2059,
-      "stockValue": 426819.47
+      "quantity": 2049,
+      "stockValue": 424781.47
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
       "sku": 337,
-      "quantity": 630,
-      "stockValue": 349879.5
+      "quantity": 629,
+      "stockValue": 349019.5
     },
     {
       "key": "absorber",
@@ -57,8 +57,8 @@
       "key": "spring",
       "name": "Spring",
       "sku": 60,
-      "quantity": 227,
-      "stockValue": 43230.04
+      "quantity": 223,
+      "stockValue": 41918.04
     },
     {
       "key": "brake-caliper",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2037,
-      "stockValue": 145256.07
+      "quantity": 2043,
+      "stockValue": 146006.06999999998
     },
     {
       "key": "oil-filter",
@@ -98,9 +98,9 @@
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 639,
-      "quantity": 2927.5,
-      "stockValue": 106376.84999999999
+      "sku": 642,
+      "quantity": 2983.5,
+      "stockValue": 107322.24999999999
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10951,
-      "stockValue": 60663.9
+      "quantity": 10935,
+      "stockValue": 60624.8
     },
     {
       "key": "non-stock-item",
@@ -1172,7 +1172,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 6,
           "cost": 203,
           "price": 168
         }
@@ -1256,7 +1256,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 2,
           "cost": 245,
           "price": 220
         }
@@ -3132,7 +3132,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 8,
           "cost": 163,
           "price": 168
         }
@@ -9049,7 +9049,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 860,
           "price": 588
         }
@@ -15419,7 +15419,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 328,
           "price": 0
         },
@@ -18387,7 +18387,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 11,
           "cost": 125,
           "price": 0
         },
@@ -21374,25 +21374,6 @@
       ]
     },
     {
-      "code": "PABKYHDF",
-      "groupKey": "parts",
-      "groupName": "Parts",
-      "brand": "",
-      "name": "ABSORBER MOUNTING HD JAZZ/CITY/BRV FRT",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 55,
-          "price": 100
-        }
-      ]
-    },
-    {
       "code": "PABKYWR1.6F",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -22164,8 +22145,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 13,
-          "cost": 13,
+          "quantity": 15,
+          "cost": 18,
           "price": 0
         },
         {
@@ -24249,6 +24230,25 @@
       ]
     },
     {
+      "code": "PBBPIRIZ6900C",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD IRIZ/PERSONA FRT 6900C",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 52.8,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "PBBPLH1016",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -24622,7 +24622,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 3,
           "cost": 21,
           "price": 0
         },
@@ -24638,13 +24638,41 @@
       ]
     },
     {
+      "code": "PBP155TRWR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "TRW BRAKE PUMP AXIA/MYVI/VIOS REAR/RH",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 21,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "PBP254TRWR",
       "groupKey": "parts",
       "groupName": "Parts",
       "brand": "",
-      "name": "TRW BRAKE PUMP WHEEL VIVA REAR 11/16",
-      "spec": "83",
+      "name": "TRW BRAKE PUMP WHEEL VIVA REAR",
+      "spec": "79",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 21,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -24653,6 +24681,25 @@
           "quantity": 2,
           "cost": 20,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "PBP781TRWR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "TRW BRAKE PUMP ALZA/WISH -BWF781",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 35,
+          "price": 90
         }
       ]
     },
@@ -27811,7 +27858,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 7,
           "cost": 32,
           "price": 0
         }
@@ -27868,7 +27915,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 3,
           "cost": 54.4,
           "price": 0
         }
@@ -27887,7 +27934,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 5,
           "cost": 52,
           "price": 0
         }
@@ -30215,7 +30262,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 26,
+          "quantity": 40,
           "cost": 9.5,
           "price": 25
         }
@@ -30310,7 +30357,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 13,
           "cost": 6.5,
           "price": 0
         },
@@ -30360,6 +30407,25 @@
           "quantity": 21,
           "cost": 7.5,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "POFPRKN",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PERODUA OIL FILTER",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 17,
+          "cost": 6.5,
+          "price": 25
         }
       ]
     },
@@ -32414,7 +32480,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 5,
           "cost": 18,
           "price": 140
         }
@@ -51505,7 +51571,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 36,
+          "quantity": 34,
           "cost": 10,
           "price": 0
         },
@@ -55054,7 +55120,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 913,
+          "quantity": 909,
           "cost": 0.65,
           "price": 7
         }
@@ -55073,7 +55139,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 384,
+          "quantity": 380,
           "cost": 1.65,
           "price": 10
         },
@@ -55091,7 +55157,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 360,
+          "quantity": 356,
           "cost": 1.65,
           "price": 10
         },
@@ -55100,7 +55166,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1037,
+          "quantity": 1035,
           "cost": 1.65,
           "price": 10
         }
