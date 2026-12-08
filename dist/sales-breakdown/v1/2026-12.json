@@ -3177,7 +3177,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T04:23:17.300Z"
+      "lastCollectedAt": "2026-12-08T04:29:23.162Z"
     },
     "SR": {
       "days": {
@@ -5755,7 +5755,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T04:23:17.300Z"
+      "lastCollectedAt": "2026-12-08T04:29:23.162Z"
     },
     "ST": {
       "days": {
@@ -7662,7 +7662,7 @@
           ]
         },
         "2026-12-08": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -7690,11 +7690,11 @@
             },
             {
               "key": "other",
-              "sales": 104,
-              "netSales": 104,
+              "sales": 114,
+              "netSales": 114,
               "cost": 57.9,
-              "grossProfit": 46.1,
-              "quantity": 16
+              "grossProfit": 56.1,
+              "quantity": 17
             }
           ],
           "items": [
@@ -7717,6 +7717,16 @@
               "netSales": 0,
               "cost": 0,
               "grossProfit": 0
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
             },
             {
               "category": "other",
@@ -7772,7 +7782,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T04:23:17.300Z"
+      "lastCollectedAt": "2026-12-08T04:29:23.162Z"
     },
     "SK": {
       "days": {
@@ -9269,7 +9279,7 @@
           ]
         },
         "2026-12-08": {
-          "documents": 5,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
@@ -9289,11 +9299,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 260,
+              "netSales": 260,
+              "cost": 137.5,
+              "grossProfit": 122.5,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -9376,6 +9386,26 @@
               "grossProfit": 74
             },
             {
+              "category": "foreman_item",
+              "itemCode": "POFPRDAXIA",
+              "itemName": "OIL FILTER PERODUA AXIA /MYV NEW",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL0W20Q9000",
+              "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT",
+              "quantity": 1,
+              "sales": 260,
+              "netSales": 260,
+              "cost": 130,
+              "grossProfit": 130
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
@@ -9399,7 +9429,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T04:23:17.300Z"
+      "lastCollectedAt": "2026-12-08T04:29:23.162Z"
     },
     "KM": {
       "days": {
@@ -9709,8 +9739,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T04:23:17.300Z"
+      "lastCollectedAt": "2026-12-08T04:29:23.162Z"
     }
   },
-  "updatedAt": "2026-12-08T04:23:17.300Z"
+  "updatedAt": "2026-12-08T04:29:23.162Z"
 }
