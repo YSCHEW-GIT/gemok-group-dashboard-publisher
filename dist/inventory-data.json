@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-08T03:15:45.128Z",
+  "updatedAt": "2026-12-08T04:20:22.454Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 232,
-      "quantity": 2093,
-      "stockValue": 432691.26999999996
+      "sku": 233,
+      "quantity": 2089,
+      "stockValue": 433504.47
     },
     {
       "key": "sport-rim",
@@ -105,9 +105,9 @@
     {
       "key": "battery",
       "name": "Battery",
-      "sku": 46,
-      "quantity": 76,
-      "stockValue": 15994.310000000001
+      "sku": 47,
+      "quantity": 82,
+      "stockValue": 17373.65
     },
     {
       "key": "flap",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10596,
-      "stockValue": 59280.55
+      "quantity": 10585,
+      "stockValue": 59265.649999999994
     },
     {
       "key": "non-stock-item",
@@ -1456,15 +1456,6 @@
           "quantity": 32,
           "cost": 232,
           "price": 208
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 232,
-          "price": 208
         }
       ]
     },
@@ -1756,7 +1747,7 @@
           "company": "Chew Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 469,
+          "cost": 451,
           "price": 0
         }
       ]
@@ -1870,7 +1861,7 @@
           "company": "Chew Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 517,
+          "cost": 519,
           "price": 540
         }
       ]
@@ -1919,6 +1910,25 @@
           "quantity": 4,
           "cost": 484,
           "price": 428
+        }
+      ]
+    },
+    {
+      "code": "TPCT235018UC7CS-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "CONTINENTAL 235/50/18 ULTRA CONTACT UC7 CS 101W XL FR TH (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 588,
+          "price": 560
         }
       ]
     },
@@ -2399,7 +2409,7 @@
           "company": "Chew Tayar",
           "location": "",
           "quantity": 2,
-          "cost": 367,
+          "cost": 384,
           "price": 417
         },
         {
@@ -2972,7 +2982,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 180,
           "price": 210
         },
@@ -3863,15 +3873,6 @@
       "name": "WEST LAKE 165/55/14 ZUPER FLEX Z-117 72V (2026)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 110.4,
-          "price": 0
-        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -33551,7 +33552,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 7,
           "cost": 196.25,
           "price": 0
         }
@@ -34218,6 +34219,25 @@
           "location": "",
           "quantity": 1,
           "cost": 306,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "BVRMFSLEQ85",
+      "groupKey": "battery",
+      "groupName": "Battery",
+      "brand": "",
+      "name": "VARTA SILVER EFB BATTERY MF -115D23L-",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 398.09,
           "price": 0
         }
       ]
@@ -54941,7 +54961,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 475,
+          "quantity": 473,
           "cost": 0.65,
           "price": 7
         },
@@ -54950,7 +54970,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 132,
+          "quantity": 131,
           "cost": 0.4,
           "price": 10
         },
@@ -54987,7 +55007,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 402,
+          "quantity": 398,
           "cost": 1.65,
           "price": 10
         },
@@ -55014,7 +55034,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1051,
+          "quantity": 1047,
           "cost": 1.65,
           "price": 10
         }
