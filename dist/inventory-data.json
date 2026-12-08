@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-08T07:39:54.820Z",
+  "updatedAt": "2026-12-08T08:45:32.426Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 231,
-      "quantity": 2051,
-      "stockValue": 426577.47
+      "quantity": 2059,
+      "stockValue": 426819.47
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 335,
-      "quantity": 626,
-      "stockValue": 346065.52
+      "sku": 337,
+      "quantity": 630,
+      "stockValue": 349879.5
     },
     {
       "key": "absorber",
@@ -49,7 +49,7 @@
     {
       "key": "adj-absorber",
       "name": "Adj Absorber",
-      "sku": 79,
+      "sku": 80,
       "quantity": 159,
       "stockValue": 119441.18
     },
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 75,
-      "quantity": 240,
-      "stockValue": 12363.150000000001
+      "quantity": 239,
+      "stockValue": 12321.55
     },
     {
       "key": "brake-pump",
@@ -98,9 +98,9 @@
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 640,
-      "quantity": 2928.5,
-      "stockValue": 106484.84999999999
+      "sku": 639,
+      "quantity": 2927.5,
+      "stockValue": 106376.84999999999
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 811,
-      "quantity": 2058,
-      "stockValue": 185237.75
+      "sku": 813,
+      "quantity": 2060,
+      "stockValue": 185887.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10973,
-      "stockValue": 60698.2
+      "quantity": 10951,
+      "stockValue": 60663.9
     },
     {
       "key": "non-stock-item",
@@ -1108,18 +1108,9 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "BRIDGESTONE 205/50/16 POTENZA RE005 91W TH (2026)",
+      "name": "BRIDGESTONE 205/50/16 RE005 (2026)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 330,
-          "price": 0
-        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -1134,7 +1125,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 317,
           "price": 358
         }
@@ -2145,7 +2136,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 40,
           "cost": 166,
           "price": 138
         },
@@ -2512,7 +2503,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 12,
           "cost": 146,
           "price": 0
         }
@@ -5147,7 +5138,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 300,
           "price": 310
         }
@@ -9046,6 +9037,25 @@
       ]
     },
     {
+      "code": "SR1541-PB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 PRO BRONZE TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 860,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR1541ET38-GCPLP-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10651,6 +10661,25 @@
       ]
     },
     {
+      "code": "SR167053ET38-HB-TC",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 16X7 5X113 ET38 HYPER BLACK 73.1 CWR012 FF (TYPE C)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 971,
+          "price": 688
+        }
+      ]
+    },
+    {
       "code": "SR167084-BM-ADVGT",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -11411,25 +11440,6 @@
       ]
     },
     {
-      "code": "SR178053ET35-NG-CE28",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 17X8.0 5X113.1 ET35 NEW GUNMETAL (CE28)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1170,
-          "price": 788
-        }
-      ]
-    },
-    {
       "code": "SR178054ET38-LG-SSR",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -11635,6 +11645,25 @@
           "quantity": 1,
           "cost": 1475.73,
           "price": 1900
+        }
+      ]
+    },
+    {
+      "code": "SR188053ET38-HB-BBS",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 18X8.0 5X113 ET38 HYPER BLACK 73.1 CWR219 FF (BBS)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1432.98,
+          "price": 988
         }
       ]
     },
@@ -13821,6 +13850,25 @@
       ]
     },
     {
+      "code": "PADHXFCSF",
+      "groupKey": "adj-absorber",
+      "groupName": "Adj Absorber",
+      "brand": "",
+      "name": "HYPERMAX ADJ ABSORBER HD CIVIC FC SOFT HARD F/R",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 980,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "PADHXHDCITY",
       "groupKey": "adj-absorber",
       "groupName": "Adj Absorber",
@@ -13871,7 +13919,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 980,
           "price": 0
         }
@@ -16522,7 +16570,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 41.6,
           "price": 88
         }
@@ -25326,25 +25374,6 @@
           "quantity": 2,
           "cost": 108,
           "price": 140
-        }
-      ]
-    },
-    {
-      "code": "PBPBTYT2925RR",
-      "groupKey": "parts",
-      "groupName": "PARTS",
-      "brand": "",
-      "name": "BRAKE PAD BLUE DIAMOND TYT VELLFIRE/AGH30 AGH30R LEXUS RX350 2925 REAR",
-      "spec": "52",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SK",
-          "company": "G Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 108,
-          "price": 215
         }
       ]
     },
@@ -44044,6 +44073,25 @@
       ]
     },
     {
+      "code": "US2617738",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 17X7 5X114.3",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 350,
+          "price": 350
+        }
+      ]
+    },
+    {
       "code": "US2617753",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -49369,6 +49417,25 @@
       "groupName": "Used Sport Rim",
       "brand": "",
       "name": "USED SPORT RIM 17X7.5 5X114",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 300,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US2621493",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 16X7 4X100",
       "spec": "",
       "stockRows": [
         {
@@ -54978,7 +55045,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 321,
+          "quantity": 319,
           "cost": 0.65,
           "price": 7
         },
@@ -55006,7 +55073,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 388,
+          "quantity": 384,
           "cost": 1.65,
           "price": 10
         },
@@ -55015,7 +55082,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 288,
+          "quantity": 284,
           "cost": 1.65,
           "price": 10
         },
@@ -55024,7 +55091,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 368,
+          "quantity": 360,
           "cost": 1.65,
           "price": 10
         },
@@ -55033,7 +55100,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1041,
+          "quantity": 1037,
           "cost": 1.65,
           "price": 10
         }
