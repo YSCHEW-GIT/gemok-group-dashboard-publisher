@@ -3046,7 +3046,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T01:47:38.628Z"
+      "lastCollectedAt": "2026-12-08T02:03:18.561Z"
     },
     "SR": {
       "days": {
@@ -5474,15 +5474,15 @@
           ]
         },
         "2026-12-08": {
-          "documents": 0,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 320,
+              "netSales": 320,
+              "cost": 278,
+              "grossProfit": 42,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -5502,18 +5502,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 114,
+              "netSales": 114,
+              "cost": 1.3,
+              "grossProfit": 112.7,
+              "quantity": 8
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 0,
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY176514CR1",
+              "itemName": "TOYO 175/65/14 PXCR1 MSIA 82H (2026)",
+              "quantity": 2,
+              "sales": 320,
+              "netSales": 320,
+              "cost": 278,
+              "grossProfit": 42
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "TUBELESS VALVE RUBBER",
+              "quantity": 2,
+              "sales": 14,
+              "netSales": 14,
+              "cost": 1.3,
+              "grossProfit": 12.7
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T01:47:38.628Z"
+      "lastCollectedAt": "2026-12-08T02:03:18.561Z"
     },
     "ST": {
       "days": {
@@ -7459,7 +7500,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T01:47:38.628Z"
+      "lastCollectedAt": "2026-12-08T02:03:18.561Z"
     },
     "SK": {
       "days": {
@@ -8995,7 +9036,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T01:47:38.628Z"
+      "lastCollectedAt": "2026-12-08T02:03:18.561Z"
     },
     "KM": {
       "days": {
@@ -9305,8 +9346,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T01:47:38.628Z"
+      "lastCollectedAt": "2026-12-08T02:03:18.561Z"
     }
   },
-  "updatedAt": "2026-12-08T01:47:38.628Z"
+  "updatedAt": "2026-12-08T02:03:18.561Z"
 }
