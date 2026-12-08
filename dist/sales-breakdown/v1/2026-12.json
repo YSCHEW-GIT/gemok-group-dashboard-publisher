@@ -3011,10 +3011,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 780,
-              "netSales": 780,
+              "sales": 772.66,
+              "netSales": 772.66,
               "cost": 756,
-              "grossProfit": 24,
+              "grossProfit": 16.66,
               "quantity": 4
             },
             {
@@ -3027,19 +3027,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 160,
-              "netSales": 160,
+              "sales": 158.5,
+              "netSales": 158.5,
               "cost": 40,
-              "grossProfit": 120,
+              "grossProfit": 118.5,
               "quantity": 2
             },
             {
               "key": "other",
-              "sales": 120,
-              "netSales": 114.08,
+              "sales": 128.84,
+              "netSales": 122.18,
               "cost": 6.6,
-              "grossProfit": 107.48,
-              "quantity": 9
+              "grossProfit": 115.58,
+              "quantity": 10
             }
           ],
           "items": [
@@ -3048,56 +3048,66 @@
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 40,
-              "netSales": 37.04,
+              "sales": 39.65,
+              "netSales": 36.69,
               "cost": 0,
-              "grossProfit": 37.04
+              "grossProfit": 36.69
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 37.04,
+              "sales": 39.65,
+              "netSales": 36.69,
               "cost": 0,
-              "grossProfit": 37.04
+              "grossProfit": 36.69
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 9.91,
+              "netSales": 9.17,
+              "cost": 0,
+              "grossProfit": 9.17
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN196015GS6-26",
               "itemName": "GENERAL 195/60/15 ALTIMAX GS6 88V CN (2026)",
               "quantity": 4,
-              "sales": 780,
-              "netSales": 780,
+              "sales": 772.66,
+              "netSales": 772.66,
               "cost": 756,
-              "grossProfit": 24
+              "grossProfit": 16.66
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKCOVERBOOT",
               "itemName": "DENCO DRIVE SHAFT COVER BOOT IN/OUT MYVI",
               "quantity": 2,
-              "sales": 160,
-              "netSales": 160,
+              "sales": 158.5,
+              "netSales": 158.5,
               "cost": 40,
-              "grossProfit": 120
+              "grossProfit": 118.5
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 39.63,
+              "netSales": 39.63,
               "cost": 6.6,
-              "grossProfit": 33.4
+              "grossProfit": 33.03
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:26:06.574Z"
+      "lastCollectedAt": "2026-12-08T02:32:12.320Z"
     },
     "SR": {
       "days": {
@@ -5615,7 +5625,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:19:30.345Z"
+      "lastCollectedAt": "2026-12-08T02:32:12.320Z"
     },
     "ST": {
       "days": {
@@ -7522,15 +7532,15 @@
           ]
         },
         "2026-12-08": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 316,
+              "netSales": 316,
+              "cost": 346,
+              "grossProfit": -30,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -7550,18 +7560,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 64,
+              "netSales": 64,
+              "cost": 1.3,
+              "grossProfit": 62.7,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN185515GC5",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
+              "quantity": 2,
+              "sales": 316,
+              "netSales": 316,
+              "cost": 346,
+              "grossProfit": -30
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "TUBELESS VALVE RUBBER",
+              "quantity": 2,
+              "sales": 14,
+              "netSales": 14,
+              "cost": 1.3,
+              "grossProfit": 12.7
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:26:06.574Z"
+      "lastCollectedAt": "2026-12-08T02:32:12.320Z"
     },
     "SK": {
       "days": {
@@ -9158,7 +9209,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:26:06.574Z"
+      "lastCollectedAt": "2026-12-08T02:32:12.320Z"
     },
     "KM": {
       "days": {
@@ -9468,8 +9519,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:26:06.574Z"
+      "lastCollectedAt": "2026-12-08T02:32:12.320Z"
     }
   },
-  "updatedAt": "2026-12-08T02:26:06.574Z"
+  "updatedAt": "2026-12-08T02:32:12.320Z"
 }
