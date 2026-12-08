@@ -3007,42 +3007,52 @@
           ]
         },
         "2026-12-08": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 860,
-              "netSales": 860,
-              "cost": 756,
-              "grossProfit": 104,
-              "quantity": 4
+              "sales": 642.02,
+              "netSales": 642.02,
+              "cost": 926,
+              "grossProfit": -283.98,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 426.36,
+              "netSales": 426.36,
+              "cost": 900,
+              "grossProfit": -473.64,
+              "quantity": 4
             },
             {
               "key": "foreman_item",
-              "sales": 160,
-              "netSales": 160,
+              "sales": 99.15,
+              "netSales": 99.15,
               "cost": 40,
-              "grossProfit": 120,
+              "grossProfit": 59.15,
               "quantity": 2
             },
             {
               "key": "other",
-              "sales": 50,
-              "netSales": 49.26,
-              "cost": 6.6,
-              "grossProfit": 42.66,
-              "quantity": 10
+              "sales": 142.47,
+              "netSales": 132.85,
+              "cost": 14.5,
+              "grossProfit": 118.35,
+              "quantity": 24
             }
           ],
           "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "SIMPHB1641BBS",
+              "itemName": "SPORT RIM 16X7 4X100 HYPER BLACK ET40 CT1200 BBS",
+              "quantity": 4,
+              "sales": 426.36,
+              "netSales": 426.36,
+              "cost": 900,
+              "grossProfit": -473.64
+            },
             {
               "category": "other",
               "itemCode": "ALGNFB",
@@ -3057,57 +3067,87 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 10,
+              "sales": 38.87,
+              "netSales": 34.43,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 34.43
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 9.26,
+              "sales": 6.48,
+              "netSales": 5.74,
               "cost": 0,
-              "grossProfit": 9.26
+              "grossProfit": 5.74
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 2,
+              "sales": 38.88,
+              "netSales": 34.44,
+              "cost": 0,
+              "grossProfit": 34.44
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 85V TL (2026)",
+              "quantity": 2,
+              "sales": 109.07,
+              "netSales": 109.07,
+              "cost": 170,
+              "grossProfit": -60.93
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN196015GS6-26",
               "itemName": "GENERAL 195/60/15 ALTIMAX GS6 88V CN (2026)",
               "quantity": 4,
-              "sales": 860,
-              "netSales": 860,
+              "sales": 532.95,
+              "netSales": 532.95,
               "cost": 756,
-              "grossProfit": 104
+              "grossProfit": -223.05
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKCOVERBOOT",
               "itemName": "DENCO DRIVE SHAFT COVER BOOT IN/OUT MYVI",
               "quantity": 2,
-              "sales": 160,
-              "netSales": 160,
+              "sales": 99.15,
+              "netSales": 99.15,
               "cost": 40,
-              "grossProfit": 120
+              "grossProfit": 59.15
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "quantity": 8,
+              "sales": 49.56,
+              "netSales": 49.56,
+              "cost": 13.2,
+              "grossProfit": 36.36
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "TUBELESS VALVE RUBBER",
+              "quantity": 2,
+              "sales": 8.68,
+              "netSales": 8.68,
+              "cost": 1.3,
+              "grossProfit": 7.38
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T03:02:43.039Z"
+      "lastCollectedAt": "2026-12-08T03:08:48.823Z"
     },
     "SR": {
       "days": {
@@ -5645,7 +5685,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T03:02:43.039Z"
+      "lastCollectedAt": "2026-12-08T03:08:48.823Z"
     },
     "ST": {
       "days": {
@@ -7632,7 +7672,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T03:02:43.039Z"
+      "lastCollectedAt": "2026-12-08T03:08:48.823Z"
     },
     "SK": {
       "days": {
@@ -9129,15 +9169,15 @@
           ]
         },
         "2026-12-08": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 830,
-              "netSales": 830,
-              "cost": 851,
-              "grossProfit": -21,
-              "quantity": 5
+              "sales": 1186,
+              "netSales": 1186,
+              "cost": 1177.4,
+              "grossProfit": 8.6,
+              "quantity": 7
             },
             {
               "key": "sport_rim",
@@ -9157,11 +9197,11 @@
             },
             {
               "key": "other",
-              "sales": 190,
-              "netSales": 190,
-              "cost": 6.6,
-              "grossProfit": 183.4,
-              "quantity": 12
+              "sales": 260,
+              "netSales": 260,
+              "cost": 9.9,
+              "grossProfit": 250.1,
+              "quantity": 17
             }
           ],
           "items": [
@@ -9169,21 +9209,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 3,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 5,
-              "sales": 50,
-              "netSales": 50,
+              "quantity": 7,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 50
+              "grossProfit": 70
             },
             {
               "category": "other",
@@ -9204,6 +9244,16 @@
               "netSales": 110,
               "cost": 85,
               "grossProfit": 25
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWL196515Z117",
+              "itemName": "WEST LAKE 195/65/15 91H ZUPER FLEX Z-117 (2026)",
+              "quantity": 2,
+              "sales": 356,
+              "netSales": 356,
+              "cost": 326.4,
+              "grossProfit": 29.6
             },
             {
               "category": "passenger_tire",
@@ -9229,17 +9279,17 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 9.9,
+              "grossProfit": 50.1
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T03:02:43.039Z"
+      "lastCollectedAt": "2026-12-08T03:08:48.823Z"
     },
     "KM": {
       "days": {
@@ -9549,8 +9599,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T03:02:43.039Z"
+      "lastCollectedAt": "2026-12-08T03:08:48.823Z"
     }
   },
-  "updatedAt": "2026-12-08T03:02:43.039Z"
+  "updatedAt": "2026-12-08T03:08:48.823Z"
 }
