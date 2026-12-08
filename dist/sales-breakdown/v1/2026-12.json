@@ -3107,7 +3107,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:50:29.628Z"
+      "lastCollectedAt": "2026-12-08T02:56:35.239Z"
     },
     "SR": {
       "days": {
@@ -5625,7 +5625,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:50:29.628Z"
+      "lastCollectedAt": "2026-12-08T02:56:35.239Z"
     },
     "ST": {
       "days": {
@@ -7612,7 +7612,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:50:29.628Z"
+      "lastCollectedAt": "2026-12-08T02:56:35.239Z"
     },
     "SK": {
       "days": {
@@ -9109,15 +9109,15 @@
           ]
         },
         "2026-12-08": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 720,
-              "netSales": 720,
-              "cost": 766,
-              "grossProfit": -46,
-              "quantity": 4
+              "sales": 830,
+              "netSales": 830,
+              "cost": 851,
+              "grossProfit": -21,
+              "quantity": 5
             },
             {
               "key": "sport_rim",
@@ -9137,11 +9137,11 @@
             },
             {
               "key": "other",
-              "sales": 180,
-              "netSales": 180,
+              "sales": 190,
+              "netSales": 190,
               "cost": 6.6,
-              "grossProfit": 173.4,
-              "quantity": 11
+              "grossProfit": 183.4,
+              "quantity": 12
             }
           ],
           "items": [
@@ -9159,11 +9159,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 5,
+              "sales": 50,
+              "netSales": 50,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 50
             },
             {
               "category": "other",
@@ -9174,6 +9174,16 @@
               "netSales": 40,
               "cost": 0,
               "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 85V TL (2026)",
+              "quantity": 1,
+              "sales": 110,
+              "netSales": 110,
+              "cost": 85,
+              "grossProfit": 25
             },
             {
               "category": "passenger_tire",
@@ -9209,7 +9219,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:50:29.628Z"
+      "lastCollectedAt": "2026-12-08T02:56:35.239Z"
     },
     "KM": {
       "days": {
@@ -9519,8 +9529,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T02:50:29.628Z"
+      "lastCollectedAt": "2026-12-08T02:56:35.239Z"
     }
   },
-  "updatedAt": "2026-12-08T02:50:29.628Z"
+  "updatedAt": "2026-12-08T02:56:35.239Z"
 }
