@@ -3007,15 +3007,15 @@
           ]
         },
         "2026-12-08": {
-          "documents": 9,
+          "documents": 11,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1924,
-              "netSales": 1924,
-              "cost": 1591.8,
-              "grossProfit": 332.2,
-              "quantity": 11
+              "sales": 2304,
+              "netSales": 2304,
+              "cost": 1911.8,
+              "grossProfit": 392.2,
+              "quantity": 12
             },
             {
               "key": "sport_rim",
@@ -3027,11 +3027,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 160,
-              "netSales": 160,
-              "cost": 40,
-              "grossProfit": 120,
-              "quantity": 2
+              "sales": 840,
+              "netSales": 840,
+              "cost": 430,
+              "grossProfit": 410,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -3135,6 +3135,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPGM233519SPS-26",
+              "itemName": "GRIPMAX 235/35/19 SUPERGRIP PRO SPORT 91Y XL TH (2026)",
+              "quantity": 1,
+              "sales": 380,
+              "netSales": 380,
+              "cost": 320,
+              "grossProfit": 60
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPGN196015GS6-26",
               "itemName": "GENERAL 195/60/15 ALTIMAX GS6 88V CN (2026)",
               "quantity": 4,
@@ -3152,6 +3162,26 @@
               "netSales": 160,
               "cost": 40,
               "grossProfit": 120
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKBRAKEPADHD",
+              "itemName": "ASIMCO BRAKE PAD FRT PRD ARUZ",
+              "quantity": 1,
+              "sales": 260,
+              "netSales": 260,
+              "cost": 120,
+              "grossProfit": 140
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKDISCROTOR",
+              "itemName": "ASIMCO DISC ROTOR FRT PRD ARUZ (1/SET)",
+              "quantity": 1,
+              "sales": 420,
+              "netSales": 420,
+              "cost": 270,
+              "grossProfit": 150
             },
             {
               "category": "other",
@@ -3187,7 +3217,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T05:05:57.450Z"
+      "lastCollectedAt": "2026-12-08T05:18:04.399Z"
     },
     "SR": {
       "days": {
@@ -5795,7 +5825,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T05:05:57.450Z"
+      "lastCollectedAt": "2026-12-08T05:18:04.399Z"
     },
     "ST": {
       "days": {
@@ -7822,7 +7852,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T05:05:57.450Z"
+      "lastCollectedAt": "2026-12-08T05:18:04.399Z"
     },
     "SK": {
       "days": {
@@ -9469,7 +9499,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T05:05:57.450Z"
+      "lastCollectedAt": "2026-12-08T05:18:04.399Z"
     },
     "KM": {
       "days": {
@@ -9779,8 +9809,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-08T05:05:57.450Z"
+      "lastCollectedAt": "2026-12-08T05:18:04.399Z"
     }
   },
-  "updatedAt": "2026-12-08T05:05:57.450Z"
+  "updatedAt": "2026-12-08T05:18:04.399Z"
 }
