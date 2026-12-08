@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-08T09:51:43.790Z",
+  "updatedAt": "2026-12-08T10:58:26.184Z",
   "stores": [
     {
       "code": "SI",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 813,
-      "quantity": 2060,
-      "stockValue": 185887.75
+      "sku": 814,
+      "quantity": 2061,
+      "stockValue": 186087.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10935,
-      "stockValue": 60624.8
+      "quantity": 10933,
+      "stockValue": 60621.5
     },
     {
       "key": "non-stock-item",
@@ -49516,6 +49516,25 @@
       ]
     },
     {
+      "code": "US2621508",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -55139,7 +55158,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 380,
+          "quantity": 378,
           "cost": 1.65,
           "price": 10
         },
