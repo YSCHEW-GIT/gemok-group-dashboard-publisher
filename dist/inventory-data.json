@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-08T06:33:04.143Z",
+  "updatedAt": "2026-12-08T07:39:54.820Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 232,
-      "quantity": 2067,
-      "stockValue": 429119.47
+      "sku": 231,
+      "quantity": 2051,
+      "stockValue": 426577.47
     },
     {
       "key": "sport-rim",
@@ -49,9 +49,9 @@
     {
       "key": "adj-absorber",
       "name": "Adj Absorber",
-      "sku": 78,
-      "quantity": 151,
-      "stockValue": 113708.13999999998
+      "sku": 79,
+      "quantity": 159,
+      "stockValue": 119441.18
     },
     {
       "key": "spring",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2039,
-      "stockValue": 145574.56999999998
+      "quantity": 2037,
+      "stockValue": 145256.07
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 157,
-      "stockValue": 1469
+      "quantity": 156,
+      "stockValue": 1461.5
     },
     {
       "key": "parts",
       "name": "Parts",
       "sku": 640,
-      "quantity": 2929.5,
-      "stockValue": 106524.84999999999
+      "quantity": 2928.5,
+      "stockValue": 106484.84999999999
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10987,
-      "stockValue": 60721
+      "quantity": 10973,
+      "stockValue": 60698.2
     },
     {
       "key": "non-stock-item",
@@ -2210,7 +2210,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 173,
           "price": 148
         }
@@ -2782,25 +2782,6 @@
       ]
     },
     {
-      "code": "TPTY165514CR1-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "TOYO 165/55/14 72V MALAYSIA",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 163,
-          "price": 180
-        }
-      ]
-    },
-    {
       "code": "TPTY176514CR1",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -2822,7 +2803,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 4,
           "cost": 139,
           "price": 160
         },
@@ -4398,7 +4379,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 4,
           "cost": 176,
           "price": 190
         }
@@ -4905,7 +4886,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 106,
           "price": 118
         }
@@ -5063,7 +5044,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 16,
           "cost": 223,
           "price": 208
         }
@@ -5298,7 +5279,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 14,
           "cost": 128,
           "price": 138
         }
@@ -13852,8 +13833,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 1071.01,
+          "quantity": 6,
+          "cost": 535.51,
           "price": 0
         }
       ]
@@ -13890,8 +13871,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 700,
+          "quantity": 4,
+          "cost": 980,
           "price": 0
         }
       ]
@@ -14025,6 +14006,25 @@
           "location": "",
           "quantity": 2,
           "cost": 896,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "PADHXVIOS150",
+      "groupKey": "adj-absorber",
+      "groupName": "Adj Absorber",
+      "brand": "",
+      "name": "HYPERMAX ADJ ABSORBER TYT VIOS 150 HILOW BODY SHIFT F/R",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 1071,
           "price": 0
         }
       ]
@@ -18884,7 +18884,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 31,
+          "quantity": 30,
           "cost": 200.5,
           "price": 280
         },
@@ -19518,7 +19518,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 118,
           "price": 210
         },
@@ -20343,7 +20343,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 8,
           "cost": 7.5,
           "price": 25
         }
@@ -21091,7 +21091,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 27,
+          "quantity": 26,
           "cost": 40,
           "price": 130
         }
@@ -51240,7 +51240,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 106,
+          "quantity": 104,
           "cost": 3.5,
           "price": 35
         }
@@ -54987,7 +54987,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 917,
+          "quantity": 913,
           "cost": 0.65,
           "price": 7
         }
@@ -55006,7 +55006,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 392,
+          "quantity": 388,
           "cost": 1.65,
           "price": 10
         },
@@ -55024,7 +55024,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 370,
+          "quantity": 368,
           "cost": 1.65,
           "price": 10
         },
@@ -55033,7 +55033,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1043,
+          "quantity": 1041,
           "cost": 1.65,
           "price": 10
         }
