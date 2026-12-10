@@ -3614,7 +3614,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:28:56.662Z"
+      "lastCollectedAt": "2026-12-10T05:35:03.776Z"
     },
     "SR": {
       "days": {
@@ -6890,7 +6890,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:28:56.662Z"
+      "lastCollectedAt": "2026-12-10T05:35:03.776Z"
     },
     "ST": {
       "days": {
@@ -9084,15 +9084,15 @@
           "items": []
         },
         "2026-12-10": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1776,
-              "netSales": 1776,
-              "cost": 1802,
-              "grossProfit": -26,
-              "quantity": 6
+              "sales": 2023.57,
+              "netSales": 2023.57,
+              "cost": 2024,
+              "grossProfit": -0.43,
+              "quantity": 8
             },
             {
               "key": "sport_rim",
@@ -9104,19 +9104,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1220,
-              "netSales": 1220,
+              "sales": 1227.01,
+              "netSales": 1227.01,
               "cost": 490,
-              "grossProfit": 730,
+              "grossProfit": 737.01,
               "quantity": 4
             },
             {
               "key": "other",
-              "sales": 158,
-              "netSales": 158,
-              "cost": 5.9,
-              "grossProfit": 152.1,
-              "quantity": 15
+              "sales": 248.42,
+              "netSales": 248.42,
+              "cost": 32.2,
+              "grossProfit": 216.22,
+              "quantity": 21
             }
           ],
           "items": [
@@ -9124,117 +9124,137 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 8,
+              "sales": 60.34,
+              "netSales": 60.34,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 60.34
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 3,
+              "sales": 90.51,
+              "netSales": 90.51,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 90.51
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 10.06,
+              "netSales": 10.06,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 10.06
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 1,
+              "sales": 25.14,
+              "netSales": 25.14,
+              "cost": 25,
+              "grossProfit": 0.14
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY266018OPII-26",
               "itemName": "TOYO 265/60/18 OPHT II 110V (MY) (2026)",
               "quantity": 2,
-              "sales": 1180,
-              "netSales": 1180,
+              "sales": 1186.78,
+              "netSales": 1186.78,
               "cost": 1082,
-              "grossProfit": 98
+              "grossProfit": 104.78
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY185515CR1",
               "itemName": "TOYO 185/55/15 82V PXCR1 TOYO TIRES M'SIA (2026)",
               "quantity": 4,
-              "sales": 596,
-              "netSales": 596,
+              "sales": 599.43,
+              "netSales": 599.43,
               "cost": 720,
-              "grossProfit": -124
+              "grossProfit": -120.57
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPLF756514LH41",
+              "itemName": "LAUFENN 175/65/14 LH41 82H (2026)",
+              "quantity": 2,
+              "sales": 237.36,
+              "netSales": 237.36,
+              "cost": 222,
+              "grossProfit": 15.36
             },
             {
               "category": "foreman_item",
               "itemCode": "MNRWRY150SVRSHORT",
               "itemName": "RAYS RACING STEEL NUT 1.50MM SILVER",
               "quantity": 1,
-              "sales": 130,
-              "netSales": 130,
+              "sales": 130.75,
+              "netSales": 130.75,
               "cost": 40,
-              "grossProfit": 90
+              "grossProfit": 90.75
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKLOWERARMLH",
               "itemName": "LOWER ARM F/LH",
               "quantity": 1,
-              "sales": 380,
-              "netSales": 380,
+              "sales": 382.18,
+              "netSales": 382.18,
               "cost": 100,
-              "grossProfit": 280
+              "grossProfit": 282.18
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK231225",
               "itemName": "D/S ASSY LH-SHORT",
               "quantity": 1,
-              "sales": 330,
-              "netSales": 330,
+              "sales": 331.9,
+              "netSales": 331.9,
               "cost": 250,
-              "grossProfit": 80
+              "grossProfit": 81.9
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKLOWERARM",
               "itemName": "LOWER ARM F/RH",
               "quantity": 1,
-              "sales": 380,
-              "netSales": 380,
+              "sales": 382.18,
+              "netSales": 382.18,
               "cost": 100,
-              "grossProfit": 280
+              "grossProfit": 282.18
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 20.11,
+              "netSales": 20.11,
               "cost": 3.3,
-              "grossProfit": 16.7
+              "grossProfit": 16.81
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 4,
-              "sales": 28,
-              "netSales": 28,
-              "cost": 2.6,
-              "grossProfit": 25.4
+              "quantity": 6,
+              "sales": 42.26,
+              "netSales": 42.26,
+              "cost": 3.9,
+              "grossProfit": 38.36
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:28:56.662Z"
+      "lastCollectedAt": "2026-12-10T05:35:03.776Z"
     },
     "SK": {
       "days": {
@@ -11098,7 +11118,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:28:56.662Z"
+      "lastCollectedAt": "2026-12-10T05:35:03.776Z"
     },
     "KM": {
       "days": {
@@ -11484,8 +11504,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:28:56.662Z"
+      "lastCollectedAt": "2026-12-10T05:35:03.776Z"
     }
   },
-  "updatedAt": "2026-12-10T05:28:56.662Z"
+  "updatedAt": "2026-12-10T05:35:03.776Z"
 }
