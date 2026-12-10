@@ -3724,7 +3724,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T08:53:48.329Z"
+      "lastCollectedAt": "2026-12-10T08:59:55.961Z"
     },
     "SR": {
       "days": {
@@ -6854,10 +6854,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2226,
-              "netSales": 2226,
+              "sales": 2134.65,
+              "netSales": 2134.65,
               "cost": 2026,
-              "grossProfit": 200,
+              "grossProfit": 108.65,
               "quantity": 12
             },
             {
@@ -6870,18 +6870,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 360,
-              "netSales": 360,
+              "sales": 460.3,
+              "netSales": 460.3,
               "cost": 201.15,
-              "grossProfit": 158.85,
-              "quantity": 5
+              "grossProfit": 259.15,
+              "quantity": 6
             },
             {
               "key": "other",
-              "sales": 218,
-              "netSales": 218,
+              "sales": 209.05,
+              "netSales": 209.05,
               "cost": 12.36,
-              "grossProfit": 205.64,
+              "grossProfit": 196.69,
               "quantity": 28
             }
           ],
@@ -6901,60 +6901,70 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 4,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 28.77,
+              "netSales": 28.77,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 28.77
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 19.18,
+              "netSales": 19.18,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 19.18
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 115.08,
+              "netSales": 115.08,
+              "cost": 0,
+              "grossProfit": 115.08
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 4,
-              "sales": 872,
-              "netSales": 872,
+              "sales": 836.22,
+              "netSales": 836.22,
               "cost": 892,
-              "grossProfit": -20
+              "grossProfit": -55.78
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY196016CR1",
               "itemName": "TOYO 195/60/16 PXCR1 89H (2026)",
               "quantity": 2,
-              "sales": 626,
-              "netSales": 626,
+              "sales": 600.31,
+              "netSales": 600.31,
               "cost": 520,
-              "grossProfit": 106
+              "grossProfit": 80.31
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 2,
-              "sales": 346,
-              "netSales": 346,
+              "sales": 331.8,
+              "netSales": 331.8,
               "cost": 346,
-              "grossProfit": 0
+              "grossProfit": -14.2
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGR165514RP68-26",
               "itemName": "GOLDEN CROWN 165/55/14 RP68-(2026)",
               "quantity": 4,
-              "sales": 382,
-              "netSales": 382,
+              "sales": 366.32,
+              "netSales": 366.32,
               "cost": 268,
-              "grossProfit": 114
+              "grossProfit": 98.32
             },
             {
               "category": "foreman_item",
@@ -6971,76 +6981,76 @@
               "itemCode": "OETL15W40Q5000",
               "itemName": "TOTAL 15W40 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 150,
-              "netSales": 150,
+              "sales": 143.84,
+              "netSales": 143.84,
               "cost": 80,
-              "grossProfit": 70
+              "grossProfit": 63.84
             },
             {
               "category": "foreman_item",
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 180,
-              "netSales": 180,
+              "sales": 172.61,
+              "netSales": 172.61,
               "cost": 98.15,
-              "grossProfit": 81.85
+              "grossProfit": 74.46
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120027",
               "itemName": "OIL CAP 43mm (SSST)",
               "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 28.77,
+              "netSales": 28.77,
               "cost": 8,
-              "grossProfit": 22
+              "grossProfit": 20.77
             },
             {
               "category": "other",
               "itemCode": "MDT042",
               "itemName": "DURA TUBE PATCHES 42MM (CIRCLE)",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 19.18,
+              "netSales": 19.18,
               "cost": 0.76,
-              "grossProfit": 19.24
+              "grossProfit": 18.42
             },
             {
               "category": "other",
               "itemCode": "MTT060",
               "itemName": "TIRE PATCHES TIPTOP 60MM (CIRCLE)",
               "quantity": 2,
-              "sales": 50,
-              "netSales": 50,
+              "sales": 47.95,
+              "netSales": 47.95,
               "cost": 2,
-              "grossProfit": 48
+              "grossProfit": 45.95
             },
             {
               "category": "other",
               "itemCode": "MNCPRKNCL",
               "itemName": "CAMBER NUT PERODUA",
               "quantity": 2,
-              "sales": 70,
-              "netSales": 70,
+              "sales": 67.13,
+              "netSales": 67.13,
               "cost": 7,
-              "grossProfit": 63
+              "grossProfit": 60.13
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 4,
-              "sales": 28,
-              "netSales": 28,
+              "sales": 26.84,
+              "netSales": 26.84,
               "cost": 2.6,
-              "grossProfit": 25.4
+              "grossProfit": 24.24
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T08:53:48.329Z"
+      "lastCollectedAt": "2026-12-10T08:59:55.961Z"
     },
     "ST": {
       "days": {
@@ -9484,7 +9494,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T08:53:48.329Z"
+      "lastCollectedAt": "2026-12-10T08:59:55.961Z"
     },
     "SK": {
       "days": {
@@ -11236,11 +11246,11 @@
             },
             {
               "key": "other",
-              "sales": 531.5,
-              "netSales": 531.5,
-              "cost": 32.15,
-              "grossProfit": 499.35,
-              "quantity": 61
+              "sales": 551.5,
+              "netSales": 551.5,
+              "cost": 30.45,
+              "grossProfit": 521.05,
+              "quantity": 63
             }
           ],
           "items": [
@@ -11388,21 +11398,21 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 11,
-              "sales": 110,
-              "netSales": 110,
-              "cost": 7.15,
-              "grossProfit": 102.85
+              "quantity": 16,
+              "sales": 160,
+              "netSales": 160,
+              "cost": 10.4,
+              "grossProfit": 149.6
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 12,
-              "sales": 120,
-              "netSales": 120,
-              "cost": 19.8,
-              "grossProfit": 100.2
+              "quantity": 9,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 14.85,
+              "grossProfit": 75.15
             },
             {
               "category": "other",
@@ -11418,7 +11428,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T08:53:48.329Z"
+      "lastCollectedAt": "2026-12-10T08:59:55.961Z"
     },
     "KM": {
       "days": {
@@ -11804,8 +11814,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T08:53:48.329Z"
+      "lastCollectedAt": "2026-12-10T08:59:55.961Z"
     }
   },
-  "updatedAt": "2026-12-10T08:53:48.329Z"
+  "updatedAt": "2026-12-10T08:59:55.961Z"
 }
