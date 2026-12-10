@@ -3573,7 +3573,7 @@
             {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "Tubeless Valve-Steel",
+              "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 20,
               "sales": 179.9,
               "netSales": 179.9,
@@ -3584,7 +3584,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:11:46.194Z"
+      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
     },
     "SR": {
       "days": {
@@ -6810,7 +6810,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:11:46.194Z"
+      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
     },
     "ST": {
       "days": {
@@ -9004,15 +9004,15 @@
           "items": []
         },
         "2026-12-10": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 1180,
+              "netSales": 1180,
+              "cost": 1082,
+              "grossProfit": 98,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -9032,18 +9032,49 @@
             },
             {
               "key": "other",
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7,
+              "quantity": 4
+            }
+          ],
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
               "sales": 0,
               "netSales": 0,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 0
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY266018OPII-26",
+              "itemName": "TOYO 265/60/18 OPHT II 110V (MY) (2026)",
+              "quantity": 2,
+              "sales": 1180,
+              "netSales": 1180,
+              "cost": 1082,
+              "grossProfit": 98
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7
             }
-          ],
-          "items": []
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:11:46.194Z"
+      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
     },
     "SK": {
       "days": {
@@ -10867,7 +10898,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:11:46.194Z"
+      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
     },
     "KM": {
       "days": {
@@ -11253,8 +11284,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:11:46.194Z"
+      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
     }
   },
-  "updatedAt": "2026-12-10T04:11:46.194Z"
+  "updatedAt": "2026-12-10T04:17:52.669Z"
 }
