@@ -3408,10 +3408,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 9652.42,
-              "netSales": 9652.42,
+              "sales": 9722.42,
+              "netSales": 9722.42,
               "cost": 9259.92,
-              "grossProfit": 392.5,
+              "grossProfit": 462.5,
               "quantity": 40
             },
             {
@@ -3424,18 +3424,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1739.68,
-              "netSales": 1739.68,
-              "cost": 839.2,
-              "grossProfit": 900.48,
-              "quantity": 16
+              "sales": 1959.67,
+              "netSales": 1959.67,
+              "cost": 1035.45,
+              "grossProfit": 924.22,
+              "quantity": 17
             },
             {
               "key": "other",
-              "sales": 737.9,
-              "netSales": 706.08,
+              "sales": 667.91,
+              "netSales": 641.27,
               "cost": 52.1,
-              "grossProfit": 653.98,
+              "grossProfit": 589.17,
               "quantity": 94
             }
           ],
@@ -3445,20 +3445,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 12,
-              "sales": 180,
-              "netSales": 166.68,
+              "sales": 150,
+              "netSales": 138.9,
               "cost": 0,
-              "grossProfit": 166.68
+              "grossProfit": 138.9
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 44,
-              "sales": 199.96,
-              "netSales": 185.16,
+              "sales": 159.97,
+              "netSales": 148.13,
               "cost": 0,
-              "grossProfit": 185.16
+              "grossProfit": 148.13
             },
             {
               "category": "other",
@@ -3525,10 +3525,10 @@
               "itemCode": "TPMC245020P5-26",
               "itemName": "MICHELIN 245/50/20 PRIMACY 5 102W CN (2026)",
               "quantity": 2,
-              "sales": 1809.7,
-              "netSales": 1809.7,
+              "sales": 1809.71,
+              "netSales": 1809.71,
               "cost": 1669.92,
-              "grossProfit": 139.78
+              "grossProfit": 139.79
             },
             {
               "category": "passenger_tire",
@@ -3575,10 +3575,10 @@
               "itemCode": "TPCT195515CC7",
               "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V CN (2026)",
               "quantity": 4,
-              "sales": 791.87,
-              "netSales": 791.87,
+              "sales": 861.86,
+              "netSales": 861.86,
               "cost": 924,
-              "grossProfit": -132.13
+              "grossProfit": -62.14
             },
             {
               "category": "passenger_tire",
@@ -3715,16 +3715,26 @@
               "itemCode": "BVRMFBLD65B24L",
               "itemName": "VARTA BLUE DYNAMIC SLI BATTERY MF -55B24L-",
               "quantity": 1,
-              "sales": 249.91,
-              "netSales": 249.91,
+              "sales": 249.96,
+              "netSales": 249.96,
               "cost": 209.7,
-              "grossProfit": 40.21
+              "grossProfit": 40.26
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "BAMHLMF50B20L",
+              "itemName": "AMARON HI-LIFE 50B20L NS40ZL",
+              "quantity": 1,
+              "sales": 219.94,
+              "netSales": 219.94,
+              "cost": 196.25,
+              "grossProfit": 23.69
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T09:18:18.193Z"
+      "lastCollectedAt": "2026-12-10T09:30:25.262Z"
     },
     "SR": {
       "days": {
@@ -6850,15 +6860,15 @@
           ]
         },
         "2026-12-10": {
-          "documents": 13,
+          "documents": 14,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2266,
-              "netSales": 2266,
-              "cost": 2026,
-              "grossProfit": 240,
-              "quantity": 13
+              "sales": 3386,
+              "netSales": 3386,
+              "cost": 3038.32,
+              "grossProfit": 347.68,
+              "quantity": 17
             },
             {
               "key": "sport_rim",
@@ -6878,11 +6888,11 @@
             },
             {
               "key": "other",
-              "sales": 228,
-              "netSales": 228,
+              "sales": 308,
+              "netSales": 308,
               "cost": 12.36,
-              "grossProfit": 215.64,
-              "quantity": 29
+              "grossProfit": 295.64,
+              "quantity": 34
             }
           ],
           "items": [
@@ -6900,21 +6910,21 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 13,
-              "sales": 10,
-              "netSales": 10,
+              "quantity": 17,
+              "sales": 50,
+              "netSales": 50,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 50
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 5,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 70
             },
             {
               "category": "other",
@@ -6945,6 +6955,16 @@
               "netSales": 872,
               "cost": 892,
               "grossProfit": -20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWL235018Z117",
+              "itemName": "WEST LAKE 235/50/18 101V ZUPER Z-117 TL XL TH (2026)",
+              "quantity": 4,
+              "sales": 1120,
+              "netSales": 1120,
+              "cost": 1012.32,
+              "grossProfit": 107.68
             },
             {
               "category": "passenger_tire",
@@ -7060,7 +7080,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T09:18:18.193Z"
+      "lastCollectedAt": "2026-12-10T09:30:25.262Z"
     },
     "ST": {
       "days": {
@@ -9258,10 +9278,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 5876,
-              "netSales": 5876,
+              "sales": 5926,
+              "netSales": 5926,
               "cost": 5368,
-              "grossProfit": 508,
+              "grossProfit": 558,
               "quantity": 24
             },
             {
@@ -9282,10 +9302,10 @@
             },
             {
               "key": "other",
-              "sales": 698,
-              "netSales": 698,
+              "sales": 648,
+              "netSales": 648,
               "cost": 74.6,
-              "grossProfit": 623.4,
+              "grossProfit": 573.4,
               "quantity": 73
             }
           ],
@@ -9295,20 +9315,20 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 30,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 11,
-              "sales": 150,
-              "netSales": 150,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 150
+              "grossProfit": 120
             },
             {
               "category": "other",
@@ -9335,10 +9355,10 @@
               "itemCode": "TPYH195016V701-26",
               "itemName": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 JP (2026)",
               "quantity": 2,
-              "sales": 556,
-              "netSales": 556,
+              "sales": 606,
+              "netSales": 606,
               "cost": 526,
-              "grossProfit": 30
+              "grossProfit": 80
             },
             {
               "category": "passenger_tire",
@@ -9514,7 +9534,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T09:18:18.193Z"
+      "lastCollectedAt": "2026-12-10T09:30:25.262Z"
     },
     "SK": {
       "days": {
@@ -11242,10 +11262,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4628,
-              "netSales": 4628,
+              "sales": 4688,
+              "netSales": 4688,
               "cost": 4006.2,
-              "grossProfit": 621.8,
+              "grossProfit": 681.8,
               "quantity": 25
             },
             {
@@ -11266,10 +11286,10 @@
             },
             {
               "key": "other",
-              "sales": 501.5,
-              "netSales": 501.5,
+              "sales": 441.5,
+              "netSales": 441.5,
               "cost": 30.45,
-              "grossProfit": 471.05,
+              "grossProfit": 411.05,
               "quantity": 63
             }
           ],
@@ -11279,20 +11299,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 7,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 25,
-              "sales": 50,
-              "netSales": 50,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 50
+              "grossProfit": 20
             },
             {
               "category": "other",
@@ -11319,10 +11339,10 @@
               "itemCode": "TPZT195515VD-26",
               "itemName": "ZETA 195/55/15 VERDANT 85V TH (2026)",
               "quantity": 2,
-              "sales": 256,
-              "netSales": 256,
+              "sales": 316,
+              "netSales": 316,
               "cost": 256,
-              "grossProfit": 0
+              "grossProfit": 60
             },
             {
               "category": "passenger_tire",
@@ -11458,7 +11478,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T09:18:18.193Z"
+      "lastCollectedAt": "2026-12-10T09:30:25.262Z"
     },
     "KM": {
       "days": {
@@ -11844,8 +11864,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T09:18:18.193Z"
+      "lastCollectedAt": "2026-12-10T09:30:25.262Z"
     }
   },
-  "updatedAt": "2026-12-10T09:18:18.193Z"
+  "updatedAt": "2026-12-10T09:30:25.262Z"
 }
