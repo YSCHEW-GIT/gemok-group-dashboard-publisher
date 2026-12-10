@@ -3614,7 +3614,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:16:45.720Z"
+      "lastCollectedAt": "2026-12-10T05:22:51.300Z"
     },
     "SR": {
       "days": {
@@ -6744,10 +6744,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1794,
-              "netSales": 1794,
+              "sales": 1844,
+              "netSales": 1844,
               "cost": 1758,
-              "grossProfit": 36,
+              "grossProfit": 86,
               "quantity": 8
             },
             {
@@ -6768,10 +6768,10 @@
             },
             {
               "key": "other",
-              "sales": 190,
-              "netSales": 190,
+              "sales": 140,
+              "netSales": 140,
               "cost": 9.76,
-              "grossProfit": 180.24,
+              "grossProfit": 130.24,
               "quantity": 16
             }
           ],
@@ -6781,20 +6781,20 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 8,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 0
             },
             {
               "category": "passenger_tire",
@@ -6821,10 +6821,10 @@
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 2,
-              "sales": 296,
-              "netSales": 296,
+              "sales": 346,
+              "netSales": 346,
               "cost": 346,
-              "grossProfit": -50
+              "grossProfit": 0
             },
             {
               "category": "foreman_item",
@@ -6890,7 +6890,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:16:45.720Z"
+      "lastCollectedAt": "2026-12-10T05:22:51.300Z"
     },
     "ST": {
       "days": {
@@ -9084,15 +9084,15 @@
           "items": []
         },
         "2026-12-10": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1180,
-              "netSales": 1180,
-              "cost": 1082,
-              "grossProfit": 98,
-              "quantity": 2
+              "sales": 1770.37,
+              "netSales": 1770.37,
+              "cost": 1802,
+              "grossProfit": -31.63,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -9104,19 +9104,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1220,
-              "netSales": 1220,
+              "sales": 1216.14,
+              "netSales": 1216.14,
               "cost": 490,
-              "grossProfit": 730,
+              "grossProfit": 726.14,
               "quantity": 4
             },
             {
               "key": "other",
-              "sales": 50,
-              "netSales": 50,
-              "cost": 3.3,
-              "grossProfit": 46.7,
-              "quantity": 5
+              "sales": 157.49,
+              "netSales": 157.49,
+              "cost": 5.9,
+              "grossProfit": 151.59,
+              "quantity": 15
             }
           ],
           "items": [
@@ -9124,87 +9124,117 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 6,
+              "sales": 39.87,
+              "netSales": 39.87,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 39.87
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 59.8,
+              "netSales": 59.8,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 59.8
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 9.97,
+              "netSales": 9.97,
+              "cost": 0,
+              "grossProfit": 9.97
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY266018OPII-26",
               "itemName": "TOYO 265/60/18 OPHT II 110V (MY) (2026)",
               "quantity": 2,
-              "sales": 1180,
-              "netSales": 1180,
+              "sales": 1176.26,
+              "netSales": 1176.26,
               "cost": 1082,
-              "grossProfit": 98
+              "grossProfit": 94.26
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY185515CR1",
+              "itemName": "TOYO 185/55/15 82V PXCR1 TOYO TIRES M'SIA (2026)",
+              "quantity": 4,
+              "sales": 594.11,
+              "netSales": 594.11,
+              "cost": 720,
+              "grossProfit": -125.89
             },
             {
               "category": "foreman_item",
               "itemCode": "MNRWRY150SVRSHORT",
               "itemName": "RAYS RACING STEEL NUT 1.50MM SILVER",
               "quantity": 1,
-              "sales": 130,
-              "netSales": 130,
+              "sales": 129.59,
+              "netSales": 129.59,
               "cost": 40,
-              "grossProfit": 90
+              "grossProfit": 89.59
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKLOWERARMLH",
               "itemName": "LOWER ARM F/LH",
               "quantity": 1,
-              "sales": 380,
-              "netSales": 380,
+              "sales": 378.8,
+              "netSales": 378.8,
               "cost": 100,
-              "grossProfit": 280
+              "grossProfit": 278.8
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK231225",
               "itemName": "D/S ASSY LH-SHORT",
               "quantity": 1,
-              "sales": 330,
-              "netSales": 330,
+              "sales": 328.95,
+              "netSales": 328.95,
               "cost": 250,
-              "grossProfit": 80
+              "grossProfit": 78.95
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKLOWERARM",
               "itemName": "LOWER ARM F/RH",
               "quantity": 1,
-              "sales": 380,
-              "netSales": 380,
+              "sales": 378.8,
+              "netSales": 378.8,
               "cost": 100,
-              "grossProfit": 280
+              "grossProfit": 278.8
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 19.94,
+              "netSales": 19.94,
               "cost": 3.3,
-              "grossProfit": 16.7
+              "grossProfit": 16.64
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "Tubeless Valve-Rubber",
+              "quantity": 4,
+              "sales": 27.91,
+              "netSales": 27.91,
+              "cost": 2.6,
+              "grossProfit": 25.31
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:16:45.720Z"
+      "lastCollectedAt": "2026-12-10T05:22:51.300Z"
     },
     "SK": {
       "days": {
@@ -10948,11 +10978,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 220,
-              "netSales": 220,
-              "cost": 146,
-              "grossProfit": 74,
-              "quantity": 2
+              "sales": 310,
+              "netSales": 310,
+              "cost": 174,
+              "grossProfit": 136,
+              "quantity": 3
             },
             {
               "key": "other",
@@ -11026,6 +11056,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 28,
+              "grossProfit": 62
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "NSK26120008",
               "itemName": "OIL FILTER PEUGEOT 206B 308 407N 3008",
               "quantity": 1,
@@ -11058,7 +11098,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:16:45.720Z"
+      "lastCollectedAt": "2026-12-10T05:22:51.300Z"
     },
     "KM": {
       "days": {
@@ -11444,8 +11484,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T05:16:45.720Z"
+      "lastCollectedAt": "2026-12-10T05:22:51.300Z"
     }
   },
-  "updatedAt": "2026-12-10T05:16:45.720Z"
+  "updatedAt": "2026-12-10T05:22:51.300Z"
 }
