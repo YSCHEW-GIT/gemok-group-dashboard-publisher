@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-10T10:34:29.445Z",
+  "updatedAt": "2026-12-10T11:40:59.674Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 227,
-      "quantity": 2021,
-      "stockValue": 423342.82999999996
+      "quantity": 2076,
+      "stockValue": 434565.82999999996
     },
     {
       "key": "sport-rim",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 791,
-      "quantity": 2038,
-      "stockValue": 180826.75
+      "sku": 789,
+      "quantity": 2036,
+      "stockValue": 180126.75
     },
     {
       "key": "used-tayar",
@@ -2258,7 +2258,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 32,
           "cost": 171,
           "price": 138
         }
@@ -4969,7 +4969,16 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 12,
-          "cost": 223,
+          "cost": 237,
+          "price": 208
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 25,
+          "cost": 237,
           "price": 208
         }
       ]
@@ -46588,25 +46597,6 @@
       ]
     },
     {
-      "code": "US2619765",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 17X7 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 300,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "US2619794",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -47856,25 +47846,6 @@
           "location": "",
           "quantity": 1,
           "cost": 200,
-          "price": 0
-        }
-      ]
-    },
-    {
-      "code": "US2620630",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 18X8.5 5X114",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 400,
           "price": 0
         }
       ]
