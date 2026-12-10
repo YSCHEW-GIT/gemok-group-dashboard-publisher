@@ -3664,7 +3664,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T07:00:39.266Z"
+      "lastCollectedAt": "2026-12-10T07:06:45.088Z"
     },
     "SR": {
       "days": {
@@ -6790,14 +6790,14 @@
           ]
         },
         "2026-12-10": {
-          "documents": 6,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1844,
-              "netSales": 1844,
+              "sales": 1813.05,
+              "netSales": 1813.05,
               "cost": 1758,
-              "grossProfit": 86,
+              "grossProfit": 55.05,
               "quantity": 8
             },
             {
@@ -6810,19 +6810,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 180,
-              "netSales": 180,
-              "cost": 95.5,
-              "grossProfit": 84.5,
-              "quantity": 3
+              "sales": 353.96,
+              "netSales": 353.96,
+              "cost": 201.15,
+              "grossProfit": 152.81,
+              "quantity": 5
             },
             {
               "key": "other",
-              "sales": 140,
-              "netSales": 140,
+              "sales": 176.99,
+              "netSales": 176.99,
               "cost": 9.76,
-              "grossProfit": 130.24,
-              "quantity": 16
+              "grossProfit": 167.23,
+              "quantity": 18
             }
           ],
           "items": [
@@ -6840,107 +6840,127 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 3,
+              "sales": 29.5,
+              "netSales": 29.5,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 29.5
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 9.83,
+              "netSales": 9.83,
+              "cost": 0,
+              "grossProfit": 9.83
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 4,
-              "sales": 872,
-              "netSales": 872,
+              "sales": 857.36,
+              "netSales": 857.36,
               "cost": 892,
-              "grossProfit": -20
+              "grossProfit": -34.64
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY196016CR1",
               "itemName": "TOYO 195/60/16 PXCR1 89H (2026)",
               "quantity": 2,
-              "sales": 626,
-              "netSales": 626,
+              "sales": 615.5,
+              "netSales": 615.5,
               "cost": 520,
-              "grossProfit": 106
+              "grossProfit": 95.5
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 2,
-              "sales": 346,
-              "netSales": 346,
+              "sales": 340.19,
+              "netSales": 340.19,
               "cost": 346,
-              "grossProfit": 0
+              "grossProfit": -5.81
             },
             {
               "category": "foreman_item",
               "itemCode": "POFFLPRO",
               "itemName": "OIL FILTER PROTON PC121102",
-              "quantity": 1,
+              "quantity": 2,
               "sales": 0,
               "netSales": 0,
-              "cost": 7.5,
-              "grossProfit": -7.5
+              "cost": 15,
+              "grossProfit": -15
             },
             {
               "category": "foreman_item",
               "itemCode": "OETL15W40Q5000",
               "itemName": "TOTAL 15W40 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 150,
-              "netSales": 150,
+              "sales": 147.48,
+              "netSales": 147.48,
               "cost": 80,
-              "grossProfit": 70
+              "grossProfit": 67.48
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 176.98,
+              "netSales": 176.98,
+              "cost": 98.15,
+              "grossProfit": 78.83
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120027",
               "itemName": "OIL CAP 43mm (SSST)",
               "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 29.5,
+              "netSales": 29.5,
               "cost": 8,
-              "grossProfit": 22
+              "grossProfit": 21.5
             },
             {
               "category": "other",
               "itemCode": "MDT042",
               "itemName": "DURA TUBE PATCHES 42MM (CIRCLE)",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 19.66,
+              "netSales": 19.66,
               "cost": 0.76,
-              "grossProfit": 19.24
+              "grossProfit": 18.9
             },
             {
               "category": "other",
               "itemCode": "MTT060",
               "itemName": "TIRE PATCHES TIPTOP 60MM (CIRCLE)",
               "quantity": 2,
-              "sales": 50,
-              "netSales": 50,
+              "sales": 49.16,
+              "netSales": 49.16,
               "cost": 2,
-              "grossProfit": 48
+              "grossProfit": 47.16
             },
             {
               "category": "other",
               "itemCode": "MNCPRKNCL",
               "itemName": "CAMBER NUT PERODUA",
               "quantity": 2,
-              "sales": 70,
-              "netSales": 70,
+              "sales": 68.84,
+              "netSales": 68.84,
               "cost": 7,
-              "grossProfit": 63
+              "grossProfit": 61.84
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T07:00:39.266Z"
+      "lastCollectedAt": "2026-12-10T07:06:45.088Z"
     },
     "ST": {
       "days": {
@@ -9344,7 +9364,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T07:00:39.266Z"
+      "lastCollectedAt": "2026-12-10T07:06:45.088Z"
     },
     "SK": {
       "days": {
@@ -11248,7 +11268,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T07:00:39.266Z"
+      "lastCollectedAt": "2026-12-10T07:06:45.088Z"
     },
     "KM": {
       "days": {
@@ -11634,8 +11654,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T07:00:39.266Z"
+      "lastCollectedAt": "2026-12-10T07:06:45.088Z"
     }
   },
-  "updatedAt": "2026-12-10T07:00:39.266Z"
+  "updatedAt": "2026-12-10T07:06:45.088Z"
 }
