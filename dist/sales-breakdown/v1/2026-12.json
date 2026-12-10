@@ -3404,15 +3404,15 @@
           "items": []
         },
         "2026-12-10": {
-          "documents": 2,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 933.03,
-              "netSales": 933.03,
-              "cost": 1680,
-              "grossProfit": -746.97,
-              "quantity": 10
+              "sales": 2210,
+              "netSales": 2210,
+              "cost": 2233,
+              "grossProfit": -23,
+              "quantity": 11
             },
             {
               "key": "sport_rim",
@@ -3432,11 +3432,11 @@
             },
             {
               "key": "other",
-              "sales": 174.97,
-              "netSales": 160.91,
-              "cost": 16.5,
-              "grossProfit": 144.41,
-              "quantity": 23
+              "sales": 290,
+              "netSales": 275.94,
+              "cost": 18.15,
+              "grossProfit": 257.79,
+              "quantity": 24
             }
           ],
           "items": [
@@ -3445,66 +3445,76 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 3,
-              "sales": 55.26,
-              "netSales": 48.6,
+              "sales": 90,
+              "netSales": 83.34,
               "cost": 0,
-              "grossProfit": 48.6
+              "grossProfit": 83.34
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 61.4,
-              "netSales": 54,
+              "sales": 100,
+              "netSales": 92.6,
               "cost": 0,
-              "grossProfit": 54
+              "grossProfit": 92.6
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY195515CR1-26",
               "itemName": "TOYO 195/55/15 PROXES CR1 85V MY (2026)",
               "quantity": 4,
-              "sales": 391.87,
-              "netSales": 391.87,
+              "sales": 672,
+              "netSales": 672,
               "cost": 652,
-              "grossProfit": -260.13
+              "grossProfit": 20
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN195515GS5-26",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V CN (2026)",
               "quantity": 2,
-              "sales": 172.61,
-              "netSales": 172.61,
+              "sales": 296,
+              "netSales": 296,
               "cost": 340,
-              "grossProfit": -167.39
+              "grossProfit": -44
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5-26",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V CN (2026)",
               "quantity": 4,
-              "sales": 368.55,
-              "netSales": 368.55,
+              "sales": 632,
+              "netSales": 632,
               "cost": 688,
-              "grossProfit": -319.45
+              "grossProfit": -56
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT225018MC7-26",
+              "itemName": "CONTINENTAL 225/50/18 MAXCONTACT MC7 95W (2026)",
+              "quantity": 1,
+              "sales": 610,
+              "netSales": 610,
+              "cost": 553,
+              "grossProfit": 57
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 10,
-              "sales": 58.31,
-              "netSales": 58.31,
-              "cost": 16.5,
-              "grossProfit": 41.81
+              "quantity": 11,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 18.15,
+              "grossProfit": 81.85
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
+      "lastCollectedAt": "2026-12-10T02:30:25.755Z"
     },
     "SR": {
       "days": {
@@ -6630,14 +6640,14 @@
           ]
         },
         "2026-12-10": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 416,
-              "netSales": 416,
+              "sales": 436,
+              "netSales": 436,
               "cost": 446,
-              "grossProfit": -30,
+              "grossProfit": -10,
               "quantity": 2
             },
             {
@@ -6650,18 +6660,18 @@
             },
             {
               "key": "foreman_item",
+              "sales": 150,
+              "netSales": 150,
+              "cost": 87.5,
+              "grossProfit": 62.5,
+              "quantity": 2
+            },
+            {
+              "key": "other",
               "sales": 0,
               "netSales": 0,
               "cost": 0,
               "grossProfit": 0,
-              "quantity": 0
-            },
-            {
-              "key": "other",
-              "sales": 20,
-              "netSales": 20,
-              "cost": 0,
-              "grossProfit": 20,
               "quantity": 2
             }
           ],
@@ -6671,26 +6681,46 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 0
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 2,
-              "sales": 416,
-              "netSales": 416,
+              "sales": 436,
+              "netSales": 436,
               "cost": 446,
-              "grossProfit": -30
+              "grossProfit": -10
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFFLPRO",
+              "itemName": "OIL FILTER PROTON PC121102",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL15W40Q5000",
+              "itemName": "TOTAL 15W40 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 150,
+              "netSales": 150,
+              "cost": 80,
+              "grossProfit": 70
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
+      "lastCollectedAt": "2026-12-10T02:30:25.755Z"
     },
     "ST": {
       "days": {
@@ -8923,7 +8953,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
+      "lastCollectedAt": "2026-12-10T02:30:25.755Z"
     },
     "SK": {
       "days": {
@@ -10647,7 +10677,7 @@
           "items": []
         },
         "2026-12-10": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -10667,11 +10697,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 190,
+              "netSales": 190,
+              "cost": 111,
+              "grossProfit": 79,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -10682,11 +10712,22 @@
               "quantity": 0
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 190,
+              "netSales": 190,
+              "cost": 111,
+              "grossProfit": 79
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
+      "lastCollectedAt": "2026-12-10T02:30:25.755Z"
     },
     "KM": {
       "days": {
@@ -11072,8 +11113,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
+      "lastCollectedAt": "2026-12-10T02:30:25.755Z"
     }
   },
-  "updatedAt": "2026-12-10T02:16:38.655Z"
+  "updatedAt": "2026-12-10T02:30:25.755Z"
 }
