@@ -3404,15 +3404,15 @@
           "items": []
         },
         "2026-12-10": {
-          "documents": 0,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 933.03,
+              "netSales": 933.03,
+              "cost": 1680,
+              "grossProfit": -746.97,
+              "quantity": 10
             },
             {
               "key": "sport_rim",
@@ -3432,18 +3432,79 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 174.97,
+              "netSales": 160.91,
+              "cost": 16.5,
+              "grossProfit": 144.41,
+              "quantity": 23
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 3,
+              "sales": 55.26,
+              "netSales": 48.6,
+              "cost": 0,
+              "grossProfit": 48.6
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 10,
+              "sales": 61.4,
+              "netSales": 54,
+              "cost": 0,
+              "grossProfit": 54
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY195515CR1-26",
+              "itemName": "TOYO 195/55/15 PROXES CR1 85V MY (2026)",
+              "quantity": 4,
+              "sales": 391.87,
+              "netSales": 391.87,
+              "cost": 652,
+              "grossProfit": -260.13
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN195515GS5-26",
+              "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V CN (2026)",
+              "quantity": 2,
+              "sales": 172.61,
+              "netSales": 172.61,
+              "cost": 340,
+              "grossProfit": -167.39
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN185515GC5-26",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V CN (2026)",
+              "quantity": 4,
+              "sales": 368.55,
+              "netSales": 368.55,
+              "cost": 688,
+              "grossProfit": -319.45
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 10,
+              "sales": 58.31,
+              "netSales": 58.31,
+              "cost": 16.5,
+              "grossProfit": 41.81
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T01:53:22.194Z"
+      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
     },
     "SR": {
       "days": {
@@ -6569,15 +6630,15 @@
           ]
         },
         "2026-12-10": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 416,
+              "netSales": 416,
+              "cost": 446,
+              "grossProfit": -30,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -6597,18 +6658,39 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 20,
+              "quantity": 2
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195515V701",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
+              "quantity": 2,
+              "sales": 416,
+              "netSales": 416,
+              "cost": 446,
+              "grossProfit": -30
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:01:27.297Z"
+      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
     },
     "ST": {
       "days": {
@@ -8841,7 +8923,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:01:27.297Z"
+      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
     },
     "SK": {
       "days": {
@@ -10604,7 +10686,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:01:27.297Z"
+      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
     },
     "KM": {
       "days": {
@@ -10990,8 +11072,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:01:27.297Z"
+      "lastCollectedAt": "2026-12-10T02:16:38.655Z"
     }
   },
-  "updatedAt": "2026-12-10T02:01:27.297Z"
+  "updatedAt": "2026-12-10T02:16:38.655Z"
 }
