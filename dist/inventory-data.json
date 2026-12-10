@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-10T07:14:27.888Z",
+  "updatedAt": "2026-12-10T08:21:05.694Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 228,
-      "quantity": 1986,
-      "stockValue": 412814.14999999997
+      "quantity": 2031,
+      "stockValue": 425921.14999999997
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 337,
-      "quantity": 628,
-      "stockValue": 348209.5
+      "sku": 344,
+      "quantity": 637,
+      "stockValue": 354823.5
     },
     {
       "key": "absorber",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2194,
-      "stockValue": 153992.29
+      "quantity": 2190,
+      "stockValue": 153888.29
     },
     {
       "key": "oil-filter",
@@ -105,9 +105,9 @@
     {
       "key": "battery",
       "name": "Battery",
-      "sku": 47,
-      "quantity": 82,
-      "stockValue": 17373.65
+      "sku": 46,
+      "quantity": 81,
+      "stockValue": 17163.95
     },
     {
       "key": "flap",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10830,
-      "stockValue": 60427.96
+      "quantity": 10804,
+      "stockValue": 60384.810000000005
     },
     {
       "key": "non-stock-item",
@@ -393,15 +393,6 @@
           "quantity": 4,
           "cost": 145,
           "price": 170
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 145,
-          "price": 170
         }
       ]
     },
@@ -513,7 +504,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 178,
           "price": 190
         }
@@ -1172,7 +1163,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 2,
           "cost": 203,
           "price": 168
         }
@@ -2453,25 +2444,6 @@
       ]
     },
     {
-      "code": "TPGR165514RP68-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "GOLDEN CROWN 165/55/14 RP68-(2026)",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 67,
-          "price": 78
-        }
-      ]
-    },
-    {
       "code": "TPHK195515K435",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -3708,7 +3680,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 345,
+          "cost": 334,
           "price": 360
         }
       ]
@@ -4801,7 +4773,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 25,
+          "quantity": 20,
           "cost": 85,
           "price": 88
         },
@@ -5006,8 +4978,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
-          "cost": 222,
+          "quantity": 47,
+          "cost": 236,
           "price": 0
         },
         {
@@ -5015,8 +4987,8 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 230,
+          "quantity": 14,
+          "cost": 217,
           "price": 198
         },
         {
@@ -5111,6 +5083,25 @@
           "quantity": 4,
           "cost": 317,
           "price": 380
+        }
+      ]
+    },
+    {
+      "code": "TPYH235018RV03-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "YOKOHAMA 235/50/18 RV03 (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SK",
+          "company": "G Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 300,
+          "price": 310
         }
       ]
     },
@@ -5212,7 +5203,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 19,
           "cost": 128,
           "price": 128
         },
@@ -6519,6 +6510,25 @@
       ]
     },
     {
+      "code": "SIMPGB1543TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4HX114.3 ET38 GLOSSY BLACK TE37 (657E-03300)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 709,
+          "price": 488
+        }
+      ]
+    },
+    {
       "code": "SIMPGB1581CE28",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -6553,6 +6563,25 @@
           "quantity": 4,
           "cost": 213.75,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SIMPGB158HCE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SP/RIM 15X6.5 8HX100/114.3 ET40 GLOSSY BLACK CE28 (02831-1108A)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 709,
+          "price": 488
         }
       ]
     },
@@ -7022,6 +7051,25 @@
       ]
     },
     {
+      "code": "SIMPGBM1541SI",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SP/RIM 15X6.5 4X100 ET40 GLOSSY BLACK/MILLED/MW 1125A-03309-M6 (GAIA)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 818,
+          "price": 488
+        }
+      ]
+    },
+    {
       "code": "SIMPGBM1753DX",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -7113,6 +7161,15 @@
           "quantity": 4,
           "cost": 175,
           "price": 0
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 709,
+          "price": 488
         }
       ]
     },
@@ -7379,6 +7436,25 @@
           "quantity": 1,
           "cost": 833,
           "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SIMPGSV1541TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 GLOSSY SILVER TE37 657B-03186",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 739,
+          "price": 488
         }
       ]
     },
@@ -9852,6 +9928,25 @@
       ]
     },
     {
+      "code": "SR157041ET38-GBML-ADVRC",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET38 GOLD B.ML 288 00533-F4 (ADV RACING)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 783,
+          "price": 488
+        }
+      ]
+    },
+    {
       "code": "SR157041ET38-GBML-TC",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -9956,11 +10051,20 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 709,
+          "price": 488
+        },
+        {
+          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 1,
-          "cost": 689,
+          "cost": 709,
           "price": 488
         }
       ]
@@ -10037,6 +10141,25 @@
           "location": "",
           "quantity": 1,
           "cost": 688,
+          "price": 488
+        }
+      ]
+    },
+    {
+      "code": "SR157044H-UHB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7.0 4X114.3 ET38 73.1 ULTRA HYPER BLACK 657E-04899 (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 709,
           "price": 488
         }
       ]
@@ -10304,6 +10427,25 @@
           "quantity": 1,
           "cost": 820,
           "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR158HUHBCE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 8X100/114.3 ET40 ULTRA HYPER BLACK 1108A-04766 CE28",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 709,
+          "price": 488
         }
       ]
     },
@@ -18234,7 +18376,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 17,
           "cost": 26,
           "price": 0
         }
@@ -34189,25 +34331,6 @@
           "location": "",
           "quantity": 1,
           "cost": 302,
-          "price": 0
-        }
-      ]
-    },
-    {
-      "code": "BVRMFBLD65B24L",
-      "groupKey": "battery",
-      "groupName": "Battery",
-      "brand": "",
-      "name": "VARTA BLUE DYNAMIC SLI BATTERY MF -55B24L-",
-      "spec": "79",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 209.7,
           "price": 0
         }
       ]
@@ -51306,7 +51429,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 7,
           "cost": 10,
           "price": 0
         }
@@ -51344,7 +51467,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 4,
           "cost": 2.6,
           "price": 0
         },
@@ -55128,7 +55251,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 307,
+          "quantity": 303,
           "cost": 0.65,
           "price": 7
         },
@@ -55137,7 +55260,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 901,
+          "quantity": 895,
           "cost": 0.65,
           "price": 7
         }
@@ -55156,7 +55279,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 354,
+          "quantity": 348,
           "cost": 1.65,
           "price": 10
         },
@@ -55165,7 +55288,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 275,
+          "quantity": 272,
           "cost": 1.65,
           "price": 10
         },
@@ -55183,7 +55306,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1031,
+          "quantity": 1027,
           "cost": 1.65,
           "price": 10
         }
