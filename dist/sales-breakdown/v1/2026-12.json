@@ -3408,10 +3408,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2210,
-              "netSales": 2210,
+              "sales": 2280,
+              "netSales": 2280,
               "cost": 2233,
-              "grossProfit": -23,
+              "grossProfit": 47,
               "quantity": 11
             },
             {
@@ -3432,10 +3432,10 @@
             },
             {
               "key": "other",
-              "sales": 290,
-              "netSales": 275.94,
+              "sales": 220,
+              "netSales": 211.12,
               "cost": 18.15,
-              "grossProfit": 257.79,
+              "grossProfit": 192.97,
               "quantity": 24
             }
           ],
@@ -3445,30 +3445,30 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 3,
-              "sales": 90,
-              "netSales": 83.34,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 83.34
+              "grossProfit": 55.56
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 100,
-              "netSales": 92.6,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 92.6
+              "grossProfit": 55.56
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY195515CR1-26",
               "itemName": "TOYO 195/55/15 PROXES CR1 85V MY (2026)",
               "quantity": 4,
-              "sales": 672,
-              "netSales": 672,
+              "sales": 742,
+              "netSales": 742,
               "cost": 652,
-              "grossProfit": 20
+              "grossProfit": 90
             },
             {
               "category": "passenger_tire",
@@ -3514,7 +3514,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:37:01.291Z"
+      "lastCollectedAt": "2026-12-10T02:50:36.981Z"
     },
     "SR": {
       "days": {
@@ -6720,7 +6720,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:37:01.291Z"
+      "lastCollectedAt": "2026-12-10T02:50:36.981Z"
     },
     "ST": {
       "days": {
@@ -8953,7 +8953,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:37:01.291Z"
+      "lastCollectedAt": "2026-12-10T02:50:36.981Z"
     },
     "SK": {
       "days": {
@@ -10697,11 +10697,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 190,
-              "netSales": 190,
-              "cost": 111,
-              "grossProfit": 79,
-              "quantity": 1
+              "sales": 255,
+              "netSales": 255,
+              "cost": 146,
+              "grossProfit": 109,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -10754,6 +10754,16 @@
               "grossProfit": 79
             },
             {
+              "category": "foreman_item",
+              "itemCode": "NSK26120008",
+              "itemName": "OIL FILTER PEUGEOT 206B 308 407N 3008",
+              "quantity": 1,
+              "sales": 65,
+              "netSales": 65,
+              "cost": 35,
+              "grossProfit": 30
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
@@ -10767,7 +10777,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:37:01.291Z"
+      "lastCollectedAt": "2026-12-10T02:50:36.981Z"
     },
     "KM": {
       "days": {
@@ -11153,8 +11163,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T02:37:01.291Z"
+      "lastCollectedAt": "2026-12-10T02:50:36.981Z"
     }
   },
-  "updatedAt": "2026-12-10T02:37:01.291Z"
+  "updatedAt": "2026-12-10T02:50:36.981Z"
 }
