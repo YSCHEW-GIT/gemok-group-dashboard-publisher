@@ -3584,7 +3584,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
+      "lastCollectedAt": "2026-12-10T04:23:57.831Z"
     },
     "SR": {
       "days": {
@@ -6710,7 +6710,7 @@
           ]
         },
         "2026-12-10": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -6738,11 +6738,11 @@
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
-              "cost": 0,
-              "grossProfit": 70,
-              "quantity": 7
+              "sales": 140,
+              "netSales": 140,
+              "cost": 2.76,
+              "grossProfit": 137.24,
+              "quantity": 11
             }
           ],
           "items": [
@@ -6805,12 +6805,32 @@
               "netSales": 150,
               "cost": 80,
               "grossProfit": 70
+            },
+            {
+              "category": "other",
+              "itemCode": "MDT042",
+              "itemName": "DURA TUBE PATCHES 42MM (CIRCLE)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0.76,
+              "grossProfit": 19.24
+            },
+            {
+              "category": "other",
+              "itemCode": "MTT060",
+              "itemName": "TIRE PATCHES TIPTOP 60MM (CIRCLE)",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 2,
+              "grossProfit": 48
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
+      "lastCollectedAt": "2026-12-10T04:23:57.831Z"
     },
     "ST": {
       "days": {
@@ -9074,7 +9094,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
+      "lastCollectedAt": "2026-12-10T04:23:57.831Z"
     },
     "SK": {
       "days": {
@@ -10898,7 +10918,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
+      "lastCollectedAt": "2026-12-10T04:23:57.831Z"
     },
     "KM": {
       "days": {
@@ -11284,8 +11304,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-10T04:17:52.669Z"
+      "lastCollectedAt": "2026-12-10T04:23:57.831Z"
     }
   },
-  "updatedAt": "2026-12-10T04:17:52.669Z"
+  "updatedAt": "2026-12-10T04:23:57.831Z"
 }
