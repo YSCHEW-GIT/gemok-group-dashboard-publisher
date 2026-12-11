@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-11T04:20:16.071Z",
+  "updatedAt": "2026-12-11T05:26:45.477Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 228,
-      "quantity": 2048,
-      "stockValue": 429925.82999999996
+      "sku": 229,
+      "quantity": 2156,
+      "stockValue": 440265.82999999996
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
       "sku": 345,
-      "quantity": 638,
-      "stockValue": 355969.5
+      "quantity": 634,
+      "stockValue": 354408.25999999995
     },
     {
       "key": "absorber",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 75,
-      "quantity": 265,
-      "stockValue": 12926.349999999999
+      "quantity": 264,
+      "stockValue": 12892.75
     },
     {
       "key": "brake-pump",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2309,
-      "stockValue": 166137.29
+      "quantity": 2307,
+      "stockValue": 166081.29
     },
     {
       "key": "oil-filter",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 642,
-      "quantity": 3001.5,
-      "stockValue": 107558.24999999999
+      "quantity": 3000.5,
+      "stockValue": 107526.24999999999
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 789,
-      "quantity": 2036,
-      "stockValue": 180126.75
+      "sku": 790,
+      "quantity": 2037,
+      "stockValue": 180326.75
     },
     {
       "key": "used-tayar",
@@ -148,15 +148,15 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10761,
-      "stockValue": 60333.16
+      "quantity": 10737,
+      "stockValue": 60297.66
     },
     {
       "key": "non-stock-item",
       "name": "Non-Stock Item",
       "sku": 10,
-      "quantity": 41,
-      "stockValue": 5369
+      "quantity": 39,
+      "stockValue": 5035
     },
     {
       "key": "tool-and-stationery",
@@ -1220,7 +1220,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 17,
           "cost": 244,
           "price": 220
         },
@@ -1556,6 +1556,15 @@
         {
           "rowKey": "default#1",
           "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 359,
+          "price": 390
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
@@ -4594,10 +4603,19 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 20,
+          "cost": 76,
+          "price": 0
+        },
+        {
+          "rowKey": "default#1",
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 6,
           "cost": 76,
           "price": 0
         },
@@ -4638,6 +4656,15 @@
       "name": "WINRUN 185/55/15 R330 82V TL (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 30,
+          "cost": 85,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -4714,6 +4741,15 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 109,
+          "price": 118
+        },
+        {
+          "rowKey": "default#1",
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
@@ -4733,6 +4769,15 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 30,
+          "cost": 85,
+          "price": 0
+        },
+        {
+          "rowKey": "default#1",
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
@@ -4745,7 +4790,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 16,
           "cost": 85,
           "price": 88
         },
@@ -4766,6 +4811,25 @@
           "quantity": 12,
           "cost": 86,
           "price": 88
+        }
+      ]
+    },
+    {
+      "code": "TPWR196015R330-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "WINRUN 195/60/15 R330 88V TL CN (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 99,
+          "price": 108
         }
       ]
     },
@@ -4798,6 +4862,15 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 116,
+          "price": 128
+        },
+        {
+          "rowKey": "default#1",
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
@@ -4826,6 +4899,15 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 106,
+          "price": 118
+        },
+        {
+          "rowKey": "default#1",
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
@@ -4840,9 +4922,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "WINRUN 215/45/17 R330 91W XL (2026)",
+      "name": "WINRUN 215/45/17 R330 91W XL TL CN (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 116,
+          "price": 128
+        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -7861,7 +7952,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 390.31,
           "price": 1388
         }
@@ -17033,7 +17124,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 33.6,
           "price": 150
         }
@@ -18546,7 +18637,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 73,
+          "quantity": 71,
           "cost": 28,
           "price": 0
         },
@@ -27970,7 +28061,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 32,
           "price": 0
         }
@@ -49153,6 +49244,25 @@
       ]
     },
     {
+      "code": "US2621535",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -50964,7 +51074,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 2.6,
           "price": 0
         },
@@ -54739,7 +54849,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 307,
+          "quantity": 301,
           "cost": 0.65,
           "price": 10
         },
@@ -54776,7 +54886,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 341,
+          "quantity": 329,
           "cost": 1.65,
           "price": 10
         },
@@ -54803,7 +54913,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1017,
+          "quantity": 1013,
           "cost": 1.65,
           "price": 10
         }
@@ -55428,7 +55538,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 18,
           "cost": 167,
           "price": 138
         }
