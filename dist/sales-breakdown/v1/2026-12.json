@@ -3883,7 +3883,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:07:38.649Z"
+      "lastCollectedAt": "2026-12-11T03:15:44.465Z"
     },
     "SR": {
       "days": {
@@ -7478,7 +7478,7 @@
           ]
         },
         "2026-12-11": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -7498,11 +7498,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 55,
-              "netSales": 55,
+              "sales": 115,
+              "netSales": 115,
               "cost": 85.5,
-              "grossProfit": -30.5,
-              "quantity": 3
+              "grossProfit": 29.5,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -7538,11 +7538,11 @@
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
-              "quantity": 1,
-              "sales": 35,
-              "netSales": 35,
+              "quantity": 2,
+              "sales": 95,
+              "netSales": 95,
               "cost": 0,
-              "grossProfit": 35
+              "grossProfit": 95
             },
             {
               "category": "foreman_item",
@@ -7568,7 +7568,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:07:38.649Z"
+      "lastCollectedAt": "2026-12-11T03:15:44.465Z"
     },
     "ST": {
       "days": {
@@ -10031,15 +10031,15 @@
           ]
         },
         "2026-12-11": {
-          "documents": 5,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 808,
-              "netSales": 808,
-              "cost": 720,
-              "grossProfit": 88,
-              "quantity": 6
+              "sales": 1106,
+              "netSales": 1106,
+              "cost": 1048,
+              "grossProfit": 58,
+              "quantity": 8
             },
             {
               "key": "sport_rim",
@@ -10059,11 +10059,11 @@
             },
             {
               "key": "other",
-              "sales": 253,
-              "netSales": 253,
-              "cost": 30.9,
-              "grossProfit": 222.1,
-              "quantity": 17
+              "sales": 333,
+              "netSales": 333,
+              "cost": 34.2,
+              "grossProfit": 298.8,
+              "quantity": 22
             }
           ],
           "items": [
@@ -10081,11 +10081,21 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 80
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
             },
             {
               "category": "other",
@@ -10118,6 +10128,16 @@
               "grossProfit": 4
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPTY195515CR1",
+              "itemName": "TOYO 195/55/15 85V PXCR1 M'SIA (2026)",
+              "quantity": 2,
+              "sales": 298,
+              "netSales": 298,
+              "cost": 328,
+              "grossProfit": -30
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
@@ -10131,11 +10151,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             },
             {
               "category": "foreman_item",
@@ -10151,7 +10171,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:07:38.649Z"
+      "lastCollectedAt": "2026-12-11T03:15:44.465Z"
     },
     "SK": {
       "days": {
@@ -12254,7 +12274,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:07:38.649Z"
+      "lastCollectedAt": "2026-12-11T03:15:44.465Z"
     },
     "KM": {
       "days": {
@@ -12678,8 +12698,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:07:38.649Z"
+      "lastCollectedAt": "2026-12-11T03:15:44.465Z"
     }
   },
-  "updatedAt": "2026-12-11T03:07:38.649Z"
+  "updatedAt": "2026-12-11T03:15:44.465Z"
 }
