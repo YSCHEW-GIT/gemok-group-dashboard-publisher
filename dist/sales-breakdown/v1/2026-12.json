@@ -4023,7 +4023,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T06:35:40.880Z"
+      "lastCollectedAt": "2026-12-11T06:41:46.044Z"
     },
     "SR": {
       "days": {
@@ -7618,7 +7618,7 @@
           ]
         },
         "2026-12-11": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
@@ -7638,19 +7638,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 395,
-              "netSales": 395,
-              "cost": 115.5,
-              "grossProfit": 279.5,
-              "quantity": 5
+              "sales": 1045,
+              "netSales": 1045,
+              "cost": 515,
+              "grossProfit": 530,
+              "quantity": 7
             },
             {
               "key": "other",
-              "sales": 170,
-              "netSales": 170,
-              "cost": 0,
-              "grossProfit": 170,
-              "quantity": 9
+              "sales": 260,
+              "netSales": 260,
+              "cost": 50,
+              "grossProfit": 210,
+              "quantity": 12
             }
           ],
           "items": [
@@ -7668,11 +7668,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 5,
+              "sales": 150,
+              "netSales": 150,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 150
             },
             {
               "category": "foreman_item",
@@ -7693,6 +7693,16 @@
               "netSales": 40,
               "cost": 0,
               "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 50,
+              "grossProfit": 10
             },
             {
               "category": "foreman_item",
@@ -7723,12 +7733,32 @@
               "netSales": 120,
               "cost": 30,
               "grossProfit": 90
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PABSSAGAFRT",
+              "itemName": "GNT ABSORBER SAGA BLM SAVVY GAS FRT(PW826055/826056)",
+              "quantity": 1,
+              "sales": 370,
+              "netSales": 370,
+              "cost": 229.5,
+              "grossProfit": 140.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PABSSAGARR",
+              "itemName": "GNT ABSORBER SAGA BLM SAVVY GAS-RR (PW826091)",
+              "quantity": 1,
+              "sales": 280,
+              "netSales": 280,
+              "cost": 170,
+              "grossProfit": 110
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T06:35:40.880Z"
+      "lastCollectedAt": "2026-12-11T06:41:46.044Z"
     },
     "ST": {
       "days": {
@@ -10381,7 +10411,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T06:35:40.880Z"
+      "lastCollectedAt": "2026-12-11T06:41:46.044Z"
     },
     "SK": {
       "days": {
@@ -12344,14 +12374,14 @@
           ]
         },
         "2026-12-11": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4030,
-              "netSales": 4030,
-              "cost": 3448.4,
-              "grossProfit": 581.6,
+              "sales": 3828,
+              "netSales": 3828,
+              "cost": 3355.8,
+              "grossProfit": 472.2,
               "quantity": 18
             },
             {
@@ -12372,11 +12402,11 @@
             },
             {
               "key": "other",
-              "sales": 753,
-              "netSales": 753,
-              "cost": 354.9,
-              "grossProfit": 398.1,
-              "quantity": 49
+              "sales": 765,
+              "netSales": 765,
+              "cost": 356.2,
+              "grossProfit": 408.8,
+              "quantity": 54
             }
           ],
           "items": [
@@ -12394,7 +12424,7 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 18,
+              "quantity": 20,
               "sales": 20,
               "netSales": 20,
               "cost": 0,
@@ -12404,7 +12434,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 6,
+              "quantity": 7,
               "sales": 60,
               "netSales": 60,
               "cost": 0,
@@ -12444,11 +12474,11 @@
               "category": "passenger_tire",
               "itemCode": "TPYH185516ES32-26",
               "itemName": "YOKOHAMA 185/55/16 ES32 (2026)",
-              "quantity": 4,
-              "sales": 920,
-              "netSales": 920,
-              "cost": 737.2,
-              "grossProfit": 182.8
+              "quantity": 2,
+              "sales": 460,
+              "netSales": 460,
+              "cost": 368.6,
+              "grossProfit": 91.4
             },
             {
               "category": "passenger_tire",
@@ -12469,6 +12499,16 @@
               "netSales": 411,
               "cost": 347.2,
               "grossProfit": 63.8
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY176514CR1-26",
+              "itemName": "TOYO 175/65/14 PXCR1 (2026)",
+              "quantity": 2,
+              "sales": 258,
+              "netSales": 258,
+              "cost": 276,
+              "grossProfit": -18
             },
             {
               "category": "passenger_tire",
@@ -12524,11 +12564,11 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 14,
-              "sales": 140,
-              "netSales": 140,
-              "cost": 9.1,
-              "grossProfit": 130.9
+              "quantity": 16,
+              "sales": 152,
+              "netSales": 152,
+              "cost": 10.4,
+              "grossProfit": 141.6
             },
             {
               "category": "other",
@@ -12544,7 +12584,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T06:35:40.880Z"
+      "lastCollectedAt": "2026-12-11T06:41:46.044Z"
     },
     "KM": {
       "days": {
@@ -12968,8 +13008,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T06:35:40.880Z"
+      "lastCollectedAt": "2026-12-11T06:41:46.044Z"
     }
   },
-  "updatedAt": "2026-12-11T06:35:40.880Z"
+  "updatedAt": "2026-12-11T06:41:46.044Z"
 }
