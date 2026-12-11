@@ -3843,7 +3843,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:17:23.803Z"
+      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
     },
     "SR": {
       "days": {
@@ -7438,7 +7438,7 @@
           ]
         },
         "2026-12-11": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -7460,9 +7460,9 @@
               "key": "foreman_item",
               "sales": 0,
               "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "cost": 78,
+              "grossProfit": -78,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -7473,11 +7473,22 @@
               "quantity": 0
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "foreman_item",
+              "itemCode": "NSR26120028",
+              "itemName": "NTN BEARING HUB RR SAGA BLM (SUSA)",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 78,
+              "grossProfit": -78
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:17:23.803Z"
+      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
     },
     "ST": {
       "days": {
@@ -9940,7 +9951,7 @@
           ]
         },
         "2026-12-11": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -9968,11 +9979,11 @@
             },
             {
               "key": "other",
-              "sales": 55,
-              "netSales": 55,
+              "sales": 85,
+              "netSales": 85,
               "cost": 25,
-              "grossProfit": 30,
-              "quantity": 2
+              "grossProfit": 60,
+              "quantity": 3
             }
           ],
           "items": [
@@ -9980,11 +9991,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
@@ -10000,7 +10011,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:17:23.803Z"
+      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
     },
     "SK": {
       "days": {
@@ -12002,7 +12013,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:17:23.803Z"
+      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
     },
     "KM": {
       "days": {
@@ -12426,8 +12437,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:17:23.803Z"
+      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
     }
   },
-  "updatedAt": "2026-12-11T02:17:23.803Z"
+  "updatedAt": "2026-12-11T02:23:58.750Z"
 }
