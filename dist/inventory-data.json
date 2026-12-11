@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-11T00:59:54.458Z",
+  "updatedAt": "2026-12-11T02:06:25.423Z",
   "stores": [
     {
       "code": "SI",
@@ -35,9 +35,9 @@
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 344,
-      "quantity": 637,
-      "stockValue": 354823.5
+      "sku": 346,
+      "quantity": 639,
+      "stockValue": 356719.5
     },
     {
       "key": "absorber",
@@ -11852,6 +11852,44 @@
           "quantity": 1,
           "cost": 1601,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SR7154ET40-GB-CW10",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 7X15 4X100 ET40 GLOSS BLACK (FLOW FORM) BBS",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 736,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR817514ET38-WM-FF53",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 8X17 5X114.3 ET38 WHITE+MILLNG (FLOW FORM)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1160,
+          "price": 788
         }
       ]
     },
