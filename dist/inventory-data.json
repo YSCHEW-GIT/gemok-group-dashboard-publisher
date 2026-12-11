@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-11T09:53:55.487Z",
+  "updatedAt": "2026-12-11T11:00:24.934Z",
   "stores": [
     {
       "code": "SI",
@@ -35,9 +35,9 @@
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 345,
-      "quantity": 629,
-      "stockValue": 355363.25999999995
+      "sku": 354,
+      "quantity": 638,
+      "stockValue": 363233.25999999995
     },
     {
       "key": "absorber",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2305,
-      "stockValue": 165744.29
+      "quantity": 2299,
+      "stockValue": 165405.75000000003
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 211,
-      "stockValue": 1791
+      "quantity": 210,
+      "stockValue": 1781.5
     },
     {
       "key": "parts",
       "name": "Parts",
       "sku": 641,
-      "quantity": 2977.5,
-      "stockValue": 107251.84999999998
+      "quantity": 2976.5,
+      "stockValue": 107244.34999999998
     },
     {
       "key": "battery",
@@ -9593,6 +9593,44 @@
       ]
     },
     {
+      "code": "SR156581ET40-DB-CE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 8X100/114 ET40 DARK BROWN (CE28)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 830,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR156581ET40-MS-ADVGT",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 8X100/114 ET40 MS+M (ADVANGT)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 790,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR156583ET40-DHB-CE28",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10352,6 +10390,82 @@
       ]
     },
     {
+      "code": "SR15741ET28-DB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 DARK BROWN (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 830,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741ET28-GB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 GB (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 830,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741ET35-CR-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 CANDY RED (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 830,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741ET35-GB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 GB (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 830,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR15741ET35-HBML-RGD2",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10366,6 +10480,25 @@
           "location": "",
           "quantity": 1,
           "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741ET35-MS-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 MS (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 830,
           "price": 588
         }
       ]
@@ -10956,6 +11089,44 @@
           "quantity": 1,
           "cost": 900,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SR16741ET33-GB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 16X7 4X100 ET33 GB (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1050,
+          "price": 788
+        }
+      ]
+    },
+    {
+      "code": "SR16741ET33-MS-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 16X7 4X100 ET33 MS (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1050,
+          "price": 788
         }
       ]
     },
@@ -19173,7 +19344,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 22,
+          "quantity": 21,
           "cost": 130,
           "price": 260
         },
@@ -19182,7 +19353,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 44,
+          "quantity": 43,
           "cost": 115.74,
           "price": 240
         },
@@ -19713,7 +19884,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 11,
           "cost": 28,
           "price": 30
         }
@@ -20228,7 +20399,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 11,
           "cost": 21.6,
           "price": 55
         }
@@ -20519,7 +20690,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 9.5,
           "price": 25
         }
@@ -30560,7 +30731,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 20,
           "cost": 7.5,
           "price": 0
         }
