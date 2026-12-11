@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-11T05:26:45.477Z",
+  "updatedAt": "2026-12-11T06:33:02.141Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 229,
-      "quantity": 2156,
-      "stockValue": 440265.82999999996
+      "quantity": 2198,
+      "stockValue": 447003.82999999996
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 345,
-      "quantity": 634,
-      "stockValue": 354408.25999999995
+      "sku": 350,
+      "quantity": 640,
+      "stockValue": 359288.25999999995
     },
     {
       "key": "absorber",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 75,
-      "quantity": 264,
-      "stockValue": 12892.75
+      "quantity": 265,
+      "stockValue": 12926.349999999999
     },
     {
       "key": "brake-pump",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 790,
-      "quantity": 2037,
-      "stockValue": 180326.75
+      "sku": 791,
+      "quantity": 2038,
+      "stockValue": 180676.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10737,
-      "stockValue": 60297.66
+      "quantity": 10729,
+      "stockValue": 60288.46
     },
     {
       "key": "non-stock-item",
@@ -182,8 +182,8 @@
     {
       "key": "used-tire",
       "name": "Used Tire",
-      "sku": 1,
-      "quantity": 1,
+      "sku": 2,
+      "quantity": 2,
       "stockValue": 0
     }
   ],
@@ -1561,15 +1561,6 @@
           "quantity": 4,
           "cost": 359,
           "price": 390
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 359,
-          "price": 390
         }
       ]
     },
@@ -2154,7 +2145,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 14,
           "cost": 167,
           "price": 138
         }
@@ -2201,7 +2192,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 22,
           "cost": 173,
           "price": 148
         }
@@ -2267,7 +2258,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 32,
+          "quantity": 52,
           "cost": 171,
           "price": 138
         }
@@ -4716,7 +4707,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 94,
           "price": 98
         },
@@ -6422,6 +6413,25 @@
       ]
     },
     {
+      "code": "SIMPGB1541RAYS",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 GLOSS BLACK RAYS",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 700,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SIMPGB1541RFT",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -6512,6 +6522,25 @@
           "quantity": 1,
           "cost": 648,
           "price": 1416
+        }
+      ]
+    },
+    {
+      "code": "SIMPGB1541TE37L",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 GLOSS BLACK TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 700,
+          "price": 588
         }
       ]
     },
@@ -7598,6 +7627,25 @@
       ]
     },
     {
+      "code": "SIMPHB1541RAYSJP",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 HYPER BLACK RAYS",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 700,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SIMPHB1541RCSF",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -7973,6 +8021,25 @@
           "location": "",
           "quantity": 4,
           "cost": 387.5,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SIMPHBD1541TC105X",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 DARK HYPER BLACK TC105X",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 700,
           "price": 0
         }
       ]
@@ -9443,7 +9510,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 800,
           "price": 588
         }
@@ -11231,6 +11298,25 @@
           "quantity": 1,
           "cost": 1250,
           "price": 1088
+        }
+      ]
+    },
+    {
+      "code": "SR1751-DHB-RAYS",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 17X7.5 5X114 ET42 DARK HYPER BLACK -RAYS (RC25)",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1280,
+          "price": 1080
         }
       ]
     },
@@ -17124,7 +17210,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 4,
           "cost": 33.6,
           "price": 150
         }
@@ -49263,6 +49349,25 @@
       ]
     },
     {
+      "code": "US2621539",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 18X8.5 5X114",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 350,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -54867,7 +54972,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 883,
+          "quantity": 879,
           "cost": 0.65,
           "price": 7
         }
@@ -54886,7 +54991,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 329,
+          "quantity": 325,
           "cost": 1.65,
           "price": 10
         },
@@ -59883,6 +59988,25 @@
       "groupName": "Used Tire",
       "brand": "",
       "name": "USED TIRE 195/50/16",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 0,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "UT195515",
+      "groupKey": "used-tire",
+      "groupName": "Used Tire",
+      "brand": "",
+      "name": "USED TIRE 195/55/15",
       "spec": "0",
       "stockRows": [
         {
