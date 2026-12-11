@@ -3793,14 +3793,14 @@
           ]
         },
         "2026-12-11": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 56.71,
-              "netSales": 56.71,
+              "sales": 370,
+              "netSales": 370,
               "cost": 354,
-              "grossProfit": -297.29,
+              "grossProfit": 16,
               "quantity": 2
             },
             {
@@ -3821,10 +3821,10 @@
             },
             {
               "key": "other",
-              "sales": 33.29,
-              "netSales": 22.93,
+              "sales": 150,
+              "netSales": 140.38,
               "cost": 3.3,
-              "grossProfit": 19.63,
+              "grossProfit": 137.08,
               "quantity": 7
             }
           ],
@@ -3834,56 +3834,56 @@
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 2,
-              "sales": 19.44,
-              "netSales": 12.78,
+              "sales": 80,
+              "netSales": 74.08,
               "cost": 0,
-              "grossProfit": 12.78
+              "grossProfit": 74.08
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 6.48,
-              "netSales": 4.26,
+              "sales": 30,
+              "netSales": 27.78,
               "cost": 0,
-              "grossProfit": 4.26
+              "grossProfit": 27.78
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 2,
-              "sales": 4.32,
-              "netSales": 2.84,
+              "sales": 20,
+              "netSales": 18.52,
               "cost": 0,
-              "grossProfit": 2.84
+              "grossProfit": 18.52
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY186015-26",
               "itemName": "TOYO 185/60/15 PROXES CR1 84H MY (2026)",
               "quantity": 2,
-              "sales": 56.71,
-              "netSales": 56.71,
+              "sales": 370,
+              "netSales": 370,
               "cost": 354,
-              "grossProfit": -297.29
+              "grossProfit": 16
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 2,
-              "sales": 3.05,
-              "netSales": 3.05,
+              "sales": 20,
+              "netSales": 20,
               "cost": 3.3,
-              "grossProfit": -0.25
+              "grossProfit": 16.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
+      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
     },
     "SR": {
       "days": {
@@ -7538,7 +7538,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
+      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
     },
     "ST": {
       "days": {
@@ -10001,7 +10001,7 @@
           ]
         },
         "2026-12-11": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -10021,11 +10021,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 98,
+              "netSales": 98,
+              "cost": 41.6,
+              "grossProfit": 56.4,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -10056,12 +10056,22 @@
               "netSales": 25,
               "cost": 25,
               "grossProfit": 0
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPBNC0047FPLT",
+              "itemName": "BNC BRAKE PAD MYVI 3RD GEN.08-20 CD0047 FR-PLT",
+              "quantity": 1,
+              "sales": 98,
+              "netSales": 98,
+              "cost": 41.6,
+              "grossProfit": 56.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
+      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
     },
     "SK": {
       "days": {
@@ -12063,7 +12073,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
+      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
     },
     "KM": {
       "days": {
@@ -12487,8 +12497,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
+      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
     }
   },
-  "updatedAt": "2026-12-11T02:30:34.088Z"
+  "updatedAt": "2026-12-11T02:37:11.004Z"
 }
