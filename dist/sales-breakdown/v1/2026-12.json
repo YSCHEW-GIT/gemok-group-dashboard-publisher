@@ -3797,11 +3797,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 56.71,
+              "netSales": 56.71,
+              "cost": 354,
+              "grossProfit": -297.29,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -3821,11 +3821,11 @@
             },
             {
               "key": "other",
-              "sales": 90,
-              "netSales": 83.34,
-              "cost": 0,
-              "grossProfit": 83.34,
-              "quantity": 2
+              "sales": 33.29,
+              "netSales": 22.93,
+              "cost": 3.3,
+              "grossProfit": 19.63,
+              "quantity": 7
             }
           ],
           "items": [
@@ -3834,16 +3834,56 @@
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 2,
-              "sales": 90,
-              "netSales": 83.34,
+              "sales": 19.44,
+              "netSales": 12.78,
               "cost": 0,
-              "grossProfit": 83.34
+              "grossProfit": 12.78
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 6.48,
+              "netSales": 4.26,
+              "cost": 0,
+              "grossProfit": 4.26
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 4.32,
+              "netSales": 2.84,
+              "cost": 0,
+              "grossProfit": 2.84
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY186015-26",
+              "itemName": "TOYO 185/60/15 PROXES CR1 84H MY (2026)",
+              "quantity": 2,
+              "sales": 56.71,
+              "netSales": 56.71,
+              "cost": 354,
+              "grossProfit": -297.29
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 2,
+              "sales": 3.05,
+              "netSales": 3.05,
+              "cost": 3.3,
+              "grossProfit": -0.25
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
+      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
     },
     "SR": {
       "days": {
@@ -7438,7 +7478,7 @@
           ]
         },
         "2026-12-11": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -7466,14 +7506,24 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 10,
+              "quantity": 1
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120028",
@@ -7488,7 +7538,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
+      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
     },
     "ST": {
       "days": {
@@ -10011,7 +10061,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
+      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
     },
     "SK": {
       "days": {
@@ -12013,7 +12063,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
+      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
     },
     "KM": {
       "days": {
@@ -12437,8 +12487,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:23:58.750Z"
+      "lastCollectedAt": "2026-12-11T02:30:34.088Z"
     }
   },
-  "updatedAt": "2026-12-11T02:23:58.750Z"
+  "updatedAt": "2026-12-11T02:30:34.088Z"
 }
