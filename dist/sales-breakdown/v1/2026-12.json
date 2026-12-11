@@ -3813,11 +3813,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 210,
-              "netSales": 207.04,
-              "cost": 63,
-              "grossProfit": 144.04,
-              "quantity": 5
+              "sales": 420,
+              "netSales": 417.04,
+              "cost": 123,
+              "grossProfit": 294.04,
+              "quantity": 7
             },
             {
               "key": "other",
@@ -3941,13 +3941,23 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "PBPPM0046F",
+              "itemName": "PLATINUM BRAKE PAD MYVI L/B /AXIA FRT 0046",
+              "quantity": 1,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 32,
+              "grossProfit": 88
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OBFSRD4",
               "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
-              "quantity": 1,
-              "sales": 90,
-              "netSales": 90,
-              "cost": 28,
-              "grossProfit": 62
+              "quantity": 2,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 56,
+              "grossProfit": 124
             },
             {
               "category": "foreman_item",
@@ -3973,7 +3983,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T05:05:39.852Z"
+      "lastCollectedAt": "2026-12-11T05:11:46.900Z"
     },
     "SR": {
       "days": {
@@ -7678,7 +7688,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T05:05:39.852Z"
+      "lastCollectedAt": "2026-12-11T05:11:46.900Z"
     },
     "ST": {
       "days": {
@@ -10321,7 +10331,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T05:05:39.852Z"
+      "lastCollectedAt": "2026-12-11T05:11:46.900Z"
     },
     "SK": {
       "days": {
@@ -12284,7 +12294,7 @@
           ]
         },
         "2026-12-11": {
-          "documents": 6,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
@@ -12312,11 +12322,11 @@
             },
             {
               "key": "other",
-              "sales": 347,
-              "netSales": 347,
-              "cost": 18.3,
-              "grossProfit": 328.7,
-              "quantity": 36
+              "sales": 703,
+              "netSales": 703,
+              "cost": 353.6,
+              "grossProfit": 349.4,
+              "quantity": 43
             }
           ],
           "items": [
@@ -12334,21 +12344,21 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 14,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 16,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 5,
+              "sales": 100,
+              "netSales": 100,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 100
             },
             {
               "category": "other",
@@ -12421,6 +12431,16 @@
               "grossProfit": 89
             },
             {
+              "category": "other",
+              "itemCode": "TPGN176514ALTGC5-26",
+              "itemName": "GENERAL 175/65/14 ALTIMAX GC5 82H TL(2026)",
+              "quantity": 2,
+              "sales": 276,
+              "netSales": 276,
+              "cost": 334,
+              "grossProfit": -58
+            },
+            {
               "category": "foreman_item",
               "itemCode": "NSK26120010",
               "itemName": "OIL FILTER PROTON X70",
@@ -12444,11 +12464,11 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 10,
-              "sales": 100,
-              "netSales": 100,
-              "cost": 6.5,
-              "grossProfit": 93.5
+              "quantity": 12,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 7.8,
+              "grossProfit": 112.2
             },
             {
               "category": "other",
@@ -12464,7 +12484,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T05:05:39.852Z"
+      "lastCollectedAt": "2026-12-11T05:11:46.900Z"
     },
     "KM": {
       "days": {
@@ -12888,8 +12908,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T05:05:39.852Z"
+      "lastCollectedAt": "2026-12-11T05:11:46.900Z"
     }
   },
-  "updatedAt": "2026-12-11T05:05:39.852Z"
+  "updatedAt": "2026-12-11T05:11:46.900Z"
 }
