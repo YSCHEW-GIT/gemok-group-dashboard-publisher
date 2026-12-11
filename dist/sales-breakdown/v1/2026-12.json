@@ -3883,7 +3883,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:55:27.847Z"
+      "lastCollectedAt": "2026-12-11T03:01:34.028Z"
     },
     "SR": {
       "days": {
@@ -7568,7 +7568,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:55:27.847Z"
+      "lastCollectedAt": "2026-12-11T03:01:34.028Z"
     },
     "ST": {
       "days": {
@@ -10131,7 +10131,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:55:27.847Z"
+      "lastCollectedAt": "2026-12-11T03:01:34.028Z"
     },
     "SK": {
       "days": {
@@ -12094,15 +12094,15 @@
           ]
         },
         "2026-12-11": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 1280,
+              "netSales": 1280,
+              "cost": 1200,
+              "grossProfit": 80,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -12122,14 +12122,44 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 100,
+              "netSales": 100,
+              "cost": 6.6,
+              "grossProfit": 93.4,
+              "quantity": 9
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 0,
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH235018RV03-26",
+              "itemName": "YOKOHAMA 235/50/18 RV03 (2026)",
+              "quantity": 4,
+              "sales": 1280,
+              "netSales": 1280,
+              "cost": 1200,
+              "grossProfit": 80
+            },
             {
               "category": "foreman_item",
               "itemCode": "OETL5W30Q9000",
@@ -12149,12 +12179,22 @@
               "netSales": 78,
               "cost": 38,
               "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.6,
+              "grossProfit": -6.6
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:55:27.847Z"
+      "lastCollectedAt": "2026-12-11T03:01:34.028Z"
     },
     "KM": {
       "days": {
@@ -12578,8 +12618,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:55:27.847Z"
+      "lastCollectedAt": "2026-12-11T03:01:34.028Z"
     }
   },
-  "updatedAt": "2026-12-11T02:55:27.847Z"
+  "updatedAt": "2026-12-11T03:01:34.028Z"
 }
