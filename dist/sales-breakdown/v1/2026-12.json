@@ -3793,23 +3793,23 @@
           ]
         },
         "2026-12-11": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 420,
-              "netSales": 420,
-              "cost": 354,
-              "grossProfit": 66,
-              "quantity": 2
+              "sales": 812,
+              "netSales": 812,
+              "cost": 816,
+              "grossProfit": -4,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 568,
+              "netSales": 568,
+              "cost": 750,
+              "grossProfit": -182,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -3821,14 +3821,24 @@
             },
             {
               "key": "other",
-              "sales": 100,
-              "netSales": 94.08,
-              "cost": 3.3,
-              "grossProfit": 90.78,
-              "quantity": 7
+              "sales": 210,
+              "netSales": 198.9,
+              "cost": 9.9,
+              "grossProfit": 189,
+              "quantity": 16
             }
           ],
           "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "SIMPLGM1541CE28SL",
+              "itemName": "SPORT RIM 15X6.5 4X100 ET40 LIGHT GUNMETAL LIP CE28SL",
+              "quantity": 1,
+              "sales": 568,
+              "netSales": 568,
+              "cost": 750,
+              "grossProfit": -182
+            },
             {
               "category": "other",
               "itemCode": "ALGNFB",
@@ -3843,21 +3853,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 2,
+              "sales": 30,
+              "netSales": 27.78,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 27.78
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 6,
+              "sales": 40,
+              "netSales": 37.04,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 37.04
             },
             {
               "category": "passenger_tire",
@@ -3870,20 +3880,30 @@
               "grossProfit": 66
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPCT195515CC7",
+              "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V CN (2026)",
+              "quantity": 2,
+              "sales": 392,
+              "netSales": 392,
+              "cost": 462,
+              "grossProfit": -70
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 9.9,
+              "grossProfit": 50.1
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:58:25.050Z"
+      "lastCollectedAt": "2026-12-11T04:04:31.221Z"
     },
     "SR": {
       "days": {
@@ -7578,7 +7598,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:58:25.050Z"
+      "lastCollectedAt": "2026-12-11T04:04:31.221Z"
     },
     "ST": {
       "days": {
@@ -10181,7 +10201,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:58:25.050Z"
+      "lastCollectedAt": "2026-12-11T04:04:31.221Z"
     },
     "SK": {
       "days": {
@@ -12304,7 +12324,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:58:25.050Z"
+      "lastCollectedAt": "2026-12-11T04:04:31.221Z"
     },
     "KM": {
       "days": {
@@ -12728,8 +12748,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T03:58:25.050Z"
+      "lastCollectedAt": "2026-12-11T04:04:31.221Z"
     }
   },
-  "updatedAt": "2026-12-11T03:58:25.050Z"
+  "updatedAt": "2026-12-11T04:04:31.221Z"
 }
