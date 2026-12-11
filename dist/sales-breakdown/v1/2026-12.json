@@ -3883,7 +3883,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
+      "lastCollectedAt": "2026-12-11T02:43:15.897Z"
     },
     "SR": {
       "days": {
@@ -7538,7 +7538,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
+      "lastCollectedAt": "2026-12-11T02:43:15.897Z"
     },
     "ST": {
       "days": {
@@ -10071,7 +10071,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
+      "lastCollectedAt": "2026-12-11T02:43:15.897Z"
     },
     "SK": {
       "days": {
@@ -12034,7 +12034,7 @@
           ]
         },
         "2026-12-11": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -12054,11 +12054,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 338,
+              "netSales": 338,
+              "cost": 209,
+              "grossProfit": 129,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -12069,11 +12069,32 @@
               "quantity": 0
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL5W30Q9000",
+              "itemName": "TOTAL 5W30 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 260,
+              "netSales": 260,
+              "cost": 171,
+              "grossProfit": 89
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSK26120010",
+              "itemName": "OIL FILTER PROTON X70",
+              "quantity": 1,
+              "sales": 78,
+              "netSales": 78,
+              "cost": 38,
+              "grossProfit": 40
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
+      "lastCollectedAt": "2026-12-11T02:43:15.897Z"
     },
     "KM": {
       "days": {
@@ -12497,8 +12518,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-11T02:37:11.004Z"
+      "lastCollectedAt": "2026-12-11T02:43:15.897Z"
     }
   },
-  "updatedAt": "2026-12-11T02:37:11.004Z"
+  "updatedAt": "2026-12-11T02:43:15.897Z"
 }
