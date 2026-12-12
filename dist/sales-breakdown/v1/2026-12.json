@@ -4321,7 +4321,7 @@
             {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "Tubeless Valve-Steel",
+              "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 2,
               "sales": 20,
               "netSales": 20,
@@ -4332,7 +4332,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T02:51:50.380Z"
+      "lastCollectedAt": "2026-12-12T03:05:31.175Z"
     },
     "SR": {
       "days": {
@@ -8236,15 +8236,15 @@
           ]
         },
         "2026-12-12": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 150,
+              "netSales": 150,
+              "cost": 128,
+              "grossProfit": 22,
+              "quantity": 1
             },
             {
               "key": "sport_rim",
@@ -8283,6 +8283,16 @@
               "grossProfit": 30
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPZT185515VD-26",
+              "itemName": "ZETA 185/55/15 VERDANT 82V TL THAI (2026)",
+              "quantity": 1,
+              "sales": 150,
+              "netSales": 150,
+              "cost": 128,
+              "grossProfit": 22
+            },
+            {
               "category": "foreman_item",
               "itemCode": "PSPNGK6E11",
               "itemName": "NGK SPARK PLUG BKR6E-11M WAJA MMC 1.6, PUTRA,SATRIA 1.6",
@@ -8296,7 +8306,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T02:51:50.380Z"
+      "lastCollectedAt": "2026-12-12T03:05:31.175Z"
     },
     "ST": {
       "days": {
@@ -10978,15 +10988,15 @@
           ]
         },
         "2026-12-12": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 1437,
+              "netSales": 1437,
+              "cost": 1160,
+              "grossProfit": 277,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -11006,18 +11016,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 110,
+              "netSales": 110,
+              "cost": 6.6,
+              "grossProfit": 103.4,
+              "quantity": 9
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH205016V701-26",
+              "itemName": "YOKOHAMA 205/50/16 ADVAN FLEVA V701 87V (JP) (2026)",
+              "quantity": 4,
+              "sales": 1437,
+              "netSales": 1437,
+              "cost": 1160,
+              "grossProfit": 277
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T02:51:50.380Z"
+      "lastCollectedAt": "2026-12-12T03:05:31.175Z"
     },
     "SK": {
       "days": {
@@ -13348,7 +13399,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T02:51:50.380Z"
+      "lastCollectedAt": "2026-12-12T03:05:31.175Z"
     },
     "KM": {
       "days": {
@@ -13810,8 +13861,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T02:51:50.380Z"
+      "lastCollectedAt": "2026-12-12T03:05:31.175Z"
     }
   },
-  "updatedAt": "2026-12-12T02:51:50.380Z"
+  "updatedAt": "2026-12-12T03:05:31.175Z"
 }
