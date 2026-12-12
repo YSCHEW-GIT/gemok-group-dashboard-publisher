@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-12T01:20:10.134Z",
+  "updatedAt": "2026-12-12T02:26:52.603Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 228,
-      "quantity": 2156,
-      "stockValue": 441600.0299999999
+      "quantity": 2154,
+      "stockValue": 441128.0299999999
     },
     {
       "key": "sport-rim",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 795,
-      "quantity": 2042,
-      "stockValue": 181727.75
+      "sku": 796,
+      "quantity": 2043,
+      "stockValue": 181927.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 11231,
-      "stockValue": 63927.53
+      "quantity": 11229,
+      "stockValue": 63924.229999999996
     },
     {
       "key": "non-stock-item",
@@ -5023,7 +5023,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 47,
+          "quantity": 45,
           "cost": 236,
           "price": 0
         },
@@ -37110,7 +37110,7 @@
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
       "brand": "",
-      "name": "USED SPORT RIM 16X6JJ PCD100",
+      "name": "USED SPORT RIM 16X6JJ PCD100 (honda city)",
       "spec": "",
       "stockRows": [
         {
@@ -37144,11 +37144,30 @@
       ]
     },
     {
+      "code": "US2612289",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 14X5JJ PCD100 (AXIA)",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US2612300",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
       "brand": "",
-      "name": "USED SPORT RIM 16X7JJ PCD 100",
+      "name": "USED SPORT RIM 16X7JJ PCD 100 (ALZA)",
       "spec": "",
       "stockRows": [
         {
@@ -55482,7 +55501,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 301,
+          "quantity": 299,
           "cost": 1.65,
           "price": 10
         },
