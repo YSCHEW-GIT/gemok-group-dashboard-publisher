@@ -4232,7 +4232,7 @@
           ]
         },
         "2026-12-12": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -4260,18 +4260,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 40,
+              "netSales": 37.04,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 37.04,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T01:40:33.025Z"
+      "lastCollectedAt": "2026-12-12T01:48:07.485Z"
     },
     "SR": {
       "days": {
@@ -8214,7 +8225,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T01:40:33.025Z"
+      "lastCollectedAt": "2026-12-12T01:48:07.485Z"
     },
     "ST": {
       "days": {
@@ -13266,7 +13277,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T01:40:33.025Z"
+      "lastCollectedAt": "2026-12-12T01:48:07.485Z"
     },
     "KM": {
       "days": {
@@ -13728,8 +13739,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T01:40:33.025Z"
+      "lastCollectedAt": "2026-12-12T01:48:07.485Z"
     }
   },
-  "updatedAt": "2026-12-12T01:40:33.025Z"
+  "updatedAt": "2026-12-12T01:48:07.485Z"
 }
