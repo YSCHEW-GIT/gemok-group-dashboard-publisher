@@ -4842,7 +4842,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T09:50:16.235Z"
+      "lastCollectedAt": "2026-12-12T09:56:27.488Z"
     },
     "SR": {
       "days": {
@@ -9116,7 +9116,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T09:50:16.235Z"
+      "lastCollectedAt": "2026-12-12T09:56:27.488Z"
     },
     "ST": {
       "days": {
@@ -12198,7 +12198,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T09:50:16.235Z"
+      "lastCollectedAt": "2026-12-12T09:56:27.488Z"
     },
     "SK": {
       "days": {
@@ -14490,7 +14490,7 @@
           ]
         },
         "2026-12-12": {
-          "documents": 12,
+          "documents": 13,
           "categories": [
             {
               "key": "passenger_tire",
@@ -14510,19 +14510,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": -161,
-              "netSales": -161,
+              "sales": -141,
+              "netSales": -141,
               "cost": 0,
-              "grossProfit": -161,
-              "quantity": 0
+              "grossProfit": -141,
+              "quantity": 1
             },
             {
               "key": "other",
-              "sales": 711,
-              "netSales": 711,
+              "sales": 751,
+              "netSales": 751,
               "cost": 68.05,
-              "grossProfit": 642.95,
-              "quantity": 57
+              "grossProfit": 682.95,
+              "quantity": 58
             }
           ],
           "items": [
@@ -14610,11 +14610,21 @@
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
-              "quantity": 1,
-              "sales": 90,
-              "netSales": 90,
+              "quantity": 2,
+              "sales": 110,
+              "netSales": 110,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 110
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
             },
             {
               "category": "passenger_tire",
@@ -14710,7 +14720,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T09:50:16.235Z"
+      "lastCollectedAt": "2026-12-12T09:56:27.488Z"
     },
     "KM": {
       "days": {
@@ -15172,8 +15182,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T09:50:16.235Z"
+      "lastCollectedAt": "2026-12-12T09:56:27.488Z"
     }
   },
-  "updatedAt": "2026-12-12T09:50:16.235Z"
+  "updatedAt": "2026-12-12T09:56:27.488Z"
 }
