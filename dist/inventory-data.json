@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-12T02:26:52.603Z",
+  "updatedAt": "2026-12-12T03:32:54.788Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 228,
-      "quantity": 2154,
-      "stockValue": 441128.0299999999
+      "sku": 230,
+      "quantity": 2185,
+      "stockValue": 447488.0299999999
     },
     {
       "key": "sport-rim",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2299,
-      "stockValue": 165405.75000000003
+      "quantity": 2296,
+      "stockValue": 164926.75000000003
     },
     {
       "key": "oil-filter",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 642,
-      "quantity": 2981.5,
-      "stockValue": 107402.34999999998
+      "quantity": 2978.5,
+      "stockValue": 107353.24999999997
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 11229,
-      "stockValue": 63924.229999999996
+      "quantity": 11259,
+      "stockValue": 63959.02999999999
     },
     {
       "key": "non-stock-item",
@@ -220,7 +220,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 132,
           "price": 138
         }
@@ -267,7 +267,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 4,
           "cost": 153,
           "price": 170
         }
@@ -352,7 +352,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 165,
           "price": 0
         }
@@ -504,7 +504,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 178,
           "price": 190
         }
@@ -684,9 +684,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "ATLANDER 215/45/17 91W XSPORT-86 BSW (2026)",
+      "name": "ATLANDER 215/45R17 91W XSPORT-86 BSW (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 190,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -695,6 +704,25 @@
           "quantity": 6,
           "cost": 190,
           "price": 200
+        }
+      ]
+    },
+    {
+      "code": "TPAT215017X86-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "ATLANDER 215/50/17 XSPORT-86 BSW 95W TH (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 209,
+          "price": 230
         }
       ]
     },
@@ -2071,9 +2099,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "GRIPMAX 225/45/18 SUREGRIP PRO SPORT 95Y XL THAI",
-      "spec": "1299",
+      "name": "GRIPMAX 225/45/18 SUPERGRIP PRO SPORT 95 XL TH (2026)",
+      "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 281,
+          "price": 310
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -2888,7 +2925,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 180,
           "price": 210
         },
@@ -2916,7 +2953,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 177,
           "price": 185
         }
@@ -2954,7 +2991,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 174,
           "price": 0
         },
@@ -3241,6 +3278,25 @@
       ]
     },
     {
+      "code": "TPTY196015CR1-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "TOYO 195/60/15 PXCR1 88H (MY) (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 198,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "TPTY196016CR1",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -3272,7 +3328,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 4,
           "cost": 259,
           "price": 270
         },
@@ -3395,7 +3451,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 276,
           "price": 0
         }
@@ -5211,15 +5267,6 @@
           "company": "G Tayar",
           "location": "",
           "quantity": 14,
-          "cost": 128,
-          "price": 128
-        },
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
           "cost": 128,
           "price": 128
         }
@@ -19653,7 +19700,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 75,
+          "quantity": 74,
           "cost": 169,
           "price": 0
         },
@@ -19755,7 +19802,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 37,
+          "quantity": 36,
           "cost": 166,
           "price": 0
         },
@@ -20691,7 +20738,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 4,
           "cost": 144,
           "price": 0
         }
@@ -30788,7 +30835,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 17,
           "cost": 16,
           "price": 25
         }
@@ -31052,7 +31099,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 20,
           "cost": 6.5,
           "price": 25
         },
@@ -32219,7 +32266,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 6,
           "cost": 26.6,
           "price": 90
         }
@@ -51208,8 +51255,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 48,
-          "cost": 3.5,
+          "quantity": 78,
+          "cost": 2.6,
           "price": 45
         }
       ]
