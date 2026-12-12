@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-12T06:52:06.667Z",
+  "updatedAt": "2026-12-12T07:59:15.066Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 232,
-      "quantity": 2224,
-      "stockValue": 458857.0299999999
+      "sku": 231,
+      "quantity": 2222,
+      "stockValue": 457215.0299999999
     },
     {
       "key": "sport-rim",
@@ -49,16 +49,16 @@
     {
       "key": "adj-absorber",
       "name": "Adj Absorber",
-      "sku": 79,
-      "quantity": 158,
-      "stockValue": 118840.18
+      "sku": 81,
+      "quantity": 164,
+      "stockValue": 124938.18
     },
     {
       "key": "spring",
       "name": "Spring",
-      "sku": 59,
-      "quantity": 222,
-      "stockValue": 41680.04
+      "sku": 60,
+      "quantity": 228,
+      "stockValue": 44422.04
     },
     {
       "key": "brake-caliper",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 90,
-      "quantity": 2290,
-      "stockValue": 164135.35
+      "quantity": 2283,
+      "stockValue": 163744.40000000002
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 206,
-      "stockValue": 1740
+      "quantity": 204,
+      "stockValue": 1722.5
     },
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 641,
-      "quantity": 2975.5,
-      "stockValue": 107203.74999999997
+      "sku": 651,
+      "quantity": 3315.5,
+      "stockValue": 109632.74999999997
     },
     {
       "key": "battery",
@@ -147,9 +147,9 @@
     {
       "key": "miscellaneous",
       "name": "Miscellaneous",
-      "sku": 256,
-      "quantity": 11164,
-      "stockValue": 63981.03
+      "sku": 257,
+      "quantity": 11148,
+      "stockValue": 64239.93
     },
     {
       "key": "non-stock-item",
@@ -293,25 +293,6 @@
       ]
     },
     {
-      "code": "TPAT186014X76-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "ATLANDER 185/60/14 XSPORT-76 82H TH (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 125,
-          "price": 145
-        }
-      ]
-    },
-    {
       "code": "TPAT195015AX77-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -333,7 +314,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 138,
           "price": 150
         }
@@ -412,6 +393,15 @@
           "quantity": 4,
           "cost": 145,
           "price": 0
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SK",
+          "company": "G Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 145,
+          "price": 160
         }
       ]
     },
@@ -466,7 +456,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 150,
           "price": 168
         }
@@ -1949,15 +1939,6 @@
           "quantity": 8,
           "cost": 483,
           "price": 500
-        },
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 484,
-          "price": 428
         }
       ]
     },
@@ -2859,7 +2840,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 6,
           "cost": 138,
           "price": 160
         }
@@ -2878,7 +2859,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 8,
           "cost": 138,
           "price": 129
         }
@@ -3234,7 +3215,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 12,
           "cost": 163,
           "price": 158
         }
@@ -5360,7 +5341,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 5,
           "cost": 128,
           "price": 128
         }
@@ -15109,6 +15090,15 @@
           "quantity": 1,
           "cost": 950,
           "price": 1038
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 900,
+          "price": 960
         }
       ]
     },
@@ -15128,6 +15118,15 @@
           "quantity": 1,
           "cost": 900,
           "price": 988
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 960
         }
       ]
     },
@@ -15166,6 +15165,25 @@
           "quantity": 2,
           "cost": 450,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "PADJD2PRAZ",
+      "groupKey": "adj-absorber",
+      "groupName": "Adj Absorber",
+      "brand": "",
+      "name": "D2 ADJUSTABLE PERODUA ALZA HI LOW BODY SHIFT F&R",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 950,
+          "price": 960
         }
       ]
     },
@@ -15319,11 +15337,20 @@
         },
         {
           "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1300,
+          "price": 1268
+        },
+        {
+          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 2,
-          "cost": 1301,
+          "cost": 1300,
           "price": 1268
         }
       ]
@@ -15344,6 +15371,25 @@
           "quantity": 1,
           "cost": 1300,
           "price": 1388
+        }
+      ]
+    },
+    {
+      "code": "PADJD2VS14SH",
+      "groupKey": "adj-absorber",
+      "groupName": "Adj Absorber",
+      "brand": "",
+      "name": "D2 ADJUSTABLE ABSORBER TYT VIOS 14 HILOW SOFT HARD F/R",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1300,
+          "price": 1188
         }
       ]
     },
@@ -15746,6 +15792,25 @@
       ]
     },
     {
+      "code": "SSD2ALMERA",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "D2 SPORT SPRING NS ALMERA",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 328,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "SSD2ALZA",
       "groupKey": "spring",
       "groupName": "Spring",
@@ -15811,11 +15876,20 @@
         },
         {
           "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 218,
+          "price": 350
+        },
+        {
+          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 1,
-          "cost": 219,
+          "cost": 218,
           "price": 350
         }
       ]
@@ -15970,11 +16044,20 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 328,
+          "price": 0
+        },
+        {
+          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 82.25,
+          "cost": 328,
           "price": 0
         }
       ]
@@ -16137,6 +16220,15 @@
           "quantity": 3,
           "cost": 238,
           "price": 0
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 240,
+          "price": 239.04
         },
         {
           "rowKey": "default#1",
@@ -16347,11 +16439,20 @@
         },
         {
           "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 328,
+          "price": 658
+        },
+        {
+          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 5,
-          "cost": 330,
+          "cost": 328,
           "price": 658
         }
       ]
@@ -19016,7 +19117,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 71,
+          "quantity": 70,
           "cost": 28,
           "price": 0
         },
@@ -19571,7 +19672,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 45,
+          "quantity": 44,
           "cost": 117,
           "price": 0
         },
@@ -19626,7 +19727,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 6,
           "cost": 83,
           "price": 140
         },
@@ -19672,7 +19773,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 28,
+          "quantity": 27,
           "cost": 98.15,
           "price": 180
         },
@@ -20607,7 +20708,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 15,
           "cost": 21.6,
           "price": 70
         },
@@ -20926,7 +21027,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 13,
           "cost": 9.5,
           "price": 25
         }
@@ -20992,7 +21093,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 8,
           "price": 25
         }
@@ -21778,7 +21879,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 30,
           "price": 0
         },
@@ -21790,6 +21891,25 @@
           "quantity": 52,
           "cost": 30,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "MNWSH150BL",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "WHEEL NUT SMALL HEAD 1.50 BLUE",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 25,
+          "price": 100
         }
       ]
     },
@@ -22587,25 +22707,6 @@
           "quantity": 1,
           "cost": 135,
           "price": 260
-        }
-      ]
-    },
-    {
-      "code": "PADTSTCK028-P",
-      "groupKey": "parts",
-      "groupName": "Parts",
-      "brand": "",
-      "name": "THUNDERSTORM BRAKE PAD FRT PRD BEZZA/AXIA/MYVI TCK028-P",
-      "spec": "79",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 110,
-          "price": 220
         }
       ]
     },
@@ -29568,7 +29669,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 10,
           "cost": 39,
           "price": 80
         }
@@ -29587,7 +29688,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 10,
           "cost": 29,
           "price": 80
         }
@@ -29701,7 +29802,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 96,
           "price": 160
         }
@@ -29720,7 +29821,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 96,
           "price": 160
         }
@@ -29908,7 +30009,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 36,
           "price": 125
         }
@@ -29927,7 +30028,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 61,
           "price": 150
         }
@@ -29946,7 +30047,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 61,
           "price": 150
         }
@@ -30078,7 +30179,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 84,
           "price": 170
         }
@@ -30147,6 +30248,25 @@
           "quantity": 1,
           "cost": 105,
           "price": 280
+        }
+      ]
+    },
+    {
+      "code": "PKSLAVIOS08LH",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "K SPORT LOWER ARM ORI VIOS 08/NCP93 YELLOW LH",
+      "spec": "83",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 105,
+          "price": 212
         }
       ]
     },
@@ -30251,6 +30371,25 @@
           "quantity": 1,
           "cost": 105,
           "price": 280
+        }
+      ]
+    },
+    {
+      "code": "PKSLAVIOSSRH",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "K SPORT LOWER ARM FRONT ORI VIOS 02/NCP42 YELLOW RH",
+      "spec": "83",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 105,
+          "price": 212
         }
       ]
     },
@@ -30388,7 +30527,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 3,
           "cost": 79,
           "price": 160
         }
@@ -30815,7 +30954,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 40,
+          "quantity": 39,
           "cost": 9.5,
           "price": 25
         }
@@ -33904,6 +34043,44 @@
       ]
     },
     {
+      "code": "XLCS",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "CHISEL SCRAPER 1=1/4",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 35,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "XLCW",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "CONTOUR WHEEL SR18-36",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 80,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "XLDIS1216TW",
       "groupKey": "parts",
       "groupName": "PARTS",
@@ -33970,6 +34147,101 @@
       ]
     },
     {
+      "code": "XLH13M",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "AIR HOSE 1/2-13MM BLUE",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 207,
+          "cost": 4.5,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "XLIS10SADACHI",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "1/2 ADACHI TAIWAN SOCKET 10MM",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 32,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "XLIS30MM",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "DEEP 1/2 GT IMP SKT 30MM",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 55,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "XLIS32MM",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "DEEP 1/2 GT IMP SKT 32MM",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 55,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "XLNC40PH",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "NITTO COUPLER 40 PH",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 9,
+          "cost": 14,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "XLPSCREW",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -34003,6 +34275,25 @@
           "location": "",
           "quantity": 1,
           "cost": 38,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "XSRH",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "SPORT RIM HOOK",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 100,
+          "cost": 0,
           "price": 0
         }
       ]
@@ -35152,7 +35443,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -35532,7 +35823,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -35551,7 +35842,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -35570,7 +35861,7 @@
           "location": "",
           "quantity": 1,
           "cost": 251,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -37375,7 +37666,7 @@
           "location": "",
           "quantity": 1,
           "cost": 201,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -37413,7 +37704,7 @@
           "location": "",
           "quantity": 1,
           "cost": 251,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -37508,7 +37799,7 @@
           "location": "",
           "quantity": 1,
           "cost": 251,
-          "price": 0
+          "price": 88
         },
         {
           "rowKey": "default#1",
@@ -37536,7 +37827,7 @@
           "location": "",
           "quantity": 1,
           "cost": 201,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -37574,7 +37865,7 @@
           "location": "",
           "quantity": 1,
           "cost": 251,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -37669,7 +37960,7 @@
           "location": "",
           "quantity": 1,
           "cost": 201,
-          "price": 0
+          "price": 88
         }
       ]
     },
@@ -47176,7 +47467,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 218
         }
       ]
     },
@@ -47328,7 +47619,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 188
         }
       ]
     },
@@ -47366,7 +47657,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 188
         }
       ]
     },
@@ -47575,7 +47866,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 188
         }
       ]
     },
@@ -47860,7 +48151,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 188
         }
       ]
     },
@@ -48088,7 +48379,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 188
         }
       ]
     },
@@ -48221,7 +48512,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 218
         }
       ]
     },
@@ -48411,7 +48702,7 @@
           "location": "",
           "quantity": 1,
           "cost": 301,
-          "price": 0
+          "price": 188
         }
       ]
     },
@@ -50857,7 +51148,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 24,
+          "quantity": 23,
           "cost": 1,
           "price": 5
         }
@@ -51255,7 +51546,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 35,
           "price": 0
         },
@@ -52210,6 +52501,15 @@
       "name": "RAYS ALLOY NUT 1.50MM BLACK SPLINE NUT",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 48,
+          "price": 200
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -53704,7 +54004,7 @@
           "location": "",
           "quantity": 3,
           "cost": 25,
-          "price": 0
+          "price": 100
         },
         {
           "rowKey": "default#1",
@@ -54558,7 +54858,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 88,
+          "quantity": 84,
           "cost": 3,
           "price": 100
         },
@@ -55614,7 +55914,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 298,
+          "quantity": 294,
           "cost": 0.65,
           "price": 7
         },
@@ -55623,7 +55923,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 868,
+          "quantity": 866,
           "cost": 0.65,
           "price": 7
         }
@@ -55651,7 +55951,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 273,
+          "quantity": 269,
           "cost": 1.65,
           "price": 10
         },
@@ -55669,7 +55969,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 334,
+          "quantity": 330,
           "cost": 1.65,
           "price": 10
         },
@@ -55811,6 +56111,25 @@
           "location": "",
           "quantity": 1,
           "cost": 0,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "MVSC",
+      "groupKey": "miscellaneous",
+      "groupName": "Miscellaneous",
+      "brand": "",
+      "name": "VALVE SPRING COMPRESSOR",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 180,
           "price": 0
         }
       ]
