@@ -4232,7 +4232,7 @@
           ]
         },
         "2026-12-12": {
-          "documents": 15,
+          "documents": 17,
           "categories": [
             {
               "key": "passenger_tire",
@@ -4252,11 +4252,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 2250,
-              "netSales": 2250,
-              "cost": 1232.5,
-              "grossProfit": 1017.5,
-              "quantity": 12
+              "sales": 2720,
+              "netSales": 2720,
+              "cost": 1490.5,
+              "grossProfit": 1229.5,
+              "quantity": 16
             },
             {
               "key": "other",
@@ -4450,6 +4450,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "PERODUA OIL FILTER",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "POFMZ302A",
               "itemName": "OIL FILTER MAZDA B6Y1-14-302A",
               "quantity": 1,
@@ -4490,6 +4500,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "POFCMSZSWFT",
+              "itemName": "SUZUKI OIL FILTER 87203",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OETL5W30Q9000",
               "itemName": "TOTAL 5W30 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
               "quantity": 1,
@@ -4502,11 +4522,21 @@
               "category": "foreman_item",
               "itemCode": "OETL5W40Q9000",
               "itemName": "TOTAL 5W40 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
+              "quantity": 2,
+              "sales": 600,
+              "netSales": 600,
+              "cost": 332,
+              "grossProfit": 268
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL15W40Q5000",
+              "itemName": "TOTAL 15W40 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 300,
-              "netSales": 300,
-              "cost": 166,
-              "grossProfit": 134
+              "sales": 170,
+              "netSales": 170,
+              "cost": 79,
+              "grossProfit": 91
             },
             {
               "category": "foreman_item",
@@ -4592,7 +4622,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T05:47:58.907Z"
+      "lastCollectedAt": "2026-12-12T05:54:04.550Z"
     },
     "SR": {
       "days": {
@@ -8496,7 +8526,7 @@
           ]
         },
         "2026-12-12": {
-          "documents": 12,
+          "documents": 13,
           "categories": [
             {
               "key": "passenger_tire",
@@ -8524,11 +8554,11 @@
             },
             {
               "key": "other",
-              "sales": 257,
-              "netSales": 257,
-              "cost": 7.25,
-              "grossProfit": 249.75,
-              "quantity": 28
+              "sales": 347,
+              "netSales": 347,
+              "cost": 57.25,
+              "grossProfit": 289.75,
+              "quantity": 31
             }
           ],
           "items": [
@@ -8546,11 +8576,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 5,
-              "sales": 90,
-              "netSales": 90,
+              "quantity": 6,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 120
             },
             {
               "category": "other",
@@ -8571,6 +8601,16 @@
               "netSales": 40,
               "cost": 0,
               "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 50,
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
@@ -8736,7 +8776,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T05:47:58.907Z"
+      "lastCollectedAt": "2026-12-12T05:54:04.550Z"
     },
     "ST": {
       "days": {
@@ -11418,15 +11458,15 @@
           ]
         },
         "2026-12-12": {
-          "documents": 10,
+          "documents": 11,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4865,
-              "netSales": 4865,
-              "cost": 4694,
-              "grossProfit": 171,
-              "quantity": 22
+              "sales": 5261,
+              "netSales": 5261,
+              "cost": 5168,
+              "grossProfit": 93,
+              "quantity": 24
             },
             {
               "key": "sport_rim",
@@ -11446,11 +11486,11 @@
             },
             {
               "key": "other",
-              "sales": 582,
-              "netSales": 582,
-              "cost": 30.3,
-              "grossProfit": 551.7,
-              "quantity": 58
+              "sales": 652,
+              "netSales": 652,
+              "cost": 33.6,
+              "grossProfit": 618.4,
+              "quantity": 63
             }
           ],
           "items": [
@@ -11458,21 +11498,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 8,
-              "sales": 180,
-              "netSales": 180,
+              "quantity": 9,
+              "sales": 210,
+              "netSales": 210,
               "cost": 0,
-              "grossProfit": 180
+              "grossProfit": 210
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 26,
-              "sales": 180,
-              "netSales": 180,
+              "quantity": 28,
+              "sales": 200,
+              "netSales": 200,
               "cost": 0,
-              "grossProfit": 180
+              "grossProfit": 200
             },
             {
               "category": "foreman_item",
@@ -11508,11 +11548,11 @@
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
-              "quantity": 4,
-              "sales": 792,
-              "netSales": 792,
-              "cost": 948,
-              "grossProfit": -156
+              "quantity": 6,
+              "sales": 1188,
+              "netSales": 1188,
+              "cost": 1422,
+              "grossProfit": -234
             },
             {
               "category": "passenger_tire",
@@ -11648,11 +11688,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 16,
-              "sales": 160,
-              "netSales": 160,
-              "cost": 26.4,
-              "grossProfit": 133.6
+              "quantity": 18,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 29.7,
+              "grossProfit": 150.3
             },
             {
               "category": "other",
@@ -11688,7 +11728,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T05:47:58.907Z"
+      "lastCollectedAt": "2026-12-12T05:54:04.550Z"
     },
     "SK": {
       "days": {
@@ -14100,7 +14140,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T05:47:58.907Z"
+      "lastCollectedAt": "2026-12-12T05:54:04.550Z"
     },
     "KM": {
       "days": {
@@ -14562,8 +14602,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T05:47:58.907Z"
+      "lastCollectedAt": "2026-12-12T05:54:04.550Z"
     }
   },
-  "updatedAt": "2026-12-12T05:47:58.907Z"
+  "updatedAt": "2026-12-12T05:54:04.550Z"
 }
