@@ -4472,7 +4472,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T04:18:38.995Z"
+      "lastCollectedAt": "2026-12-12T04:24:44.646Z"
     },
     "SR": {
       "days": {
@@ -8546,7 +8546,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T04:18:38.995Z"
+      "lastCollectedAt": "2026-12-12T04:24:44.646Z"
     },
     "ST": {
       "days": {
@@ -11228,14 +11228,14 @@
           ]
         },
         "2026-12-12": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 3411,
-              "netSales": 3411,
+              "sales": 3329.65,
+              "netSales": 3329.65,
               "cost": 3062,
-              "grossProfit": 349,
+              "grossProfit": 267.65,
               "quantity": 14
             },
             {
@@ -11248,18 +11248,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 10,
-              "netSales": 10,
-              "cost": 0,
-              "grossProfit": 10,
-              "quantity": 1
+              "sales": 341.66,
+              "netSales": 341.66,
+              "cost": 152.74,
+              "grossProfit": 188.92,
+              "quantity": 5
             },
             {
               "key": "other",
-              "sales": 432,
-              "netSales": 432,
+              "sales": 421.69,
+              "netSales": 421.69,
               "cost": 17.1,
-              "grossProfit": 414.9,
+              "grossProfit": 404.59,
               "quantity": 40
             }
           ],
@@ -11269,106 +11269,146 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 6,
-              "sales": 150,
-              "netSales": 150,
+              "sales": 146.4,
+              "netSales": 146.4,
               "cost": 0,
-              "grossProfit": 150
+              "grossProfit": 146.4
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 18,
-              "sales": 140,
-              "netSales": 140,
+              "sales": 136.67,
+              "netSales": 136.67,
               "cost": 0,
-              "grossProfit": 140
+              "grossProfit": 136.67
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 9.76,
+              "netSales": 9.76,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 9.76
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 19.52,
+              "netSales": 19.52,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 19.52
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH205016V701-26",
               "itemName": "YOKOHAMA 205/50/16 ADVAN FLEVA V701 87V (JP) (2026)",
               "quantity": 4,
-              "sales": 1507,
-              "netSales": 1507,
+              "sales": 1471.06,
+              "netSales": 1471.06,
               "cost": 1160,
-              "grossProfit": 347
+              "grossProfit": 311.06
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY185515CR1",
               "itemName": "TOYO 185/55/15 82V PXCR1 TOYO TIRES M'SIA (2026)",
               "quantity": 4,
-              "sales": 756,
-              "netSales": 756,
+              "sales": 737.97,
+              "netSales": 737.97,
               "cost": 720,
-              "grossProfit": 36
+              "grossProfit": 17.97
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN176514GC5-26",
               "itemName": "GENERAL 175/65/14 ALTIMAX GC5 82H (2026)",
               "quantity": 2,
-              "sales": 276,
-              "netSales": 276,
+              "sales": 269.42,
+              "netSales": 269.42,
               "cost": 334,
-              "grossProfit": -58
+              "grossProfit": -64.58
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPBS195515RE005",
               "itemName": "BRIDGESTONE 195/55/15 POTENZA RE005 85W TH (2026)",
               "quantity": 4,
-              "sales": 872,
-              "netSales": 872,
+              "sales": 851.2,
+              "netSales": 851.2,
               "cost": 848,
-              "grossProfit": 24
+              "grossProfit": 3.2
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAFCBALZA",
+              "itemName": "CABIN AIR COND FILTER ALZA/BEZZA/AXIA /ARUZ CFP001",
+              "quantity": 1,
+              "sales": 43.93,
+              "netSales": 43.93,
+              "cost": 5.5,
+              "grossProfit": 38.43
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "OIL FILTER PERODUA 00R01",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL0W20Q9000",
+              "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
+              "quantity": 1,
+              "sales": 234.28,
+              "netSales": 234.28,
+              "cost": 115.74,
+              "grossProfit": 118.54
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSK34326",
+              "itemName": "AIR FILTER NCP150 MYVI ICON D20N SIENTA",
+              "quantity": 1,
+              "sales": 53.69,
+              "netSales": 53.69,
+              "cost": 25,
+              "grossProfit": 28.69
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 8,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 78.1,
+              "netSales": 78.1,
               "cost": 13.2,
-              "grossProfit": 66.8
+              "grossProfit": 64.9
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 6,
-              "sales": 42,
-              "netSales": 42,
+              "sales": 41,
+              "netSales": 41,
               "cost": 3.9,
-              "grossProfit": 38.1
+              "grossProfit": 37.1
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T04:18:38.995Z"
+      "lastCollectedAt": "2026-12-12T04:24:44.646Z"
     },
     "SK": {
       "days": {
@@ -13760,7 +13800,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T04:18:38.995Z"
+      "lastCollectedAt": "2026-12-12T04:24:44.646Z"
     },
     "KM": {
       "days": {
@@ -14222,8 +14262,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-12T04:18:38.995Z"
+      "lastCollectedAt": "2026-12-12T04:24:44.646Z"
     }
   },
-  "updatedAt": "2026-12-12T04:18:38.995Z"
+  "updatedAt": "2026-12-12T04:24:44.646Z"
 }
