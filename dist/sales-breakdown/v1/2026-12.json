@@ -4920,7 +4920,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T01:59:21.902Z"
+      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
     },
     "SR": {
       "days": {
@@ -9262,7 +9262,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T01:59:21.902Z"
+      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
     },
     "ST": {
       "days": {
@@ -12442,7 +12442,7 @@
             {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "TUBELESS VALVE-STEEL",
+              "itemName": "Tubeless Valve-Steel",
               "quantity": 2,
               "sales": 20,
               "netSales": 20,
@@ -12453,7 +12453,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T01:59:21.902Z"
+      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
     },
     "SK": {
       "days": {
@@ -14984,15 +14984,15 @@
           ]
         },
         "2026-12-13": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 1940,
+              "netSales": 1940,
+              "cost": 1896,
+              "grossProfit": 44,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -15012,18 +15012,69 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 150,
+              "netSales": 150,
+              "cost": 43.3,
+              "grossProfit": 106.7,
+              "quantity": 6
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPBS243520RE005-26",
+              "itemName": "BRIDGESTONE 245/35/20 RE005 (2026)",
+              "quantity": 2,
+              "sales": 1940,
+              "netSales": 1940,
+              "cost": 1896,
+              "grossProfit": 44
+            },
+            {
+              "category": "other",
+              "itemCode": "MNW2150S",
+              "itemName": "RAYS WHEEL NUT 1.50 (20) SHORT",
+              "quantity": 1,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 40,
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T01:59:21.902Z"
+      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
     },
     "KM": {
       "days": {
@@ -15523,8 +15574,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T01:59:21.902Z"
+      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
     }
   },
-  "updatedAt": "2026-12-13T01:59:21.902Z"
+  "updatedAt": "2026-12-13T02:06:26.751Z"
 }
