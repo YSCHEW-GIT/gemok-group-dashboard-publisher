@@ -4885,19 +4885,19 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1034,
-              "netSales": 1034,
+              "sales": 1104,
+              "netSales": 1104,
               "cost": 900,
-              "grossProfit": 134,
+              "grossProfit": 204,
               "quantity": 9
             },
             {
               "key": "sport_rim",
               "sales": 1788,
               "netSales": 1788,
-              "cost": 2363,
-              "grossProfit": -575,
-              "quantity": 2
+              "cost": 2163,
+              "grossProfit": -375,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -4909,23 +4909,33 @@
             },
             {
               "key": "other",
-              "sales": 370,
-              "netSales": 355.94,
+              "sales": 300,
+              "netSales": 291.12,
               "cost": 29.15,
-              "grossProfit": 326.79,
+              "grossProfit": 261.97,
               "quantity": 31
             }
           ],
           "items": [
             {
               "category": "sport_rim",
+              "itemCode": "US2621587",
+              "itemName": "USED SPORT RIM 15X6.5 4X100",
+              "quantity": -1,
+              "sales": -200,
+              "netSales": -200,
+              "cost": -200,
+              "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SIMPGB1541GL",
               "itemName": "SPORT RIM 15X6.5 4X100 ET40 GLOSSY BLACK -GRAM LIGHT",
               "quantity": 1,
-              "sales": 488,
-              "netSales": 488,
+              "sales": 688,
+              "netSales": 688,
               "cost": 763,
-              "grossProfit": -275
+              "grossProfit": -75
             },
             {
               "category": "sport_rim",
@@ -4942,20 +4952,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 30,
-              "netSales": 27.78,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 12,
-              "sales": 80,
-              "netSales": 74.08,
+              "sales": 40,
+              "netSales": 37.04,
               "cost": 0,
-              "grossProfit": 74.08
+              "grossProfit": 37.04
             },
             {
               "category": "other",
@@ -4982,10 +4992,10 @@
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 352,
-              "netSales": 352,
+              "sales": 422,
+              "netSales": 422,
               "cost": 340,
-              "grossProfit": 12
+              "grossProfit": 82
             },
             {
               "category": "passenger_tire",
@@ -5091,7 +5101,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T03:28:33.311Z"
+      "lastCollectedAt": "2026-12-13T03:34:38.839Z"
     },
     "SR": {
       "days": {
@@ -9564,7 +9574,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T03:28:33.311Z"
+      "lastCollectedAt": "2026-12-13T03:34:38.839Z"
     },
     "ST": {
       "days": {
@@ -12785,7 +12795,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T03:28:33.311Z"
+      "lastCollectedAt": "2026-12-13T03:34:38.839Z"
     },
     "SK": {
       "days": {
@@ -15446,7 +15456,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T03:28:33.311Z"
+      "lastCollectedAt": "2026-12-13T03:34:38.839Z"
     },
     "KM": {
       "days": {
@@ -15946,8 +15956,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T03:28:33.311Z"
+      "lastCollectedAt": "2026-12-13T03:34:38.839Z"
     }
   },
-  "updatedAt": "2026-12-13T03:28:33.311Z"
+  "updatedAt": "2026-12-13T03:34:38.839Z"
 }
