@@ -4881,15 +4881,15 @@
           ]
         },
         "2026-12-13": {
-          "documents": 0,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 352,
+              "netSales": 352,
+              "cost": 340,
+              "grossProfit": 12,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -4901,26 +4901,97 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 500,
+              "netSales": 500,
+              "cost": 246.5,
+              "grossProfit": 253.5,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 90,
+              "netSales": 84.82,
+              "cost": 3.3,
+              "grossProfit": 81.52,
+              "quantity": 7
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 27.78,
+              "cost": 0,
+              "grossProfit": 27.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR185515R330-26",
+              "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 352,
+              "netSales": 352,
+              "cost": 340,
+              "grossProfit": 12
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFTYTE2",
+              "itemName": "TOYOTA OIL FILTER YZZE2",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL5W40Q9000",
+              "itemName": "TOTAL 5W40 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 300,
+              "netSales": 300,
+              "cost": 166,
+              "grossProfit": 134
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAOTYT",
+              "itemName": "TOYOTA AUTOMATIC OIL TYPE-IV 4LT",
+              "quantity": 1,
+              "sales": 200,
+              "netSales": 200,
+              "cost": 74,
+              "grossProfit": 126
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
+      "lastCollectedAt": "2026-12-13T02:19:36.271Z"
     },
     "SR": {
       "days": {
@@ -9223,15 +9294,15 @@
           ]
         },
         "2026-12-13": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 95,
+              "netSales": 95,
+              "cost": 97,
+              "grossProfit": -2,
+              "quantity": 1
             },
             {
               "key": "sport_rim",
@@ -9251,18 +9322,39 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 20,
+              "quantity": 2
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPHX165015CL01-26",
+              "itemName": "HANMIX 165/50/15 CLASSIC CL01 72H CN (2026)",
+              "quantity": 1,
+              "sales": 95,
+              "netSales": 95,
+              "cost": 97,
+              "grossProfit": -2
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
+      "lastCollectedAt": "2026-12-13T02:19:36.271Z"
     },
     "ST": {
       "days": {
@@ -12453,7 +12545,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
+      "lastCollectedAt": "2026-12-13T02:19:36.271Z"
     },
     "SK": {
       "days": {
@@ -14988,10 +15080,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1940,
-              "netSales": 1940,
+              "sales": 1960,
+              "netSales": 1960,
               "cost": 1896,
-              "grossProfit": 44,
+              "grossProfit": 64,
               "quantity": 2
             },
             {
@@ -15012,10 +15104,10 @@
             },
             {
               "key": "other",
-              "sales": 150,
-              "netSales": 150,
+              "sales": 130,
+              "netSales": 130,
               "cost": 43.3,
-              "grossProfit": 106.7,
+              "grossProfit": 86.7,
               "quantity": 6
             }
           ],
@@ -15035,20 +15127,20 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 0
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPBS243520RE005-26",
               "itemName": "BRIDGESTONE 245/35/20 RE005 (2026)",
               "quantity": 2,
-              "sales": 1940,
-              "netSales": 1940,
+              "sales": 1960,
+              "netSales": 1960,
               "cost": 1896,
-              "grossProfit": 44
+              "grossProfit": 64
             },
             {
               "category": "other",
@@ -15074,7 +15166,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
+      "lastCollectedAt": "2026-12-13T02:19:36.271Z"
     },
     "KM": {
       "days": {
@@ -15574,8 +15666,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:06:26.751Z"
+      "lastCollectedAt": "2026-12-13T02:19:36.271Z"
     }
   },
-  "updatedAt": "2026-12-13T02:06:26.751Z"
+  "updatedAt": "2026-12-13T02:19:36.271Z"
 }
