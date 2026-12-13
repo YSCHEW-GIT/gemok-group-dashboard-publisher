@@ -5021,7 +5021,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
+      "lastCollectedAt": "2026-12-13T02:43:57.385Z"
     },
     "SR": {
       "days": {
@@ -9404,7 +9404,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
+      "lastCollectedAt": "2026-12-13T02:43:57.385Z"
     },
     "ST": {
       "days": {
@@ -12505,15 +12505,15 @@
           ]
         },
         "2026-12-13": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 296,
-              "netSales": 296,
-              "cost": 342,
-              "grossProfit": -46,
-              "quantity": 2
+              "sales": 812,
+              "netSales": 812,
+              "cost": 854,
+              "grossProfit": -42,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -12533,11 +12533,11 @@
             },
             {
               "key": "other",
-              "sales": 200,
-              "netSales": 200,
-              "cost": 43.3,
-              "grossProfit": 156.7,
-              "quantity": 6
+              "sales": 264,
+              "netSales": 264,
+              "cost": 44.6,
+              "grossProfit": 219.4,
+              "quantity": 11
             }
           ],
           "items": [
@@ -12545,21 +12545,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 40
             },
             {
               "category": "passenger_tire",
@@ -12570,6 +12570,16 @@
               "netSales": 296,
               "cost": 342,
               "grossProfit": -46
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN205516GS6-26",
+              "itemName": "GENERAL 205/55/16 ALTIMAX GS6 91V (2026)",
+              "quantity": 2,
+              "sales": 516,
+              "netSales": 516,
+              "cost": 512,
+              "grossProfit": 4
             },
             {
               "category": "other",
@@ -12590,12 +12600,22 @@
               "netSales": 20,
               "cost": 3.3,
               "grossProfit": 16.7
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "TUBELESS VALVE RUBBER",
+              "quantity": 2,
+              "sales": 14,
+              "netSales": 14,
+              "cost": 1.3,
+              "grossProfit": 12.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
+      "lastCollectedAt": "2026-12-13T02:43:57.385Z"
     },
     "SK": {
       "days": {
@@ -15130,10 +15150,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1960,
-              "netSales": 1960,
+              "sales": 1936.83,
+              "netSales": 1936.83,
               "cost": 1896,
-              "grossProfit": 64,
+              "grossProfit": 40.83,
               "quantity": 2
             },
             {
@@ -15154,23 +15174,33 @@
             },
             {
               "key": "other",
-              "sales": 130,
-              "netSales": 130,
+              "sales": 153.17,
+              "netSales": 153.17,
               "cost": 43.3,
-              "grossProfit": 86.7,
-              "quantity": 6
+              "grossProfit": 109.87,
+              "quantity": 7
             }
           ],
           "items": [
             {
               "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "Adjust Camber",
+              "quantity": 1,
+              "sales": 24.7,
+              "netSales": 24.7,
+              "cost": 0,
+              "grossProfit": 24.7
+            },
+            {
+              "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 29.65,
+              "netSales": 29.65,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 29.65
             },
             {
               "category": "other",
@@ -15187,36 +15217,36 @@
               "itemCode": "TPBS243520RE005-26",
               "itemName": "BRIDGESTONE 245/35/20 RE005 (2026)",
               "quantity": 2,
-              "sales": 1960,
-              "netSales": 1960,
+              "sales": 1936.83,
+              "netSales": 1936.83,
               "cost": 1896,
-              "grossProfit": 64
+              "grossProfit": 40.83
             },
             {
               "category": "other",
               "itemCode": "MNW2150S",
               "itemName": "RAYS WHEEL NUT 1.50 (20) SHORT",
               "quantity": 1,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 79.05,
+              "netSales": 79.05,
               "cost": 40,
-              "grossProfit": 40
+              "grossProfit": 39.05
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 19.77,
+              "netSales": 19.77,
               "cost": 3.3,
-              "grossProfit": 16.7
+              "grossProfit": 16.47
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
+      "lastCollectedAt": "2026-12-13T02:43:57.385Z"
     },
     "KM": {
       "days": {
@@ -15716,8 +15746,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
+      "lastCollectedAt": "2026-12-13T02:43:57.385Z"
     }
   },
-  "updatedAt": "2026-12-13T02:37:52.078Z"
+  "updatedAt": "2026-12-13T02:43:57.385Z"
 }
