@@ -4881,7 +4881,7 @@
           ]
         },
         "2026-12-13": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -4901,11 +4901,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 500,
-              "netSales": 500,
-              "cost": 246.5,
-              "grossProfit": 253.5,
-              "quantity": 3
+              "sales": 590,
+              "netSales": 590,
+              "cost": 274.5,
+              "grossProfit": 315.5,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -4989,6 +4989,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 28,
+              "grossProfit": 62
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "PAOTYT",
               "itemName": "TOYOTA AUTOMATIC OIL TYPE-IV 4LT",
               "quantity": 1,
@@ -5011,7 +5021,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:31:46.333Z"
+      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
     },
     "SR": {
       "days": {
@@ -9318,11 +9328,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 95,
-              "netSales": 95,
-              "cost": 97,
-              "grossProfit": -2,
-              "quantity": 1
+              "sales": 190,
+              "netSales": 190,
+              "cost": 194,
+              "grossProfit": -4,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -9342,14 +9352,24 @@
             },
             {
               "key": "other",
-              "sales": 30,
-              "netSales": 30,
+              "sales": 60,
+              "netSales": 60,
               "cost": 1.65,
-              "grossProfit": 28.35,
-              "quantity": 3
+              "grossProfit": 58.35,
+              "quantity": 4
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
             {
               "category": "other",
               "itemCode": "BLCOFF",
@@ -9364,11 +9384,11 @@
               "category": "passenger_tire",
               "itemCode": "TPHX165015CL01-26",
               "itemName": "HANMIX 165/50/15 CLASSIC CL01 72H CN (2026)",
-              "quantity": 1,
-              "sales": 95,
-              "netSales": 95,
-              "cost": 97,
-              "grossProfit": -2
+              "quantity": 2,
+              "sales": 190,
+              "netSales": 190,
+              "cost": 194,
+              "grossProfit": -4
             },
             {
               "category": "other",
@@ -9384,7 +9404,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:31:46.333Z"
+      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
     },
     "ST": {
       "days": {
@@ -12575,7 +12595,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:31:46.333Z"
+      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
     },
     "SK": {
       "days": {
@@ -15196,7 +15216,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:31:46.333Z"
+      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
     },
     "KM": {
       "days": {
@@ -15696,8 +15716,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-13T02:31:46.333Z"
+      "lastCollectedAt": "2026-12-13T02:37:52.078Z"
     }
   },
-  "updatedAt": "2026-12-13T02:31:46.333Z"
+  "updatedAt": "2026-12-13T02:37:52.078Z"
 }
