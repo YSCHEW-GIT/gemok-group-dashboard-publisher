@@ -5510,22 +5510,22 @@
           ]
         },
         "2026-12-14": {
-          "documents": 3,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 895.05,
-              "netSales": 895.05,
+              "sales": 1028,
+              "netSales": 1028,
               "cost": 1006,
-              "grossProfit": -110.95,
-              "quantity": 6
+              "grossProfit": 22,
+              "quantity": 8
             },
             {
               "key": "sport_rim",
-              "sales": 567.12,
-              "netSales": 567.12,
+              "sales": 588,
+              "netSales": 588,
               "cost": 700,
-              "grossProfit": -132.88,
+              "grossProfit": -112,
               "quantity": 1
             },
             {
@@ -5538,109 +5538,119 @@
             },
             {
               "key": "other",
-              "sales": 453.83,
-              "netSales": 439.03,
+              "sales": 500,
+              "netSales": 482.98,
               "cost": 61.9,
-              "grossProfit": 377.13,
-              "quantity": 44
+              "grossProfit": 421.08,
+              "quantity": 45
             }
           ],
           "items": [
+            {
+              "category": "passenger_tire",
+              "itemCode": "UT195515",
+              "itemName": "USED TIRE 195/55/15",
+              "quantity": 2,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 0,
+              "grossProfit": 100
+            },
             {
               "category": "sport_rim",
               "itemCode": "SIMPGB1541RAYS",
               "itemName": "SPORT RIM 15X7 4X100 ET35 GLOSS BLACK RAYS",
               "quantity": 1,
-              "sales": 567.12,
-              "netSales": 567.12,
+              "sales": 588,
+              "netSales": 588,
               "cost": 700,
-              "grossProfit": -132.88
+              "grossProfit": -112
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 87.03,
-              "netSales": 80.37,
+              "quantity": 4,
+              "sales": 120,
+              "netSales": 111.12,
               "cost": 0,
-              "grossProfit": 80.37
+              "grossProfit": 111.12
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 96.7,
-              "netSales": 89.3,
+              "sales": 100,
+              "netSales": 92.6,
               "cost": 0,
-              "grossProfit": 89.3
+              "grossProfit": 92.6
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 9.67,
-              "netSales": 8.93,
+              "sales": 10,
+              "netSales": 9.26,
               "cost": 0,
-              "grossProfit": 8.93
+              "grossProfit": 9.26
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY195515CR1-26",
               "itemName": "TOYO 195/55/15 PROXES CR1 85V MY (2026)",
               "quantity": 2,
-              "sales": 324.07,
-              "netSales": 324.07,
+              "sales": 336,
+              "netSales": 336,
               "cost": 326,
-              "grossProfit": -1.93
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN195515GS5-26",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V CN (2026)",
               "quantity": 4,
-              "sales": 570.98,
-              "netSales": 570.98,
+              "sales": 592,
+              "netSales": 592,
               "cost": 680,
-              "grossProfit": -109.02
+              "grossProfit": -88
             },
             {
               "category": "other",
               "itemCode": "MNRWRY150SVR",
               "itemName": "RAYS RACING WHEEL NUTS 1.50 SILVER",
               "quantity": 20,
-              "sales": 106.09,
-              "netSales": 106.09,
+              "sales": 110,
+              "netSales": 110,
               "cost": 40,
-              "grossProfit": 66.09
+              "grossProfit": 70
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 6,
-              "sales": 57.89,
-              "netSales": 57.89,
+              "sales": 60,
+              "netSales": 60,
               "cost": 9.9,
-              "grossProfit": 47.99
+              "grossProfit": 50.1
             },
             {
               "category": "other",
               "itemCode": "MRC7354",
               "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
               "quantity": 4,
-              "sales": 96.45,
-              "netSales": 96.45,
+              "sales": 100,
+              "netSales": 100,
               "cost": 12,
-              "grossProfit": 84.45
+              "grossProfit": 88
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T02:32:27.056Z"
+      "lastCollectedAt": "2026-12-14T02:39:03.367Z"
     },
     "SR": {
       "days": {
@@ -10382,14 +10392,14 @@
           ]
         },
         "2026-12-14": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 221.78,
-              "netSales": 221.78,
+              "sales": 306,
+              "netSales": 306,
               "cost": 256,
-              "grossProfit": -34.22,
+              "grossProfit": 50,
               "quantity": 2
             },
             {
@@ -10402,18 +10412,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 86.97,
-              "netSales": 86.97,
+              "sales": 120,
+              "netSales": 120,
               "cost": 46.4,
-              "grossProfit": 40.57,
+              "grossProfit": 73.6,
               "quantity": 1
             },
             {
               "key": "other",
-              "sales": 7.25,
-              "netSales": 7.25,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 7.25,
+              "grossProfit": 10,
               "quantity": 4
             }
           ],
@@ -10443,36 +10453,36 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 7.25,
-              "netSales": 7.25,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 7.25
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPZT195515VD-26",
               "itemName": "ZETA 195/55/15 VERDANT 85V TL THAI (2026)",
               "quantity": 2,
-              "sales": 221.78,
-              "netSales": 221.78,
+              "sales": 306,
+              "netSales": 306,
               "cost": 256,
-              "grossProfit": -34.22
+              "grossProfit": 50
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNC0048FPLT",
               "itemName": "BRAKE PAD PLATINUM ARUZ/RUSH '19 FRT (CD0048)",
               "quantity": 1,
-              "sales": 86.97,
-              "netSales": 86.97,
+              "sales": 120,
+              "netSales": 120,
               "cost": 46.4,
-              "grossProfit": 40.57
+              "grossProfit": 73.6
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T02:32:27.056Z"
+      "lastCollectedAt": "2026-12-14T02:39:03.367Z"
     },
     "ST": {
       "days": {
@@ -13991,7 +14001,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T02:32:27.056Z"
+      "lastCollectedAt": "2026-12-14T02:39:03.367Z"
     },
     "SK": {
       "days": {
@@ -16781,7 +16791,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T02:32:27.056Z"
+      "lastCollectedAt": "2026-12-14T02:39:03.367Z"
     },
     "KM": {
       "days": {
@@ -17319,8 +17329,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T02:32:27.056Z"
+      "lastCollectedAt": "2026-12-14T02:39:03.367Z"
     }
   },
-  "updatedAt": "2026-12-14T02:32:27.056Z"
+  "updatedAt": "2026-12-14T02:39:03.367Z"
 }
