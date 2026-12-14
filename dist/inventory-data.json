@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-14T03:16:15.487Z",
+  "updatedAt": "2026-12-14T04:25:07.507Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 227,
-      "quantity": 2044,
-      "stockValue": 422826.3299999999
+      "quantity": 2032,
+      "stockValue": 420844.3299999999
     },
     {
       "key": "sport-rim",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 92,
-      "quantity": 2423,
-      "stockValue": 171211.7
+      "quantity": 2422,
+      "stockValue": 171128.7
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 199,
-      "stockValue": 1687
+      "quantity": 198,
+      "stockValue": 1680.5
     },
     {
       "key": "parts",
       "name": "Parts",
       "sku": 656,
-      "quantity": 3499.5,
-      "stockValue": 112506.94999999995
+      "quantity": 3498.5,
+      "stockValue": 112480.34999999996
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 805,
-      "quantity": 2008,
-      "stockValue": 184845.75
+      "sku": 806,
+      "quantity": 2009,
+      "stockValue": 185045.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 10775,
-      "stockValue": 63167.479999999996
+      "quantity": 10759,
+      "stockValue": 63143.38
     },
     {
       "key": "non-stock-item",
@@ -2286,7 +2286,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 22,
+          "quantity": 18,
           "cost": 170,
           "price": 0
         }
@@ -3228,6 +3228,25 @@
           "quantity": 4,
           "cost": 199,
           "price": 208
+        }
+      ]
+    },
+    {
+      "code": "TPTY196015CR1-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "TOYO 195/60/15 PXCR1 88H (MY) (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 198,
+          "price": 0
         }
       ]
     },
@@ -4586,7 +4605,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 19,
+          "quantity": 17,
           "cost": 77,
           "price": 78
         },
@@ -4641,7 +4660,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 29,
+          "quantity": 27,
           "cost": 86,
           "price": 88
         },
@@ -4743,7 +4762,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 17,
+          "quantity": 15,
           "cost": 86,
           "price": 88
         },
@@ -5100,25 +5119,6 @@
           "quantity": 4,
           "cost": 317,
           "price": 380
-        }
-      ]
-    },
-    {
-      "code": "TPYH235018RV03-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "YOKOHAMA 235/50/18 RV03 (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SK",
-          "company": "G Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 300,
-          "price": 310
         }
       ]
     },
@@ -20098,7 +20098,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 83,
           "price": 140
         },
@@ -21649,7 +21649,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 11,
           "cost": 6.5,
           "price": 25
         },
@@ -33162,7 +33162,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 26.6,
           "price": 90
         }
@@ -50955,6 +50955,25 @@
       ]
     },
     {
+      "code": "US2621618",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -52830,7 +52849,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 17,
+          "quantity": 15,
           "cost": 3.5,
           "price": 35
         },
@@ -56757,7 +56776,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 269,
+          "quantity": 265,
           "cost": 0.65,
           "price": 10
         },
@@ -56766,7 +56785,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 284,
+          "quantity": 282,
           "cost": 0.65,
           "price": 7
         },
@@ -56803,7 +56822,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 201,
+          "quantity": 195,
           "cost": 1.65,
           "price": 10
         },
@@ -56821,7 +56840,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 308,
+          "quantity": 306,
           "cost": 1.65,
           "price": 10
         },
