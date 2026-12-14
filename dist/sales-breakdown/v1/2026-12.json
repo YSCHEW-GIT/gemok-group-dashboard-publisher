@@ -5770,7 +5770,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T07:48:05.287Z"
+      "lastCollectedAt": "2026-12-14T07:54:12.184Z"
     },
     "SR": {
       "days": {
@@ -10516,10 +10516,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2102,
-              "netSales": 2102,
+              "sales": 2083.24,
+              "netSales": 2083.24,
               "cost": 1954.8,
-              "grossProfit": 147.2,
+              "grossProfit": 128.44,
               "quantity": 14
             },
             {
@@ -10532,19 +10532,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 2030,
-              "netSales": 2030,
+              "sales": 2011.87,
+              "netSales": 2011.87,
               "cost": 1486.9,
-              "grossProfit": 543.1,
+              "grossProfit": 524.97,
               "quantity": 12
             },
             {
               "key": "other",
-              "sales": 308,
-              "netSales": 308,
+              "sales": 344.89,
+              "netSales": 344.89,
               "cost": 69.5,
-              "grossProfit": 238.5,
-              "quantity": 38
+              "grossProfit": 275.39,
+              "quantity": 39
             }
           ],
           "items": [
@@ -10553,10 +10553,10 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 7,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 59.46,
+              "netSales": 59.46,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 59.46
             },
             {
               "category": "other",
@@ -10573,90 +10573,100 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 3,
-              "sales": 30,
-              "netSales": 30,
+              "sales": 29.73,
+              "netSales": 29.73,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 29.73
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 4,
-              "sales": 130,
-              "netSales": 130,
+              "sales": 128.84,
+              "netSales": 128.84,
               "cost": 0,
-              "grossProfit": 130
+              "grossProfit": 128.84
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 39.64,
+              "netSales": 39.64,
+              "cost": 0,
+              "grossProfit": 39.64
             },
             {
               "category": "other",
               "itemCode": "ADJCHM",
               "itemName": "ADJUST CAMBER",
               "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 59.46,
+              "netSales": 59.46,
               "cost": 50,
-              "grossProfit": 10
+              "grossProfit": 9.46
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPZT195515VD-26",
               "itemName": "ZETA 195/55/15 VERDANT 85V TL THAI (2026)",
               "quantity": 2,
-              "sales": 306,
-              "netSales": 306,
+              "sales": 303.27,
+              "netSales": 303.27,
               "cost": 256,
-              "grossProfit": 50
+              "grossProfit": 47.27
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 4,
-              "sales": 902,
-              "netSales": 902,
+              "sales": 893.95,
+              "netSales": 893.95,
               "cost": 948,
-              "grossProfit": -46
+              "grossProfit": -54.05
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 85V TL (2026)",
               "quantity": 2,
-              "sales": 226,
-              "netSales": 226,
+              "sales": 223.98,
+              "netSales": 223.98,
               "cost": 172,
-              "grossProfit": 54
+              "grossProfit": 51.98
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 2,
-              "sales": 206,
-              "netSales": 206,
+              "sales": 204.16,
+              "netSales": 204.16,
               "cost": 154,
-              "grossProfit": 52
+              "grossProfit": 50.16
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR185515R330-26",
               "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
               "quantity": 2,
-              "sales": 196,
-              "netSales": 196,
+              "sales": 194.25,
+              "netSales": 194.25,
               "cost": 172,
-              "grossProfit": 24
+              "grossProfit": 22.25
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWL176514Z117-26",
               "itemName": "WEST LAKE 175/65/14 ZUPER FLEX Z-117 82H TL TH (2026)",
               "quantity": 2,
-              "sales": 266,
-              "netSales": 266,
+              "sales": 263.63,
+              "netSales": 263.63,
               "cost": 252.8,
-              "grossProfit": 13.2
+              "grossProfit": 10.83
             },
             {
               "category": "foreman_item",
@@ -10673,50 +10683,50 @@
               "itemCode": "OETL10W30Q5000",
               "itemName": "TOTAL 10W30 QUARTZ 5000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 140,
-              "netSales": 140,
+              "sales": 138.75,
+              "netSales": 138.75,
               "cost": 83,
-              "grossProfit": 57
+              "grossProfit": 55.75
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120035",
               "itemName": "KYBRS ABSORBER FRT RH-LH HEAVY DUTY HONDA HRV T7A (SAHA)",
               "quantity": 1,
-              "sales": 680,
-              "netSales": 680,
+              "sales": 673.93,
+              "netSales": 673.93,
               "cost": 530,
-              "grossProfit": 150
+              "grossProfit": 143.93
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120036",
               "itemName": "KYBRS ABSORBER RR HEAVY DUTY HONDA HRV T7A (SAHA)",
               "quantity": 1,
-              "sales": 480,
-              "netSales": 480,
+              "sales": 475.71,
+              "netSales": 475.71,
               "cost": 356,
-              "grossProfit": 124
+              "grossProfit": 119.71
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120037",
               "itemName": "555 STAB LINK FRT LH-RH HONDA HRV T7A (SAHA)",
               "quantity": 1,
-              "sales": 230,
-              "netSales": 230,
+              "sales": 227.95,
+              "netSales": 227.95,
               "cost": 185,
-              "grossProfit": 45
+              "grossProfit": 42.95
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120038",
               "itemName": "PHC IGN.COIL HYNDAI MATRIX, TUCSON, CITRA, SPORTAGE 05y (SAHA)",
               "quantity": 1,
-              "sales": 250,
-              "netSales": 250,
+              "sales": 247.77,
+              "netSales": 247.77,
               "cost": 185,
-              "grossProfit": 65
+              "grossProfit": 62.77
             },
             {
               "category": "foreman_item",
@@ -10733,46 +10743,46 @@
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 4,
-              "sales": 28,
-              "netSales": 28,
+              "sales": 27.76,
+              "netSales": 27.76,
               "cost": 2.6,
-              "grossProfit": 25.4
+              "grossProfit": 25.16
             },
             {
               "category": "other",
               "itemCode": "MNCPRKNCL",
               "itemName": "CAMBER NUT PERODUA",
               "quantity": 2,
-              "sales": 70,
-              "netSales": 70,
+              "sales": 69.38,
+              "netSales": 69.38,
               "cost": 7,
-              "grossProfit": 63
+              "grossProfit": 62.38
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 59.46,
+              "netSales": 59.46,
               "cost": 9.9,
-              "grossProfit": 50.1
+              "grossProfit": 49.56
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNC0048FPLT",
               "itemName": "BRAKE PAD PLATINUM ARUZ/RUSH '19 FRT (CD0048)",
               "quantity": 1,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 118.92,
+              "netSales": 118.92,
               "cost": 46.4,
-              "grossProfit": 73.6
+              "grossProfit": 72.52
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T07:48:05.287Z"
+      "lastCollectedAt": "2026-12-14T07:54:12.184Z"
     },
     "ST": {
       "days": {
@@ -14392,7 +14402,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T07:48:05.287Z"
+      "lastCollectedAt": "2026-12-14T07:54:12.184Z"
     },
     "SK": {
       "days": {
@@ -17282,7 +17292,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T07:48:05.287Z"
+      "lastCollectedAt": "2026-12-14T07:54:12.184Z"
     },
     "KM": {
       "days": {
@@ -17820,8 +17830,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T07:48:05.287Z"
+      "lastCollectedAt": "2026-12-14T07:54:12.184Z"
     }
   },
-  "updatedAt": "2026-12-14T07:48:05.287Z"
+  "updatedAt": "2026-12-14T07:54:12.184Z"
 }
