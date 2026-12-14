@@ -5840,7 +5840,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T08:25:10.070Z"
+      "lastCollectedAt": "2026-12-14T08:31:18.912Z"
     },
     "SR": {
       "days": {
@@ -10902,7 +10902,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T08:25:10.070Z"
+      "lastCollectedAt": "2026-12-14T08:31:18.912Z"
     },
     "ST": {
       "days": {
@@ -14382,15 +14382,15 @@
           ]
         },
         "2026-12-14": {
-          "documents": 5,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1524,
-              "netSales": 1524,
-              "cost": 1448,
-              "grossProfit": 76,
-              "quantity": 8
+              "sales": 1876,
+              "netSales": 1876,
+              "cost": 1792,
+              "grossProfit": 84,
+              "quantity": 12
             },
             {
               "key": "sport_rim",
@@ -14410,11 +14410,11 @@
             },
             {
               "key": "other",
-              "sales": 156,
-              "netSales": 156,
-              "cost": 5.2,
-              "grossProfit": 150.8,
-              "quantity": 20
+              "sales": 284,
+              "netSales": 284,
+              "cost": 7.8,
+              "grossProfit": 276.2,
+              "quantity": 30
             }
           ],
           "items": [
@@ -14422,21 +14422,31 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 6,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 120
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 8,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 12,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 80
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR185515R330-26",
+              "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 352,
+              "netSales": 352,
+              "cost": 344,
+              "grossProfit": 8
             },
             {
               "category": "passenger_tire",
@@ -14512,17 +14522,17 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 8,
-              "sales": 56,
-              "netSales": 56,
-              "cost": 5.2,
-              "grossProfit": 50.8
+              "quantity": 12,
+              "sales": 84,
+              "netSales": 84,
+              "cost": 7.8,
+              "grossProfit": 76.2
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T08:25:10.070Z"
+      "lastCollectedAt": "2026-12-14T08:31:18.912Z"
     },
     "SK": {
       "days": {
@@ -17432,7 +17442,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T08:25:10.070Z"
+      "lastCollectedAt": "2026-12-14T08:31:18.912Z"
     },
     "KM": {
       "days": {
@@ -17970,8 +17980,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T08:25:10.070Z"
+      "lastCollectedAt": "2026-12-14T08:31:18.912Z"
     }
   },
-  "updatedAt": "2026-12-14T08:25:10.070Z"
+  "updatedAt": "2026-12-14T08:31:18.912Z"
 }
