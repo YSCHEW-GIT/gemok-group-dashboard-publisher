@@ -5720,7 +5720,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T04:28:11.578Z"
+      "lastCollectedAt": "2026-12-14T04:34:46.901Z"
     },
     "SR": {
       "days": {
@@ -10462,7 +10462,7 @@
           ]
         },
         "2026-12-14": {
-          "documents": 10,
+          "documents": 11,
           "categories": [
             {
               "key": "passenger_tire",
@@ -10482,19 +10482,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 320,
-              "netSales": 320,
-              "cost": 135.9,
-              "grossProfit": 184.1,
-              "quantity": 5
+              "sales": 1480,
+              "netSales": 1480,
+              "cost": 1021.9,
+              "grossProfit": 458.1,
+              "quantity": 7
             },
             {
               "key": "other",
-              "sales": 138,
-              "netSales": 138,
-              "cost": 12.9,
-              "grossProfit": 125.1,
-              "quantity": 24
+              "sales": 228,
+              "netSales": 228,
+              "cost": 62.9,
+              "grossProfit": 165.1,
+              "quantity": 27
             }
           ],
           "items": [
@@ -10502,11 +10502,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 5,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 30
             },
             {
               "category": "other",
@@ -10537,6 +10537,16 @@
               "netSales": 60,
               "cost": 0,
               "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 50,
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
@@ -10609,6 +10619,26 @@
               "grossProfit": 57
             },
             {
+              "category": "foreman_item",
+              "itemCode": "NSR26120035",
+              "itemName": "KYBRS ABSORBER FRT RH-LH HEAVY DUTY HONDA HRV T7A (SAHA)",
+              "quantity": 1,
+              "sales": 680,
+              "netSales": 680,
+              "cost": 530,
+              "grossProfit": 150
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSR26120036",
+              "itemName": "KYBRS ABSORBER RR HEAVY DUTY HONDA HRV T7A (SAHA)",
+              "quantity": 1,
+              "sales": 480,
+              "netSales": 480,
+              "cost": 356,
+              "grossProfit": 124
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
@@ -10652,7 +10682,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T04:28:11.578Z"
+      "lastCollectedAt": "2026-12-14T04:34:46.901Z"
     },
     "ST": {
       "days": {
@@ -14171,7 +14201,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T04:28:11.578Z"
+      "lastCollectedAt": "2026-12-14T04:34:46.901Z"
     },
     "SK": {
       "days": {
@@ -17001,7 +17031,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T04:28:11.578Z"
+      "lastCollectedAt": "2026-12-14T04:34:46.901Z"
     },
     "KM": {
       "days": {
@@ -17539,8 +17569,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-14T04:28:11.578Z"
+      "lastCollectedAt": "2026-12-14T04:34:46.901Z"
     }
   },
-  "updatedAt": "2026-12-14T04:28:11.578Z"
+  "updatedAt": "2026-12-14T04:34:46.901Z"
 }
