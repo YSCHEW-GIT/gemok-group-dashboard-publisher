@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-15T09:15:25.012Z",
+  "updatedAt": "2026-12-15T10:21:15.660Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 230,
-      "quantity": 2180,
-      "stockValue": 434603.62999999995
+      "quantity": 2174,
+      "stockValue": 433973.62999999995
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 413,
-      "quantity": 722,
-      "stockValue": 425527.25999999995
+      "sku": 418,
+      "quantity": 728,
+      "stockValue": 429981.25999999995
     },
     {
       "key": "absorber",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 92,
-      "quantity": 2411,
-      "stockValue": 169979.33000000002
+      "quantity": 2405,
+      "stockValue": 169695.93
     },
     {
       "key": "oil-filter",
@@ -98,9 +98,9 @@
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 662,
-      "quantity": 3512.5,
-      "stockValue": 116467.94999999995
+      "sku": 661,
+      "quantity": 3505.5,
+      "stockValue": 116266.94999999995
     },
     {
       "key": "battery",
@@ -147,9 +147,9 @@
     {
       "key": "miscellaneous",
       "name": "Miscellaneous",
-      "sku": 257,
-      "quantity": 10494,
-      "stockValue": 62582.72
+      "sku": 256,
+      "quantity": 10468,
+      "stockValue": 62550.82
     },
     {
       "key": "non-stock-item",
@@ -3160,7 +3160,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 8,
           "cost": 163,
           "price": 158
         }
@@ -4634,7 +4634,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 24,
+          "quantity": 20,
           "cost": 76,
           "price": 88
         },
@@ -6292,7 +6292,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 770,
           "price": 588
         }
@@ -8586,11 +8586,11 @@
       "stockRows": [
         {
           "rowKey": "default#1",
-          "store": "SR",
+          "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 1,
-          "cost": 750,
+          "cost": 751,
           "price": 488
         }
       ]
@@ -9232,6 +9232,25 @@
       ]
     },
     {
+      "code": "SR1541-PB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 PRO BRONZE TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 770,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR1541ET38-GCPLP-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -9502,9 +9521,18 @@
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
       "brand": "",
-      "name": "SPORT RIM 15X6.5 4X100 ET40 73.1 DARK BRONZE JW-SL37 (TE37)",
+      "name": "SPORTRIM 15X6.5 4X100 ET40 73.1 DARK BRONZE JW-SL37 (TE37)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SK",
+          "company": "G Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 650,
+          "price": 650
+        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -9589,6 +9617,25 @@
           "quantity": 1,
           "cost": 750,
           "price": 488
+        }
+      ]
+    },
+    {
+      "code": "SR156541ET40-GBMF-EQP03",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 GLOSSY BLACK MF/ML 03798-F10 (EQUIP03)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 834,
+          "price": 0
         }
       ]
     },
@@ -9935,6 +9982,25 @@
       ]
     },
     {
+      "code": "SR156541ET40-WHT-EQP03",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 WHITE 03796-F4 (EQUIP03)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 824,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "SR156541ET40-WML-WELD",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10239,6 +10305,25 @@
       ]
     },
     {
+      "code": "SR157041ET28-DB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 DARK BRONZE 7085 (TE37)",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 770,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "SR157041ET28-DHB-CE28",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10258,6 +10343,25 @@
       ]
     },
     {
+      "code": "SR157041ET28-DHB-RE30",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 DARK BRONZE 7085 (TE37)",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 721,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "SR157041ET28-DHB-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10267,11 +10371,11 @@
       "stockRows": [
         {
           "rowKey": "default#1",
-          "store": "SR",
+          "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 2,
-          "cost": 770,
+          "cost": 771,
           "price": 488
         }
       ]
@@ -10286,11 +10390,11 @@
       "stockRows": [
         {
           "rowKey": "default#1",
-          "store": "SR",
+          "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 1,
-          "cost": 770,
+          "cost": 771,
           "price": 488
         }
       ]
@@ -10324,11 +10428,11 @@
       "stockRows": [
         {
           "rowKey": "default#1",
-          "store": "SR",
+          "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 1,
-          "cost": 750,
+          "cost": 751,
           "price": 0
         }
       ]
@@ -20030,7 +20134,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 67,
+          "quantity": 66,
           "cost": 28,
           "price": 0
         },
@@ -20789,7 +20893,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 74,
+          "quantity": 73,
           "cost": 169,
           "price": 0
         },
@@ -21592,7 +21696,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 29,
+          "quantity": 25,
           "cost": 21.6,
           "price": 0
         },
@@ -23753,25 +23857,6 @@
       ]
     },
     {
-      "code": "PADTSTCK028-P",
-      "groupKey": "parts",
-      "groupName": "Parts",
-      "brand": "",
-      "name": "THUNDERSTORM BRAKE PAD FRT PRD BEZZA/AXIA/MYVI TCK028-P",
-      "spec": "79",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 110,
-          "price": 220
-        }
-      ]
-    },
-    {
       "code": "PADTSTCK031-P",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -23897,7 +23982,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 18,
           "price": 0
         },
@@ -24529,7 +24614,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 13,
           "cost": 5.5,
           "price": 0
         },
@@ -25875,7 +25960,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 13,
           "price": 0
         },
@@ -25969,7 +26054,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 13,
           "price": 0
         },
@@ -32302,7 +32387,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 39,
+          "quantity": 38,
           "cost": 9.5,
           "price": 25
         }
@@ -34340,7 +34425,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 32,
           "price": 0
         }
@@ -53014,25 +53099,6 @@
       ]
     },
     {
-      "code": "MNABL150",
-      "groupKey": "miscellaneous",
-      "groupName": "Miscellaneous",
-      "brand": "",
-      "name": "BLUE A/KEY NUT 1.50",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 15,
-          "cost": 1.25,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "MNACP20",
       "groupKey": "miscellaneous",
       "groupName": "Miscellaneous",
@@ -57508,7 +57574,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 244,
+          "quantity": 240,
           "cost": 0.65,
           "price": 10
         },
@@ -57517,7 +57583,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 280,
+          "quantity": 279,
           "cost": 0.65,
           "price": 7
         },
@@ -57554,7 +57620,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 133,
+          "quantity": 131,
           "cost": 1.65,
           "price": 10
         },
@@ -57563,7 +57629,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 249,
+          "quantity": 245,
           "cost": 1.65,
           "price": 10
         },
