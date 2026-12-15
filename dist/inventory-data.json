@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-15T04:49:44.372Z",
+  "updatedAt": "2026-12-15T05:56:54.231Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 226,
-      "quantity": 2156,
-      "stockValue": 431840.0299999999
+      "sku": 228,
+      "quantity": 2162,
+      "stockValue": 433708.0299999999
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 397,
-      "quantity": 694,
-      "stockValue": 404317.25999999995
+      "sku": 396,
+      "quantity": 693,
+      "stockValue": 403567.25999999995
     },
     {
       "key": "absorber",
@@ -57,8 +57,8 @@
       "key": "spring",
       "name": "Spring",
       "sku": 59,
-      "quantity": 219,
-      "stockValue": 42551.04
+      "quantity": 218,
+      "stockValue": 42333.04
     },
     {
       "key": "brake-caliper",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 92,
-      "quantity": 2414,
-      "stockValue": 170180.07
+      "quantity": 2413,
+      "stockValue": 170124.07
     },
     {
       "key": "oil-filter",
@@ -98,9 +98,9 @@
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 656,
-      "quantity": 3496.5,
-      "stockValue": 112443.44999999995
+      "sku": 661,
+      "quantity": 3512.5,
+      "stockValue": 114793.44999999995
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 10577,
-      "stockValue": 62748.13
+      "quantity": 10546,
+      "stockValue": 62682.68
     },
     {
       "key": "non-stock-item",
@@ -1539,7 +1539,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 10,
           "cost": 381,
           "price": 390
         },
@@ -1880,9 +1880,28 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 483,
           "price": 500
+        }
+      ]
+    },
+    {
+      "code": "TPCT235018UX7-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "CONTINENTAL 235/50/18 ULTRA CONTACT UX7 101W CN (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 446,
+          "price": 530
         }
       ]
     },
@@ -2528,6 +2547,25 @@
       ]
     },
     {
+      "code": "TPKH235018PS31-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "KUMHO 235/50/18 101W XL PS31 (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 349,
+          "price": 388
+        }
+      ]
+    },
+    {
       "code": "TPLF185515TL",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -2643,7 +2681,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 41,
+          "quantity": 37,
           "cost": 135,
           "price": 0
         }
@@ -4957,7 +4995,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 12,
           "cost": 262,
           "price": 248
         },
@@ -10634,25 +10672,6 @@
           "quantity": 1,
           "cost": 688,
           "price": 488
-        }
-      ]
-    },
-    {
-      "code": "SR15741-HB-CE28",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7 8X100/114 ET35 HYPER BLACK -CE28",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 750,
-          "price": 588
         }
       ]
     },
@@ -16757,15 +16776,6 @@
       "stockRows": [
         {
           "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 218,
-          "price": 0
-        },
-        {
-          "rowKey": "default#1",
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
@@ -20717,7 +20727,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 19,
           "cost": 56,
           "price": 0
         },
@@ -21999,7 +22009,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 230,
           "price": 0
         }
@@ -22037,7 +22047,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 220,
           "price": 0
         }
@@ -23280,7 +23290,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 5,
           "cost": 130,
           "price": 260
         }
@@ -23318,9 +23328,28 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 130,
           "price": 260
+        }
+      ]
+    },
+    {
+      "code": "PADTST4305-P",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "THUNDERSTORM BRAKE PAD FRT TYT ALPHARD/VELLFIRE T4305-P",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 175,
+          "price": 300
         }
       ]
     },
@@ -23340,6 +23369,25 @@
           "quantity": 1,
           "cost": 135,
           "price": 260
+        }
+      ]
+    },
+    {
+      "code": "PADTSTCK028-P",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "THUNDERSTORM BRAKE PAD FRT PRD BEZZA/AXIA/MYVI TCK028-P",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 110,
+          "price": 220
         }
       ]
     },
@@ -28698,6 +28746,25 @@
       ]
     },
     {
+      "code": "PBPMR-M1111",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "MONAER BRAKE PAD RR HONDA CITY/JAZZ M1111",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 140,
+          "price": 260
+        }
+      ]
+    },
+    {
       "code": "PBPMR-M1717",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -28755,6 +28822,25 @@
       ]
     },
     {
+      "code": "PBPMR-M2927",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "MONAER BRAKE PAD FRT TYT VIOS NCP93/NCP150 M2927",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 135,
+          "price": 280
+        }
+      ]
+    },
+    {
       "code": "PBPMR-M2929",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -28767,8 +28853,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
-          "cost": 150,
+          "quantity": 2,
+          "cost": 130,
           "price": 250
         }
       ]
@@ -28805,8 +28891,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
-          "cost": 150,
+          "quantity": 3,
+          "cost": 130,
           "price": 300
         }
       ]
@@ -28826,6 +28912,25 @@
           "location": "",
           "quantity": 1,
           "cost": 180,
+          "price": 300
+        }
+      ]
+    },
+    {
+      "code": "PBPMR-M4030",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "MONAER BRAKE PAD RR PROTON S70 M4030",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 160,
           "price": 300
         }
       ]
@@ -52748,7 +52853,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 76,
+          "quantity": 74,
           "cost": 2.6,
           "price": 45
         }
@@ -53973,7 +54078,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 164,
+          "quantity": 144,
           "cost": 2,
           "price": 150
         },
@@ -55911,7 +56016,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 42,
+          "quantity": 38,
           "cost": 3,
           "price": 100
         },
@@ -57050,7 +57155,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 148,
+          "quantity": 143,
           "cost": 1.65,
           "price": 10
         },
