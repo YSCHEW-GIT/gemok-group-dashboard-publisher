@@ -6229,7 +6229,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T07:05:48.942Z"
+      "lastCollectedAt": "2026-12-15T07:11:54.845Z"
     },
     "SR": {
       "days": {
@@ -11580,7 +11580,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T07:05:48.942Z"
+      "lastCollectedAt": "2026-12-15T07:11:54.845Z"
     },
     "ST": {
       "days": {
@@ -15303,10 +15303,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 3848,
-              "netSales": 3848,
+              "sales": 3918,
+              "netSales": 3918,
               "cost": 3550,
-              "grossProfit": 298,
+              "grossProfit": 368,
               "quantity": 14
             },
             {
@@ -15327,10 +15327,10 @@
             },
             {
               "key": "other",
-              "sales": 482,
-              "netSales": 482,
+              "sales": 412,
+              "netSales": 412,
               "cost": 100.5,
-              "grossProfit": 381.5,
+              "grossProfit": 311.5,
               "quantity": 34
             }
           ],
@@ -15350,20 +15350,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 5,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 14,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 40
             },
             {
               "category": "other",
@@ -15420,10 +15420,10 @@
               "itemCode": "TPBS195515RE005",
               "itemName": "BRIDGESTONE 195/55/15 POTENZA RE005 85W TH (2026)",
               "quantity": 4,
-              "sales": 872,
-              "netSales": 872,
+              "sales": 942,
+              "netSales": 942,
               "cost": 848,
-              "grossProfit": 24
+              "grossProfit": 94
             },
             {
               "category": "foreman_item",
@@ -15509,7 +15509,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T06:54:43.031Z"
+      "lastCollectedAt": "2026-12-15T07:11:54.845Z"
     },
     "SK": {
       "days": {
@@ -18442,11 +18442,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1466,
-              "netSales": 1466,
+              "sales": 1606.54,
+              "netSales": 1606.54,
               "cost": 1370,
-              "grossProfit": 96,
-              "quantity": 6
+              "grossProfit": 236.54,
+              "quantity": 10
             },
             {
               "key": "sport_rim",
@@ -18458,19 +18458,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 254,
-              "netSales": 254,
+              "sales": 136.66,
+              "netSales": 136.66,
               "cost": 97,
-              "grossProfit": 157,
+              "grossProfit": 39.66,
               "quantity": 3
             },
             {
               "key": "other",
-              "sales": 190,
-              "netSales": 190,
-              "cost": 3.9,
-              "grossProfit": 186.1,
-              "quantity": 15
+              "sales": 166.8,
+              "netSales": 166.8,
+              "cost": 6.5,
+              "grossProfit": 160.3,
+              "quantity": 24
             }
           ],
           "items": [
@@ -18478,77 +18478,87 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 90,
-              "netSales": 90,
+              "quantity": 4,
+              "sales": 69.94,
+              "netSales": 69.94,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 69.94
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 10,
+              "sales": 43.04,
+              "netSales": 43.04,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 43.04
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH235018RV03-26",
               "itemName": "YOKOHAMA 235/50/18 RV03 (2026)",
               "quantity": 4,
-              "sales": 1240,
-              "netSales": 1240,
+              "sales": 667.15,
+              "netSales": 667.15,
               "cost": 1200,
-              "grossProfit": 40
+              "grossProfit": -532.85
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 85V TL (2026)",
               "quantity": 2,
-              "sales": 226,
-              "netSales": 226,
+              "sales": 121.59,
+              "netSales": 121.59,
               "cost": 170,
-              "grossProfit": 56
+              "grossProfit": -48.41
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT216016CC7-26",
+              "itemName": "CONTINENTAL 215/60/16 95V CC7 (2026)",
+              "quantity": 4,
+              "sales": 817.8,
+              "netSales": 817.8,
+              "cost": 0,
+              "grossProfit": 817.8
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK26120012",
               "itemName": "AIR COND MOTOR 1035 WAJA",
               "quantity": 1,
-              "sales": 250,
-              "netSales": 250,
+              "sales": 134.51,
+              "netSales": 134.51,
               "cost": 95,
-              "grossProfit": 155
+              "grossProfit": 39.51
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK26120013",
               "itemName": "PLUG IN FUSE 15A",
               "quantity": 2,
-              "sales": 4,
-              "netSales": 4,
+              "sales": 2.15,
+              "netSales": 2.15,
               "cost": 2,
-              "grossProfit": 2
+              "grossProfit": 0.15
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
-              "cost": 3.9,
-              "grossProfit": 56.1
+              "quantity": 10,
+              "sales": 53.82,
+              "netSales": 53.82,
+              "cost": 6.5,
+              "grossProfit": 47.32
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T07:05:48.942Z"
+      "lastCollectedAt": "2026-12-15T07:11:54.845Z"
     },
     "KM": {
       "days": {
@@ -19124,8 +19134,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T07:05:48.942Z"
+      "lastCollectedAt": "2026-12-15T07:11:54.845Z"
     }
   },
-  "updatedAt": "2026-12-15T07:05:48.942Z"
+  "updatedAt": "2026-12-15T07:11:54.845Z"
 }
