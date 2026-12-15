@@ -5849,15 +5849,15 @@
           ]
         },
         "2026-12-15": {
-          "documents": 11,
+          "documents": 13,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 5448,
-              "netSales": 5448,
-              "cost": 5142,
-              "grossProfit": 306,
-              "quantity": 30
+              "sales": 5668,
+              "netSales": 5668,
+              "cost": 5342,
+              "grossProfit": 326,
+              "quantity": 31
             },
             {
               "key": "sport_rim",
@@ -5977,6 +5977,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPTY195515TR1-26",
+              "itemName": "TOYO 195/55/15 PXTR1 (2026)",
+              "quantity": 1,
+              "sales": 220,
+              "netSales": 220,
+              "cost": 200,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPGN195515GS5-26",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V CN (2026)",
               "quantity": 4,
@@ -6049,7 +6059,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T04:41:26.639Z"
+      "lastCollectedAt": "2026-12-15T04:58:31.722Z"
     },
     "SR": {
       "days": {
@@ -11124,10 +11134,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1566,
-              "netSales": 1566,
+              "sales": 1636,
+              "netSales": 1636,
               "cost": 1383.2,
-              "grossProfit": 182.8,
+              "grossProfit": 252.8,
               "quantity": 8
             },
             {
@@ -11148,10 +11158,10 @@
             },
             {
               "key": "other",
-              "sales": 354,
-              "netSales": 354,
+              "sales": 284,
+              "netSales": 284,
               "cost": 74.6,
-              "grossProfit": 279.4,
+              "grossProfit": 209.4,
               "quantity": 21
             }
           ],
@@ -11161,20 +11171,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 4,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 8,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 20
             },
             {
               "category": "other",
@@ -11221,10 +11231,10 @@
               "itemCode": "TPAT205016XS86-26",
               "itemName": "ATLANDER 205/50/16 XSPORT-86 BSW 87W (2026)",
               "quantity": 4,
-              "sales": 760,
-              "netSales": 760,
+              "sales": 830,
+              "netSales": 830,
               "cost": 660,
-              "grossProfit": 100
+              "grossProfit": 170
             },
             {
               "category": "foreman_item",
@@ -11320,7 +11330,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T04:41:26.639Z"
+      "lastCollectedAt": "2026-12-15T04:58:31.722Z"
     },
     "ST": {
       "days": {
@@ -15059,19 +15069,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 240,
-              "netSales": 240,
-              "cost": 123.24,
-              "grossProfit": 116.76,
-              "quantity": 2
+              "sales": 285,
+              "netSales": 285,
+              "cost": 136.74,
+              "grossProfit": 148.26,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 272,
-              "netSales": 272,
-              "cost": 60.5,
-              "grossProfit": 211.5,
-              "quantity": 29
+              "sales": 402,
+              "netSales": 402,
+              "cost": 100.5,
+              "grossProfit": 301.5,
+              "quantity": 30
             }
           ],
           "items": [
@@ -15157,6 +15167,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "PAFCBHD002",
+              "itemName": "CABIN AIR COND FILTER CITY T9A JAZZ GE8/GK5 HRV TMO T5A TAO TFO CRZ BRV CIVIC TC TEA CFH002",
+              "quantity": 1,
+              "sales": 45,
+              "netSales": 45,
+              "cost": 13.5,
+              "grossProfit": 31.5
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "POFCMHD",
               "itemName": "OIL FILTER HONDA 15400-RTA-003",
               "quantity": 1,
@@ -15174,6 +15194,16 @@
               "netSales": 240,
               "cost": 115.74,
               "grossProfit": 124.26
+            },
+            {
+              "category": "other",
+              "itemCode": "MNRWRY150BLK",
+              "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
+              "quantity": 1,
+              "sales": 130,
+              "netSales": 130,
+              "cost": 40,
+              "grossProfit": 90
             },
             {
               "category": "other",
@@ -15199,7 +15229,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T04:41:26.639Z"
+      "lastCollectedAt": "2026-12-15T04:58:31.722Z"
     },
     "SK": {
       "days": {
@@ -18228,7 +18258,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T04:41:26.639Z"
+      "lastCollectedAt": "2026-12-15T04:58:31.722Z"
     },
     "KM": {
       "days": {
@@ -18804,8 +18834,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-15T04:41:26.639Z"
+      "lastCollectedAt": "2026-12-15T04:58:31.722Z"
     }
   },
-  "updatedAt": "2026-12-15T04:41:26.639Z"
+  "updatedAt": "2026-12-15T04:58:31.722Z"
 }
