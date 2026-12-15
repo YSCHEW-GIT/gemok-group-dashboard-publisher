@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-15T08:08:28.598Z",
+  "updatedAt": "2026-12-15T09:15:25.012Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 230,
-      "quantity": 2202,
-      "stockValue": 438514.0299999999
+      "quantity": 2180,
+      "stockValue": 434603.62999999995
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 396,
-      "quantity": 693,
-      "stockValue": 403567.25999999995
+      "sku": 413,
+      "quantity": 722,
+      "stockValue": 425527.25999999995
     },
     {
       "key": "absorber",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 92,
-      "quantity": 2412,
-      "stockValue": 170008.33000000002
+      "quantity": 2411,
+      "stockValue": 169979.33000000002
     },
     {
       "key": "oil-filter",
@@ -98,9 +98,9 @@
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 661,
-      "quantity": 3511.5,
-      "stockValue": 114787.94999999995
+      "sku": 662,
+      "quantity": 3512.5,
+      "stockValue": 116467.94999999995
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 257,
-      "quantity": 10506,
-      "stockValue": 62598.520000000004
+      "quantity": 10494,
+      "stockValue": 62582.72
     },
     {
       "key": "non-stock-item",
@@ -1454,7 +1454,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 32,
+          "quantity": 28,
           "cost": 232,
           "price": 208
         }
@@ -1473,7 +1473,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 16,
           "cost": 232,
           "price": 208
         }
@@ -3141,7 +3141,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 14,
           "cost": 164,
           "price": 168
         }
@@ -3414,7 +3414,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 294,
           "price": 310
         }
@@ -3840,7 +3840,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 117.6,
           "price": 99
         }
@@ -4791,7 +4791,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 28,
+          "quantity": 24,
           "cost": 85,
           "price": 0
         },
@@ -5374,6 +5374,25 @@
           "quantity": 1,
           "cost": 200,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "SIMHB1541RE30",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONZE-RE30",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 720,
+          "price": 588
         }
       ]
     },
@@ -6197,7 +6216,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 750,
           "price": 588
         }
@@ -6257,6 +6276,25 @@
           "quantity": 1,
           "cost": 750,
           "price": 488
+        }
+      ]
+    },
+    {
+      "code": "SIMPDHBZ1541TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 DARK HYPER BRONZE -TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 770,
+          "price": 588
         }
       ]
     },
@@ -6522,6 +6560,25 @@
           "quantity": 1,
           "cost": 648,
           "price": 1416
+        }
+      ]
+    },
+    {
+      "code": "SIMPGB1541TE37L",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 GLOSS BLACK TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
         }
       ]
     },
@@ -8501,6 +8558,44 @@
       ]
     },
     {
+      "code": "SIMPPB1541CE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 PRO BRONZE -CE28",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SIMPPB1541TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7.0 4X100 ET35 PRO BRONZE TE37 PROTE570A55",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 488
+        }
+      ]
+    },
+    {
       "code": "SIMPPB1581CE28",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10163,6 +10258,44 @@
       ]
     },
     {
+      "code": "SR157041ET28-DHB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7.0 4X100 ET28 DARK HYPER BRONZE PROTE570A52 (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 770,
+          "price": 488
+        }
+      ]
+    },
+    {
+      "code": "SR157041ET28-PB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7.0 4X100 ET28 PRO BRONZE PROTE570A55 (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 770,
+          "price": 488
+        }
+      ]
+    },
+    {
       "code": "SR157041ET35-BL-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10178,6 +10311,25 @@
           "quantity": 1,
           "cost": 751,
           "price": 488
+        }
+      ]
+    },
+    {
+      "code": "SR157041ET35-DHB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET 35 DARK HYPER BRONZE PROTE570A52 (TE37)",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 0
         }
       ]
     },
@@ -10695,6 +10847,25 @@
       ]
     },
     {
+      "code": "SR15741-DB-GRAMLIGHT",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 DARK BRONZE - GRAM LIGHT",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 770,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR15741-DB-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10714,6 +10885,82 @@
       ]
     },
     {
+      "code": "SR15741-DHB-CE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONZE -CE28",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 770,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741-DHB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONZE -TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 770,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741-GB-GRAMLIGHT",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET33 GLOSS BLACK - GRAM LIGHT",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741-GM-GRAMLIGHT",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 NEW GUN METAL - GRAM LIGHT",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 770,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR15741-HB-KII",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -10728,6 +10975,82 @@
           "location": "",
           "quantity": 1,
           "cost": 756,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741-HS-GRAMLIGHT",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET33 HYPER SILVER - GRAM LIGHT",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741-NGM-GRAMLIGHT",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET33 NEW GUN METAL -GRAM LIGHT",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741-PB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 PRO BRONZE -TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15741-RG-GRAMLIGHT",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 RACING GREEN - GRAM LIGHT",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 770,
           "price": 588
         }
       ]
@@ -19725,7 +20048,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 52,
+          "quantity": 51,
           "cost": 29,
           "price": 100
         },
@@ -23312,6 +23635,25 @@
           "quantity": 2,
           "cost": 66,
           "price": 130
+        }
+      ]
+    },
+    {
+      "code": "PADHXPERSONAVVT",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "HYPERMAX ADJUSTABLE ABS PERSONA 16, VVT HILOW SOFT HARD F/R",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1680,
+          "price": 1888
         }
       ]
     },
@@ -37884,7 +38226,7 @@
           "location": "",
           "quantity": 1,
           "cost": 400,
-          "price": 400
+          "price": 800
         }
       ]
     },
@@ -57166,7 +57508,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 248,
+          "quantity": 244,
           "cost": 0.65,
           "price": 10
         },
@@ -57212,7 +57554,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 137,
+          "quantity": 133,
           "cost": 1.65,
           "price": 10
         },
@@ -57239,7 +57581,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 955,
+          "quantity": 951,
           "cost": 1.65,
           "price": 10
         }
