@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-16T09:40:16.994Z",
+  "updatedAt": "2026-12-16T10:47:11.838Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 230,
-      "quantity": 2195,
-      "stockValue": 441786.62999999995
+      "quantity": 2193,
+      "stockValue": 441614.62999999995
     },
     {
       "key": "sport-rim",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 74,
-      "quantity": 255,
-      "stockValue": 12479.95
+      "quantity": 254,
+      "stockValue": 12438.35
     },
     {
       "key": "brake-pump",
@@ -135,7 +135,7 @@
       "name": "Used Sport Rim",
       "sku": 791,
       "quantity": 1994,
-      "stockValue": 182161.75
+      "stockValue": 182212.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10456,
-      "stockValue": 62531.020000000004
+      "quantity": 10452,
+      "stockValue": 62524.420000000006
     },
     {
       "key": "non-stock-item",
@@ -4818,7 +4818,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 9,
           "cost": 86,
           "price": 88
         },
@@ -18216,7 +18216,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 7,
           "cost": 41.6,
           "price": 88
         },
@@ -45325,25 +45325,6 @@
       ]
     },
     {
-      "code": "US2617634",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X7 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 200,
-          "price": 200
-        }
-      ]
-    },
-    {
       "code": "US2617646",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -45918,6 +45899,25 @@
           "location": "",
           "quantity": 4,
           "cost": 50,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US2617915",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 16X7 8H",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 251,
           "price": 0
         }
       ]
@@ -57249,7 +57249,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 284,
+          "quantity": 280,
           "cost": 1.65,
           "price": 10
         },
