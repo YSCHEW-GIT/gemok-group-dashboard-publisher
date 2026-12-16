@@ -6457,7 +6457,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T02:10:27.633Z"
+      "lastCollectedAt": "2026-12-16T02:18:03.062Z"
     },
     "SR": {
       "days": {
@@ -11901,11 +11901,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 84.71,
+              "netSales": 84.71,
+              "cost": 684,
+              "grossProfit": -599.29,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -11917,37 +11917,77 @@
             },
             {
               "key": "foreman_item",
-              "sales": 120,
-              "netSales": 120,
+              "sales": 18.41,
+              "netSales": 18.41,
               "cost": 48,
-              "grossProfit": 72,
+              "grossProfit": -29.59,
               "quantity": 1
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 16.88,
+              "netSales": 16.88,
+              "cost": 6.6,
+              "grossProfit": 10.28,
+              "quantity": 9
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 4.6,
+              "netSales": 4.6,
+              "cost": 0,
+              "grossProfit": 4.6
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 6.14,
+              "netSales": 6.14,
+              "cost": 0,
+              "grossProfit": 6.14
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN195515GS5",
+              "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
+              "quantity": 4,
+              "sales": 84.71,
+              "netSales": 84.71,
+              "cost": 684,
+              "grossProfit": -599.29
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 6.14,
+              "netSales": 6.14,
+              "cost": 6.6,
+              "grossProfit": -0.46
+            },
             {
               "category": "foreman_item",
               "itemCode": "PBSBNCVIVARR",
               "itemName": "BNC BRAKE SHOE VIVA L500 L501 RR CS0804",
               "quantity": 1,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 18.41,
+              "netSales": 18.41,
               "cost": 48,
-              "grossProfit": 72
+              "grossProfit": -29.59
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T02:10:27.633Z"
+      "lastCollectedAt": "2026-12-16T02:18:03.062Z"
     },
     "ST": {
       "days": {
@@ -15934,7 +15974,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T02:10:27.633Z"
+      "lastCollectedAt": "2026-12-16T02:18:03.062Z"
     },
     "SK": {
       "days": {
@@ -19091,7 +19131,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T02:10:27.633Z"
+      "lastCollectedAt": "2026-12-16T02:18:03.062Z"
     },
     "KM": {
       "days": {
@@ -19705,8 +19745,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T02:10:27.633Z"
+      "lastCollectedAt": "2026-12-16T02:18:03.062Z"
     }
   },
-  "updatedAt": "2026-12-16T02:10:27.633Z"
+  "updatedAt": "2026-12-16T02:18:03.062Z"
 }
