@@ -6457,7 +6457,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T03:56:26.606Z"
+      "lastCollectedAt": "2026-12-16T04:09:04.562Z"
     },
     "SR": {
       "days": {
@@ -11897,15 +11897,15 @@
           ]
         },
         "2026-12-16": {
-          "documents": 5,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2074,
-              "netSales": 2074,
-              "cost": 2104,
-              "grossProfit": -30,
-              "quantity": 12
+              "sales": 2954,
+              "netSales": 2954,
+              "cost": 3084,
+              "grossProfit": -130,
+              "quantity": 16
             },
             {
               "key": "sport_rim",
@@ -11925,11 +11925,11 @@
             },
             {
               "key": "other",
-              "sales": 818,
-              "netSales": 818,
-              "cost": 681.6,
-              "grossProfit": 136.4,
-              "quantity": 24
+              "sales": 928,
+              "netSales": 928,
+              "cost": 688.2,
+              "grossProfit": 239.8,
+              "quantity": 33
             }
           ],
           "items": [
@@ -11937,21 +11937,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 4,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 12,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 16,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 40
             },
             {
               "category": "other",
@@ -12004,14 +12004,24 @@
               "grossProfit": -30
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPCT185515CC7-26",
+              "itemName": "CONTINENTAL 185/55/15 COMFORT CONTACT CC7 82V CN (2026)",
+              "quantity": 4,
+              "sales": 880,
+              "netSales": 880,
+              "cost": 980,
+              "grossProfit": -100
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 13.2,
+              "grossProfit": 66.8
             },
             {
               "category": "foreman_item",
@@ -12037,7 +12047,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T03:56:26.606Z"
+      "lastCollectedAt": "2026-12-16T04:09:04.562Z"
     },
     "ST": {
       "days": {
@@ -16024,7 +16034,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T03:56:26.606Z"
+      "lastCollectedAt": "2026-12-16T04:09:04.562Z"
     },
     "SK": {
       "days": {
@@ -19181,7 +19191,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T03:56:26.606Z"
+      "lastCollectedAt": "2026-12-16T04:09:04.562Z"
     },
     "KM": {
       "days": {
@@ -19795,8 +19805,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T03:56:26.606Z"
+      "lastCollectedAt": "2026-12-16T04:09:04.562Z"
     }
   },
-  "updatedAt": "2026-12-16T03:56:26.606Z"
+  "updatedAt": "2026-12-16T04:09:04.562Z"
 }
