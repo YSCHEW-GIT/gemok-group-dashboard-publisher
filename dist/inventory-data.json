@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-16T07:25:44.126Z",
+  "updatedAt": "2026-12-16T08:32:54.685Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 229,
-      "quantity": 2154,
-      "stockValue": 430545.62999999995
+      "sku": 230,
+      "quantity": 2195,
+      "stockValue": 441786.62999999995
     },
     {
       "key": "sport-rim",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10459,
-      "stockValue": 62535.97
+      "quantity": 10456,
+      "stockValue": 62531.020000000004
     },
     {
       "key": "non-stock-item",
@@ -1369,8 +1369,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 231,
+          "quantity": 4,
+          "cost": 220,
           "price": 210
         }
       ]
@@ -1520,8 +1520,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 269,
+          "quantity": 4,
+          "cost": 255,
           "price": 220
         }
       ]
@@ -2722,6 +2722,15 @@
           "quantity": 10,
           "cost": 280,
           "price": 0
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 280,
+          "price": 265
         }
       ]
     },
@@ -2741,6 +2750,25 @@
           "quantity": 4,
           "cost": 560,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "TPMC235018PS5-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "MICHELIN 235/50/18 PRIMACY 5 97W (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 560,
+          "price": 528
         }
       ]
     },
@@ -5060,8 +5088,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
-          "cost": 237,
+          "quantity": 28,
+          "cost": 236,
           "price": 208
         },
         {
@@ -5070,7 +5098,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 36,
-          "cost": 237,
+          "cost": 236,
           "price": 208
         }
       ]
@@ -57221,7 +57249,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 287,
+          "quantity": 284,
           "cost": 1.65,
           "price": 10
         },
