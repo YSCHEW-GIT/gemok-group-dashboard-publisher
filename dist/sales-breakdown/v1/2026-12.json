@@ -6457,7 +6457,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T01:45:35.238Z"
+      "lastCollectedAt": "2026-12-16T01:55:14.660Z"
     },
     "SR": {
       "days": {
@@ -11897,7 +11897,7 @@
           ]
         },
         "2026-12-16": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -11917,11 +11917,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 120,
+              "netSales": 120,
+              "cost": 48,
+              "grossProfit": 72,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -11932,11 +11932,22 @@
               "quantity": 0
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "foreman_item",
+              "itemCode": "PBSBNCVIVARR",
+              "itemName": "BNC BRAKE SHOE VIVA L500 L501 RR CS0804",
+              "quantity": 1,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 48,
+              "grossProfit": 72
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T01:45:35.238Z"
+      "lastCollectedAt": "2026-12-16T01:55:14.660Z"
     },
     "ST": {
       "days": {
@@ -15923,7 +15934,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T01:45:35.238Z"
+      "lastCollectedAt": "2026-12-16T01:55:14.660Z"
     },
     "SK": {
       "days": {
@@ -19080,7 +19091,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T01:45:35.238Z"
+      "lastCollectedAt": "2026-12-16T01:55:14.660Z"
     },
     "KM": {
       "days": {
@@ -19694,8 +19705,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-16T01:45:35.238Z"
+      "lastCollectedAt": "2026-12-16T01:55:14.660Z"
     }
   },
-  "updatedAt": "2026-12-16T01:45:35.238Z"
+  "updatedAt": "2026-12-16T01:55:14.660Z"
 }
