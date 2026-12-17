@@ -6460,10 +6460,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2512,
-              "netSales": 2512,
+              "sales": 2672,
+              "netSales": 2672,
               "cost": 2580,
-              "grossProfit": -68,
+              "grossProfit": 92,
               "quantity": 8
             },
             {
@@ -6484,10 +6484,10 @@
             },
             {
               "key": "other",
-              "sales": 188,
-              "netSales": 176.16,
+              "sales": 28,
+              "netSales": 28,
               "cost": 2.6,
-              "grossProfit": 173.56,
+              "grossProfit": 25.4,
               "quantity": 14
             }
           ],
@@ -6497,50 +6497,50 @@
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 1,
-              "sales": 50,
-              "netSales": 46.3,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 46.3
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 8,
-              "sales": 80,
-              "netSales": 74.08,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 74.08
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 30,
-              "netSales": 27.78,
+              "sales": 0,
+              "netSales": 0,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 0
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR185515R330-26",
               "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 352,
-              "netSales": 352,
+              "sales": 422,
+              "netSales": 422,
               "cost": 340,
-              "grossProfit": 12
+              "grossProfit": 82
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPMC235018P5-26",
               "itemName": "MICHELIN 235/50/18 PRIMACY 5 97W (2026)",
               "quantity": 4,
-              "sales": 2160,
-              "netSales": 2160,
+              "sales": 2250,
+              "netSales": 2250,
               "cost": 2240,
-              "grossProfit": -80
+              "grossProfit": 10
             },
             {
               "category": "other",
@@ -6556,7 +6556,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T02:37:07.418Z"
+      "lastCollectedAt": "2026-12-17T02:50:44.268Z"
     },
     "SR": {
       "days": {
@@ -12465,14 +12465,14 @@
           ]
         },
         "2026-12-17": {
-          "documents": 2,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1238.33,
-              "netSales": 1238.33,
+              "sales": 1449.25,
+              "netSales": 1449.25,
               "cost": 1662,
-              "grossProfit": -423.67,
+              "grossProfit": -212.75,
               "quantity": 8
             },
             {
@@ -12485,19 +12485,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 43.32,
-              "netSales": 43.32,
-              "cost": 6.5,
-              "grossProfit": 36.82,
-              "quantity": 2
+              "sales": 437.91,
+              "netSales": 437.91,
+              "cost": 141.15,
+              "grossProfit": 296.76,
+              "quantity": 6
             },
             {
               "key": "other",
-              "sales": 132.35,
-              "netSales": 132.35,
-              "cost": 2.6,
-              "grossProfit": 129.75,
-              "quantity": 14
+              "sales": 237.84,
+              "netSales": 237.84,
+              "cost": 52.6,
+              "grossProfit": 185.24,
+              "quantity": 17
             }
           ],
           "items": [
@@ -12505,87 +12505,127 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 47.26,
-              "netSales": 47.26,
+              "quantity": 3,
+              "sales": 82.98,
+              "netSales": 82.98,
               "cost": 0,
-              "grossProfit": 47.26
+              "grossProfit": 82.98
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 8,
-              "sales": 63.01,
-              "netSales": 63.01,
+              "sales": 73.76,
+              "netSales": 73.76,
               "cost": 0,
-              "grossProfit": 63.01
+              "grossProfit": 73.76
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
-              "quantity": 1,
-              "sales": 27.57,
-              "netSales": 27.57,
+              "quantity": 2,
+              "sales": 170.56,
+              "netSales": 170.56,
               "cost": 0,
-              "grossProfit": 27.57
+              "grossProfit": 170.56
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 55.31,
+              "netSales": 55.31,
+              "cost": 50,
+              "grossProfit": 5.31
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY185515CR1",
               "itemName": "TOYO 185/55/15 82V PXCR1 TOYO TIRES M'SIA (2026)",
               "quantity": 4,
-              "sales": 564.02,
-              "netSales": 564.02,
+              "sales": 660.09,
+              "netSales": 660.09,
               "cost": 720,
-              "grossProfit": -155.98
+              "grossProfit": -59.91
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN195515GS5",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V FR (2026)",
               "quantity": 2,
-              "sales": 217.42,
-              "netSales": 217.42,
+              "sales": 254.45,
+              "netSales": 254.45,
               "cost": 342,
-              "grossProfit": -124.58
+              "grossProfit": -87.55
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT205516CC7-26",
               "itemName": "CONTINENTAL 205/55/16 COMFORT CONTACT CC7 91V CN (2026)",
               "quantity": 2,
-              "sales": 456.89,
-              "netSales": 456.89,
+              "sales": 534.71,
+              "netSales": 534.71,
               "cost": 600,
-              "grossProfit": -143.11
+              "grossProfit": -65.29
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFFLPRO",
+              "itemName": "OIL FILTER PROTON PC121102",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
             },
             {
               "category": "foreman_item",
               "itemCode": "POFPRKN",
               "itemName": "OIL FILTER PERODUA 00R01",
               "quantity": 1,
-              "sales": 15.75,
-              "netSales": 15.75,
+              "sales": 18.44,
+              "netSales": 18.44,
               "cost": 6.5,
-              "grossProfit": 9.25
+              "grossProfit": 11.94
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 165.94,
+              "netSales": 165.94,
+              "cost": 98.15,
+              "grossProfit": 67.79
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
+              "quantity": 1,
+              "sales": 82.97,
+              "netSales": 82.97,
+              "cost": 29,
+              "grossProfit": 53.97
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "TUBELESS VALVE RUBBER",
               "quantity": 4,
-              "sales": 22.08,
-              "netSales": 22.08,
+              "sales": 25.79,
+              "netSales": 25.79,
               "cost": 2.6,
-              "grossProfit": 19.48
+              "grossProfit": 23.19
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T02:37:07.418Z"
+      "lastCollectedAt": "2026-12-17T02:50:44.268Z"
     },
     "ST": {
       "days": {
@@ -16571,15 +16611,15 @@
           "items": []
         },
         "2026-12-17": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 378,
+              "netSales": 378,
+              "cost": 360,
+              "grossProfit": 18,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -16599,18 +16639,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 70,
+              "netSales": 70,
+              "cost": 3.3,
+              "grossProfit": 66.7,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY185515CR1",
+              "itemName": "TOYO 185/55/15 82V PXCR1 TOYO TIRES M'SIA (2026)",
+              "quantity": 2,
+              "sales": 378,
+              "netSales": 378,
+              "cost": 360,
+              "grossProfit": 18
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T02:37:07.418Z"
+      "lastCollectedAt": "2026-12-17T02:50:44.268Z"
     },
     "SK": {
       "days": {
@@ -19805,7 +19886,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T02:37:07.418Z"
+      "lastCollectedAt": "2026-12-17T02:50:44.268Z"
     },
     "KM": {
       "days": {
@@ -20457,8 +20538,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T02:37:07.418Z"
+      "lastCollectedAt": "2026-12-17T02:50:44.268Z"
     }
   },
-  "updatedAt": "2026-12-17T02:37:07.418Z"
+  "updatedAt": "2026-12-17T02:50:44.268Z"
 }
