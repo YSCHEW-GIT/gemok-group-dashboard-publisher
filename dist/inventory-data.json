@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-17T03:25:13.601Z",
+  "updatedAt": "2026-12-17T04:31:41.729Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 230,
-      "quantity": 2177,
-      "stockValue": 439320.62999999995
+      "sku": 229,
+      "quantity": 2191,
+      "stockValue": 442131.92999999993
     },
     {
       "key": "sport-rim",
@@ -50,8 +50,8 @@
       "key": "adj-absorber",
       "name": "Adj Absorber",
       "sku": 81,
-      "quantity": 162,
-      "stockValue": 123038.18
+      "quantity": 161,
+      "stockValue": 122438.18
     },
     {
       "key": "spring",
@@ -70,9 +70,9 @@
     {
       "key": "brake-pad",
       "name": "Brake pad",
-      "sku": 74,
-      "quantity": 254,
-      "stockValue": 12438.35
+      "sku": 75,
+      "quantity": 255,
+      "stockValue": 12558.349999999999
     },
     {
       "key": "brake-pump",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 92,
-      "quantity": 2400,
-      "stockValue": 169412.77999999997
+      "quantity": 2398,
+      "stockValue": 169515.05
     },
     {
       "key": "oil-filter",
@@ -98,9 +98,9 @@
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 660,
-      "quantity": 3502.5,
-      "stockValue": 116158.44999999995
+      "sku": 682,
+      "quantity": 3583.5,
+      "stockValue": 120398.1499999999
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10436,
-      "stockValue": 62506.020000000004
+      "quantity": 10419,
+      "stockValue": 62461.420000000006
     },
     {
       "key": "non-stock-item",
@@ -305,7 +305,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 125,
           "price": 145
         }
@@ -738,7 +738,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 209,
           "price": 230
         }
@@ -1051,8 +1051,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
-          "cost": 256,
+          "quantity": 12,
+          "cost": 243.84,
           "price": 0
         },
         {
@@ -1107,8 +1107,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 9,
-          "cost": 214,
+          "quantity": 29,
+          "cost": 208.12,
           "price": 228
         },
         {
@@ -1127,9 +1127,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "BRIDGESTONE 205/50/16 RE005 (2026)",
+      "name": "BRIDGESTONE 205/50/16 POTENZA RE005 91W TH (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 313.31,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -1395,25 +1404,6 @@
       ]
     },
     {
-      "code": "TPCT195016UC7",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "CONTINENTAL 195/50/16 88V XL UC7 (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 305,
-          "price": 310
-        }
-      ]
-    },
-    {
       "code": "TPCT195016UC7-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -1445,7 +1435,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 34,
+          "quantity": 32,
           "cost": 231,
           "price": 198
         },
@@ -5070,7 +5060,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 23,
+          "quantity": 19,
           "cost": 236,
           "price": 0
         },
@@ -5116,7 +5106,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 5,
           "cost": 289.75,
           "price": 340
         },
@@ -5135,15 +5125,6 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 290,
-          "price": 348
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 2,
           "cost": 290,
           "price": 348
         }
@@ -15082,7 +15063,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 600,
           "price": 688
         }
@@ -18024,6 +18005,25 @@
       ]
     },
     {
+      "code": "NSK1211040",
+      "groupKey": "brake-pad",
+      "groupName": "Brake pad",
+      "brand": "",
+      "name": "BRAKE PAD REAR",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 120,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "OTOPS138S",
       "groupKey": "brake-pad",
       "groupName": "Brake pad",
@@ -20143,7 +20143,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 65,
+          "quantity": 64,
           "cost": 28,
           "price": 0
         },
@@ -20698,7 +20698,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 44,
+          "quantity": 38,
           "cost": 117,
           "price": 0
         },
@@ -20717,7 +20717,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 42,
-          "cost": 115.74,
+          "cost": 118,
           "price": 240
         },
         {
@@ -20725,8 +20725,8 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 5,
-          "cost": 115.74,
+          "quantity": 11,
+          "cost": 118,
           "price": 240
         }
       ]
@@ -20781,7 +20781,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 103,
+          "quantity": 96,
           "cost": 99,
           "price": 0
         },
@@ -20800,7 +20800,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 23,
-          "cost": 98.15,
+          "cost": 100,
           "price": 180
         },
         {
@@ -20808,8 +20808,8 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
-          "cost": 98.15,
+          "quantity": 9,
+          "cost": 100,
           "price": 180
         }
       ]
@@ -20985,8 +20985,8 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
-          "cost": 110.05,
+          "quantity": 7,
+          "cost": 167,
           "price": 0
         }
       ]
@@ -21004,7 +21004,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 34,
+          "quantity": 28,
           "cost": 166,
           "price": 0
         },
@@ -26312,8 +26312,17 @@
       "groupName": "Parts",
       "brand": "",
       "name": "PLATINUM BRAKE PAD IRIZ/PERSONA FRT 6900C",
-      "spec": "79",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 52.8,
+          "price": 68
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -27312,6 +27321,44 @@
       ]
     },
     {
+      "code": "PBPBALZA2252C",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "BLUE DIAMOND BRAKE PAD ALZA/VIOS 2252C-F",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 64,
+          "price": 160
+        }
+      ]
+    },
+    {
+      "code": "PBPBBLM8350C",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "BLUE DIAMOND BRAKE PAD SGA BLM FL FLX FRT 8350C",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 44,
+          "price": 160
+        }
+      ]
+    },
+    {
       "code": "PBPBHA5162CRR",
       "groupKey": "parts",
       "groupName": "PARTS",
@@ -27352,11 +27399,20 @@
     {
       "code": "PBPBHCRZ5168C",
       "groupKey": "parts",
-      "groupName": "PARTS",
+      "groupName": "Parts",
       "brand": "",
-      "name": "BRAKE PAD BLUE DIAMOND HD CRZ/CITY/JAZZ 5168C-F",
-      "spec": "52",
+      "name": "BLUE DIAMOND BRAKE PAD HD CRZ/CITY/JAZZ 5168C-F",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 80,
+          "price": 160
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -27369,13 +27425,60 @@
       ]
     },
     {
+      "code": "PBPBIRIZ6900C",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "BLUE DIAMOND BRAKE PAD IRIZ/PERSONA FRT 6900C",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 72,
+          "price": 160
+        }
+      ]
+    },
+    {
+      "code": "PBPBMYVI0046C",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "BLUE DIAMOND BRAKE PAD MYVI L/BEST CERAMIC 0046C",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 44,
+          "price": 160
+        }
+      ]
+    },
+    {
       "code": "PBPBMYVI0047C",
       "groupKey": "parts",
-      "groupName": "PARTS",
+      "groupName": "Parts",
       "brand": "",
-      "name": "BRAKE PAD 0047MF BLUE DIAMOND MYVI 3RD GENERATION 08-20' FRT",
-      "spec": "52",
+      "name": "BLUE DIAMOND BRAKE PAD MYVI 18 FRT 0047MF",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 68,
+          "price": 180
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -27460,6 +27563,25 @@
           "quantity": 2,
           "cost": 108,
           "price": 140
+        }
+      ]
+    },
+    {
+      "code": "PBPBTYT2274C",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "BLUE DIAMOND BRAKE PAD CERAMIC TYT WISH,ALTIS 2274C FRT",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 80,
+          "price": 180
         }
       ]
     },
@@ -28068,6 +28190,25 @@
           "quantity": 2,
           "cost": 80,
           "price": 160
+        }
+      ]
+    },
+    {
+      "code": "PBPFBK6070F",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD SAGA/WIRA FRT 6070",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 24,
+          "price": 58
         }
       ]
     },
@@ -29486,6 +29627,196 @@
       ]
     },
     {
+      "code": "PBPPAC5100F",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD HD ODYSSEY / ACCORD / CIVIC / CITY FRT 5100M",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 62.4,
+          "price": 78
+        }
+      ]
+    },
+    {
+      "code": "PBPPAC5162RR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM H/ACCORD /CITY BRAKE PAD RR 5162",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 52,
+          "price": 78
+        }
+      ]
+    },
+    {
+      "code": "PBPPAL1288FR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD ALMERA/LIVINA FRT 1288M",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 52,
+          "price": 68
+        }
+      ]
+    },
+    {
+      "code": "PBPPAR0048FR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD ARUZ / RUSH 19 FRT 0048",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 46.4,
+          "price": 78
+        }
+      ]
+    },
+    {
+      "code": "PBPPAT0103FR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD ATIVA / ALZA TYT VELOZ FRT 0103M",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 64,
+          "price": 88
+        }
+      ]
+    },
+    {
+      "code": "PBPPAX0104FR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD AXIA 23 TYT 0104M",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 60,
+          "price": 78
+        }
+      ]
+    },
+    {
+      "code": "PBPPCRV5900F",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD HONDA CRV 5900M",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 60,
+          "price": 78
+        }
+      ]
+    },
+    {
+      "code": "PBPPCV2406RR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD CIVIC RR 2406S",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 68,
+          "price": 78
+        }
+      ]
+    },
+    {
+      "code": "PBPPES2265FR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD ESTIMA FRT 2265M",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 68,
+          "price": 78
+        }
+      ]
+    },
+    {
+      "code": "PBPPHRV5214F",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD HD HRV / ODYSSEY / ACCORT FRT 5214",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 88,
+          "price": 118
+        }
+      ]
+    },
+    {
       "code": "PBPPLT2343",
       "groupKey": "parts",
       "groupName": "PARTS",
@@ -29942,13 +30273,41 @@
       ]
     },
     {
+      "code": "PBPPM0045F",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD MYVI OLD FRT 0045-M",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 28,
+          "price": 58
+        }
+      ]
+    },
+    {
       "code": "PBPPM0046F",
       "groupKey": "parts",
       "groupName": "Parts",
       "brand": "",
       "name": "PLATINUM BRAKE PAD MYVI L/B /AXIA FRT 0046",
-      "spec": "79",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 6,
+          "cost": 32,
+          "price": 58
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -29966,8 +30325,17 @@
       "groupName": "Parts",
       "brand": "",
       "name": "PLATINUM BRAKE PAD MYVI 18 FRT 0047 FRT",
-      "spec": "79",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 6,
+          "cost": 41.6,
+          "price": 68
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -30004,8 +30372,17 @@
       "groupName": "Parts",
       "brand": "",
       "name": "PLATINUM BRAKE PAD HONDA CITY FRT 5168M/F",
-      "spec": "79",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 54.4,
+          "price": 68
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -30018,13 +30395,79 @@
       ]
     },
     {
+      "code": "PBPPSBLM8350F",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD SAGA BLM/FLX 8350-F",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 36,
+          "price": 58
+        }
+      ]
+    },
+    {
+      "code": "PBPPTYT2274FR",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD TYT WISH,ALTIS FRT 2274M",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 57.6,
+          "price": 78
+        }
+      ]
+    },
+    {
+      "code": "PBPPVIOS2183",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD VIOS NCP42 FRT 2183M",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 40,
+          "price": 58
+        }
+      ]
+    },
+    {
       "code": "PBPPVIOS2252F",
       "groupKey": "parts",
       "groupName": "Parts",
       "brand": "",
       "name": "PLATINUM BRAKE PAD VIOS/ALZA 2252F",
-      "spec": "79",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 5,
+          "cost": 52,
+          "price": 68
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -30039,11 +30482,20 @@
     {
       "code": "PBPPVIOS2253F",
       "groupKey": "parts",
-      "groupName": "PARTS",
+      "groupName": "Parts",
       "brand": "",
-      "name": "PLATINUM BRAKE PAD VIOS NCP93/150 G-SPEC FRT 2253F",
-      "spec": "52",
+      "name": "PLATINUM BRAKE PAD VIOS NCP93/150 2253F",
+      "spec": "78",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 52.8,
+          "price": 68
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -30052,6 +30504,44 @@
           "quantity": 3,
           "cost": 52.8,
           "price": 105
+        }
+      ]
+    },
+    {
+      "code": "PBPPWJ6090F",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD WAJA ALZA OLD FRT 6090",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 33.6,
+          "price": 58
+        }
+      ]
+    },
+    {
+      "code": "PBPVIVA6100F",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "PLATINUM BRAKE PAD PRD VIVA FRT CD6100",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 32,
+          "price": 58
         }
       ]
     },
@@ -30504,7 +30994,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 8,
           "cost": 47,
           "price": 100
         }
@@ -32396,7 +32886,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 38,
+          "quantity": 37,
           "cost": 9.5,
           "price": 25
         }
@@ -53248,7 +53738,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 13,
           "cost": 3.5,
           "price": 35
         },
@@ -55122,7 +55612,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 10,
           "cost": 16.5,
           "price": 100
         },
@@ -57184,7 +57674,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 275,
+          "quantity": 273,
           "cost": 0.65,
           "price": 7
         },
@@ -57221,7 +57711,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 125,
+          "quantity": 117,
           "cost": 1.65,
           "price": 10
         },
@@ -57239,7 +57729,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 280,
+          "quantity": 276,
           "cost": 1.65,
           "price": 10
         },
