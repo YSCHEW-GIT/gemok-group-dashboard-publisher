@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-17T02:18:26.705Z",
+  "updatedAt": "2026-12-17T03:25:13.601Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 230,
-      "quantity": 2193,
-      "stockValue": 441614.62999999995
+      "quantity": 2177,
+      "stockValue": 439320.62999999995
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
       "sku": 418,
-      "quantity": 728,
-      "stockValue": 429981.25999999995
+      "quantity": 730,
+      "stockValue": 431281.25999999995
     },
     {
       "key": "absorber",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 92,
-      "quantity": 2404,
-      "stockValue": 169666.93
+      "quantity": 2400,
+      "stockValue": 169412.77999999997
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 191,
-      "stockValue": 1631
+      "quantity": 189,
+      "stockValue": 1617
     },
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 661,
-      "quantity": 3507.5,
-      "stockValue": 116292.94999999995
+      "sku": 660,
+      "quantity": 3502.5,
+      "stockValue": 116158.44999999995
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10452,
-      "stockValue": 62524.420000000006
+      "quantity": 10436,
+      "stockValue": 62506.020000000004
     },
     {
       "key": "non-stock-item",
@@ -833,7 +833,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 198,
           "price": 0
         }
@@ -1492,7 +1492,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 14,
           "cost": 267,
           "price": 258
         }
@@ -1608,6 +1608,15 @@
           "quantity": 8,
           "cost": 382,
           "price": 420
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 382,
+          "price": 420
         }
       ]
     },
@@ -1652,7 +1661,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 300,
           "price": 290
         }
@@ -2296,7 +2305,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 14,
           "cost": 171,
           "price": 138
         },
@@ -2744,12 +2753,12 @@
       "stockRows": [
         {
           "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
+          "store": "ST",
+          "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 560,
-          "price": 0
+          "cost": 561,
+          "price": 698
         }
       ]
     },
@@ -2888,16 +2897,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
-          "cost": 180,
-          "price": 179
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 180,
           "price": 179
         }
@@ -4689,7 +4689,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 12,
           "cost": 85,
           "price": 0
         },
@@ -9541,6 +9541,15 @@
           "quantity": 2,
           "cost": 650,
           "price": 650
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 650,
+          "price": 488
         },
         {
           "rowKey": "default#1",
@@ -20134,7 +20143,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 66,
+          "quantity": 65,
           "cost": 28,
           "price": 0
         },
@@ -20152,7 +20161,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 50,
+          "quantity": 49,
           "cost": 29,
           "price": 100
         },
@@ -20772,7 +20781,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 104,
+          "quantity": 103,
           "cost": 99,
           "price": 0
         },
@@ -20790,7 +20799,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 24,
+          "quantity": 23,
           "cost": 98.15,
           "price": 180
         },
@@ -22182,7 +22191,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 7.5,
           "price": 25
         }
@@ -22286,7 +22295,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 9,
           "cost": 6.5,
           "price": 25
         },
@@ -32727,7 +32736,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 19,
+          "quantity": 18,
           "cost": 6.5,
           "price": 25
         },
@@ -34161,25 +34170,6 @@
           "location": "",
           "quantity": 6,
           "cost": 8.4,
-          "price": 0
-        }
-      ]
-    },
-    {
-      "code": "PSPZRIK22",
-      "groupKey": "parts",
-      "groupName": "Parts",
-      "brand": "",
-      "name": "ZERO SPARK PLUG IRIDIUM IK22 TYT PERODUA HD",
-      "spec": "79",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 32,
           "price": 0
         }
       ]
@@ -57176,7 +57166,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 456,
+          "quantity": 452,
           "cost": 0.65,
           "price": 7
         },
@@ -57194,7 +57184,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 279,
+          "quantity": 275,
           "cost": 0.65,
           "price": 7
         },
@@ -57231,7 +57221,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 131,
+          "quantity": 125,
           "cost": 1.65,
           "price": 10
         },
@@ -57258,7 +57248,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 951,
+          "quantity": 949,
           "cost": 1.65,
           "price": 10
         }
