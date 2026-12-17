@@ -6460,19 +6460,19 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 6932,
-              "netSales": 6932,
-              "cost": 6700,
-              "grossProfit": 232,
-              "quantity": 26
+              "sales": 7254,
+              "netSales": 7254,
+              "cost": 7226,
+              "grossProfit": 28,
+              "quantity": 28
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 1430,
+              "netSales": 1430,
+              "cost": 1200,
+              "grossProfit": 230,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -6484,33 +6484,43 @@
             },
             {
               "key": "other",
-              "sales": 408,
-              "netSales": 390.24,
-              "cost": 25.7,
-              "grossProfit": 364.54,
-              "quantity": 53
+              "sales": 768,
+              "netSales": 742.84,
+              "cost": 87.6,
+              "grossProfit": 655.24,
+              "quantity": 90
             }
           ],
           "items": [
             {
+              "category": "sport_rim",
+              "itemCode": "SIMPHB1751TC105X",
+              "itemName": "SPORT RIM 18X8.5 5X114 ET38 HYPER BLACK - TC105X",
+              "quantity": 1,
+              "sales": 1430,
+              "netSales": 1430,
+              "cost": 1200,
+              "grossProfit": 230
+            },
+            {
               "category": "other",
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
-              "quantity": 3,
-              "sales": 80,
-              "netSales": 74.08,
+              "quantity": 4,
+              "sales": 120,
+              "netSales": 111.12,
               "cost": 0,
-              "grossProfit": 74.08
+              "grossProfit": 111.12
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 26,
-              "sales": 100,
-              "netSales": 92.6,
+              "quantity": 32,
+              "sales": 160,
+              "netSales": 148.16,
               "cost": 0,
-              "grossProfit": 92.6
+              "grossProfit": 148.16
             },
             {
               "category": "other",
@@ -6526,11 +6536,11 @@
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V (2026)",
-              "quantity": 4,
-              "sales": 792,
-              "netSales": 792,
-              "cost": 944,
-              "grossProfit": -152
+              "quantity": 8,
+              "sales": 1584,
+              "netSales": 1584,
+              "cost": 1888,
+              "grossProfit": -304
             },
             {
               "category": "passenger_tire",
@@ -6575,7 +6585,7 @@
             {
               "category": "passenger_tire",
               "itemCode": "TPCT195515CC7",
-              "itemName": "CONTINENTAL 195/55/15 CC7 (2026)",
+              "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V CN (2026)",
               "quantity": 2,
               "sales": 446,
               "netSales": 446,
@@ -6601,16 +6611,6 @@
               "netSales": 330,
               "cost": 250,
               "grossProfit": 80
-            },
-            {
-              "category": "passenger_tire",
-              "itemCode": "TPAT215017X86-26",
-              "itemName": "ATLANDER 215/50/17 XSPORT-86 BSW 95W TH (2026)",
-              "quantity": 2,
-              "sales": 470,
-              "netSales": 470,
-              "cost": 418,
-              "grossProfit": 52
             },
             {
               "category": "foreman_item",
@@ -6684,8 +6684,18 @@
             },
             {
               "category": "other",
+              "itemCode": "MNRWRY150BLK",
+              "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
+              "quantity": 20,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 40,
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
               "itemCode": "MVLRUB",
-              "itemName": "TUBELESS VALVE RUBBER",
+              "itemName": "Tubeless Valve-Rubber",
               "quantity": 4,
               "sales": 28,
               "netSales": 28,
@@ -6696,17 +6706,27 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 14,
-              "sales": 140,
-              "netSales": 140,
-              "cost": 23.1,
-              "grossProfit": 116.9
+              "quantity": 20,
+              "sales": 200,
+              "netSales": 200,
+              "cost": 33,
+              "grossProfit": 167
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7360",
+              "itemName": "RINGCONE 7360 (CH12) - AVANZA SYLPHY",
+              "quantity": 4,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 12,
+              "grossProfit": 88
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T04:34:59.558Z"
+      "lastCollectedAt": "2026-12-17T04:41:35.393Z"
     },
     "SR": {
       "days": {
@@ -16861,7 +16881,7 @@
           "items": []
         },
         "2026-12-17": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -16881,11 +16901,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 180,
+              "netSales": 180,
+              "cost": 106.5,
+              "grossProfit": 73.5,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -16938,6 +16958,26 @@
               "grossProfit": 18
             },
             {
+              "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "OIL FILTER PERODUA 00R01",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 100,
+              "grossProfit": 80
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
@@ -16951,7 +16991,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T04:34:59.558Z"
+      "lastCollectedAt": "2026-12-17T04:41:35.393Z"
     },
     "SK": {
       "days": {
@@ -20146,7 +20186,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T04:34:59.558Z"
+      "lastCollectedAt": "2026-12-17T04:41:35.393Z"
     },
     "KM": {
       "days": {
@@ -20798,8 +20838,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-17T04:34:59.558Z"
+      "lastCollectedAt": "2026-12-17T04:41:35.393Z"
     }
   },
-  "updatedAt": "2026-12-17T04:34:59.558Z"
+  "updatedAt": "2026-12-17T04:41:35.393Z"
 }
