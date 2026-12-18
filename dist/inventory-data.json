@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-18T09:20:11.664Z",
+  "updatedAt": "2026-12-18T10:26:14.166Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 232,
-      "quantity": 2215,
-      "stockValue": 447608.38999999996
+      "quantity": 2203,
+      "stockValue": 445534.38999999996
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 429,
-      "quantity": 738,
-      "stockValue": 441417.26
+      "sku": 436,
+      "quantity": 747,
+      "stockValue": 448767.26
     },
     {
       "key": "absorber",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 92,
-      "quantity": 2396,
-      "stockValue": 168459.25
+      "quantity": 2395,
+      "stockValue": 168289.25
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 238,
-      "stockValue": 2087
+      "quantity": 237,
+      "stockValue": 2078.5
     },
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 687,
-      "quantity": 3890.5,
-      "stockValue": 127294.24999999993
+      "sku": 688,
+      "quantity": 3889.5,
+      "stockValue": 127276.24999999993
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 11372,
-      "stockValue": 63958.14
+      "quantity": 11360,
+      "stockValue": 63938.340000000004
     },
     {
       "key": "non-stock-item",
@@ -2707,7 +2707,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 37,
+          "quantity": 35,
           "cost": 135,
           "price": 0
         }
@@ -2971,7 +2971,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 8,
           "cost": 179,
           "price": 0
         }
@@ -3281,7 +3281,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 14,
           "cost": 200,
           "price": 0
         },
@@ -3384,7 +3384,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 259,
           "price": 288
         }
@@ -4884,7 +4884,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 85,
           "price": 88
         },
@@ -9544,6 +9544,25 @@
       ]
     },
     {
+      "code": "SR156541ET40-CR-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 CANDY RED (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR156541ET40-DB-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -9651,9 +9670,18 @@
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
       "brand": "",
-      "name": "SPORT RIM 15X6.5 4X100 ET40 DARK HYPER BRONZE FF11565A52 (TE37)",
-      "spec": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 DARK HYPER BRONZE (TE37)",
+      "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -9681,6 +9709,25 @@
           "quantity": 1,
           "cost": 750,
           "price": 488
+        }
+      ]
+    },
+    {
+      "code": "SR156541ET40-GB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 GLOSS BLACK (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
         }
       ]
     },
@@ -9856,6 +9903,25 @@
       ]
     },
     {
+      "code": "SR156541ET40-HBZ-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 HYPER BRONZE (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR156541ET40-HS-BBS",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -9983,9 +10049,18 @@
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
       "brand": "",
-      "name": "SPORT RIM 15X6.5 4X100 ET40 NEW GUNMETAL FF11565A47 (TE37)",
-      "spec": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 NEW GUNMETAL (TE37)",
+      "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -12635,6 +12710,82 @@
           "quantity": 1,
           "cost": 940,
           "price": 688
+        }
+      ]
+    },
+    {
+      "code": "SR16741ET40-DHB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 16X7 4X100 ET40 DARK HYPER BRONZE (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 900,
+          "price": 788
+        }
+      ]
+    },
+    {
+      "code": "SR16741ET40-GB-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 16X7 4X100 ET40 GLOSS BLACK (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 900,
+          "price": 788
+        }
+      ]
+    },
+    {
+      "code": "SR16741ET40-HBZ-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 16X7 4X100 ET40 HYPER BRONZE (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 900,
+          "price": 788
+        }
+      ]
+    },
+    {
+      "code": "SR16741ET40-NGM-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 16X7 4X100 ET40 NEW GUNMETAL (TE37)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 900,
+          "price": 788
         }
       ]
     },
@@ -21259,7 +21410,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 170,
           "price": 270
         }
@@ -22502,7 +22653,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 27,
+          "quantity": 26,
           "cost": 8.5,
           "price": 25
         }
@@ -24497,7 +24648,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 15,
           "price": 45
         }
@@ -25579,7 +25730,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 6,
           "cost": 28,
           "price": 40
         }
@@ -25988,6 +26139,25 @@
           "quantity": 2,
           "cost": 16,
           "price": 48
+        }
+      ]
+    },
+    {
+      "code": "PAFTYT31120",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "AIR FILTER TYT ESTIMA ACR50/GSR50/GSR55, ALPHARD/VELLFIRE ANH20/ANH25/GGH20, RAV4 ACA30, MARK X ZIA ANA10 (BNC AFT-17801-31120)",
+      "spec": "83",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 25,
+          "price": 45
         }
       ]
     },
@@ -58631,7 +58801,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 505,
+          "quantity": 497,
           "cost": 1.65,
           "price": 10
         },
@@ -58640,7 +58810,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 235,
+          "quantity": 233,
           "cost": 1.65,
           "price": 10
         },
@@ -58658,7 +58828,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 919,
+          "quantity": 917,
           "cost": 1.65,
           "price": 10
         }
