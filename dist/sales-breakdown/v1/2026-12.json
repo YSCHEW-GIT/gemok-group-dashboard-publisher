@@ -7074,7 +7074,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
+      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
     },
     "SR": {
       "days": {
@@ -13372,15 +13372,15 @@
           ]
         },
         "2026-12-18": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 636,
-              "netSales": 636,
-              "cost": 734,
-              "grossProfit": -98,
-              "quantity": 4
+              "sales": 816,
+              "netSales": 816,
+              "cost": 937,
+              "grossProfit": -121,
+              "quantity": 5
             },
             {
               "key": "sport_rim",
@@ -13400,11 +13400,11 @@
             },
             {
               "key": "other",
-              "sales": 114,
-              "netSales": 114,
-              "cost": 1.3,
-              "grossProfit": 112.7,
-              "quantity": 8
+              "sales": 124,
+              "netSales": 124,
+              "cost": 2.95,
+              "grossProfit": 121.05,
+              "quantity": 9
             }
           ],
           "items": [
@@ -13449,6 +13449,16 @@
               "grossProfit": -66
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPCT176514CC7",
+              "itemName": "CONTINENTAL 175/65/14 CC7 82H CN (2026)",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 203,
+              "grossProfit": -23
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "TUBELESS VALVE RUBBER",
@@ -13457,12 +13467,22 @@
               "netSales": 14,
               "cost": 1.3,
               "grossProfit": 12.7
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 1.65,
+              "grossProfit": 8.35
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
+      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
     },
     "ST": {
       "days": {
@@ -17907,7 +17927,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
+      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
     },
     "SK": {
       "days": {
@@ -21312,7 +21332,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
+      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
     },
     "KM": {
       "days": {
@@ -22002,8 +22022,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
+      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
     }
   },
-  "updatedAt": "2026-12-18T02:17:08.053Z"
+  "updatedAt": "2026-12-18T02:23:44.146Z"
 }
