@@ -7035,15 +7035,15 @@
           ]
         },
         "2026-12-18": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 552,
+              "netSales": 552,
+              "cost": 664,
+              "grossProfit": -112,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -7063,18 +7063,49 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 70,
+              "netSales": 64.82,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 64.82,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 27.78,
+              "cost": 0,
+              "grossProfit": 27.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN176514GC5-26",
+              "itemName": "GENERAL 175/65/14 ALTIMAX GC5 82H CN (2026)",
+              "quantity": 4,
+              "sales": 552,
+              "netSales": 552,
+              "cost": 664,
+              "grossProfit": -112
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
+      "lastCollectedAt": "2026-12-18T02:29:49.243Z"
     },
     "SR": {
       "days": {
@@ -13372,7 +13403,7 @@
           ]
         },
         "2026-12-18": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -13392,11 +13423,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 180,
+              "netSales": 180,
+              "cost": 106.5,
+              "grossProfit": 73.5,
+              "quantity": 2
             },
             {
               "key": "other",
@@ -13459,6 +13490,26 @@
               "grossProfit": -23
             },
             {
+              "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "OIL FILTER PERODUA 00R01",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 100,
+              "grossProfit": 80
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "TUBELESS VALVE RUBBER",
@@ -13482,7 +13533,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
+      "lastCollectedAt": "2026-12-18T02:29:49.243Z"
     },
     "ST": {
       "days": {
@@ -17927,7 +17978,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
+      "lastCollectedAt": "2026-12-18T02:29:49.243Z"
     },
     "SK": {
       "days": {
@@ -21332,7 +21383,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
+      "lastCollectedAt": "2026-12-18T02:29:49.243Z"
     },
     "KM": {
       "days": {
@@ -22022,8 +22073,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:23:44.146Z"
+      "lastCollectedAt": "2026-12-18T02:29:49.243Z"
     }
   },
-  "updatedAt": "2026-12-18T02:23:44.146Z"
+  "updatedAt": "2026-12-18T02:29:49.243Z"
 }
