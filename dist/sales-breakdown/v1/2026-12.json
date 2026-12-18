@@ -7035,15 +7035,15 @@
           ]
         },
         "2026-12-18": {
-          "documents": 5,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1838,
-              "netSales": 1838,
-              "cost": 1840,
-              "grossProfit": -2,
-              "quantity": 10
+              "sales": 2150,
+              "netSales": 2150,
+              "cost": 2144,
+              "grossProfit": 6,
+              "quantity": 14
             },
             {
               "key": "sport_rim",
@@ -7063,11 +7063,11 @@
             },
             {
               "key": "other",
-              "sales": 690,
-              "netSales": 672.98,
+              "sales": 760,
+              "netSales": 737.8,
               "cost": 83.6,
-              "grossProfit": 589.38,
-              "quantity": 65
+              "grossProfit": 654.2,
+              "quantity": 70
             }
           ],
           "items": [
@@ -7105,21 +7105,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 30,
-              "netSales": 27.78,
+              "quantity": 4,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 55.56
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 18,
-              "sales": 120,
-              "netSales": 111.12,
+              "quantity": 22,
+              "sales": 160,
+              "netSales": 148.16,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 148.16
             },
             {
               "category": "other",
@@ -7130,6 +7130,16 @@
               "netSales": 74.08,
               "cost": 0,
               "grossProfit": 74.08
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 4,
+              "sales": 312,
+              "netSales": 312,
+              "cost": 304,
+              "grossProfit": 8
             },
             {
               "category": "passenger_tire",
@@ -7205,7 +7215,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:20:46.393Z"
+      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
     },
     "SR": {
       "days": {
@@ -13653,7 +13663,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:20:46.393Z"
+      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
     },
     "ST": {
       "days": {
@@ -18168,7 +18178,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:20:46.393Z"
+      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
     },
     "SK": {
       "days": {
@@ -21583,7 +21593,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:20:46.393Z"
+      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
     },
     "KM": {
       "days": {
@@ -22273,8 +22283,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:20:46.393Z"
+      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
     }
   },
-  "updatedAt": "2026-12-18T03:20:46.393Z"
+  "updatedAt": "2026-12-18T03:26:54.572Z"
 }
