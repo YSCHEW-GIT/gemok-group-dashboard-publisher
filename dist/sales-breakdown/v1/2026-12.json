@@ -7074,7 +7074,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:10:31.695Z"
+      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
     },
     "SR": {
       "days": {
@@ -13462,7 +13462,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:10:31.695Z"
+      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
     },
     "ST": {
       "days": {
@@ -17837,15 +17837,15 @@
           ]
         },
         "2026-12-18": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 156,
+              "netSales": 156,
+              "cost": 154,
+              "grossProfit": 2,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -17865,18 +17865,49 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 50,
+              "netSales": 50,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 50,
+              "quantity": 3
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 2,
+              "sales": 156,
+              "netSales": 156,
+              "cost": 154,
+              "grossProfit": 2
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:10:31.695Z"
+      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
     },
     "SK": {
       "days": {
@@ -21211,14 +21242,14 @@
           ]
         },
         "2026-12-18": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 230,
-              "netSales": 230,
+              "sales": 240,
+              "netSales": 240,
               "cost": 180,
-              "grossProfit": 50,
+              "grossProfit": 60,
               "quantity": 1
             },
             {
@@ -21239,11 +21270,11 @@
             },
             {
               "key": "other",
-              "sales": 10,
-              "netSales": 10,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 10,
-              "quantity": 1
+              "grossProfit": 80,
+              "quantity": 6
             }
           ],
           "items": [
@@ -21251,27 +21282,37 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "quantity": 5,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY185516CR1-26",
               "itemName": "TOYO 185/55/16 PXCR1 (2026)",
               "quantity": 1,
-              "sales": 230,
-              "netSales": 230,
+              "sales": 240,
+              "netSales": 240,
               "cost": 180,
-              "grossProfit": 50
+              "grossProfit": 60
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:10:31.695Z"
+      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
     },
     "KM": {
       "days": {
@@ -21961,8 +22002,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:10:31.695Z"
+      "lastCollectedAt": "2026-12-18T02:17:08.053Z"
     }
   },
-  "updatedAt": "2026-12-18T02:10:31.695Z"
+  "updatedAt": "2026-12-18T02:17:08.053Z"
 }
