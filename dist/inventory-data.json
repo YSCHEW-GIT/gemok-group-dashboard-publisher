@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-18T08:14:09.711Z",
+  "updatedAt": "2026-12-18T09:20:11.664Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 231,
-      "quantity": 2200,
-      "stockValue": 444858.38999999996
+      "sku": 232,
+      "quantity": 2215,
+      "stockValue": 447608.38999999996
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 430,
-      "quantity": 739,
-      "stockValue": 442136.26
+      "sku": 429,
+      "quantity": 738,
+      "stockValue": 441417.26
     },
     {
       "key": "absorber",
@@ -50,8 +50,8 @@
       "key": "adj-absorber",
       "name": "Adj Absorber",
       "sku": 81,
-      "quantity": 161,
-      "stockValue": 122438.18
+      "quantity": 160,
+      "stockValue": 121538.18
     },
     {
       "key": "spring",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 92,
-      "quantity": 2397,
-      "stockValue": 168559.25
+      "quantity": 2396,
+      "stockValue": 168459.25
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 239,
-      "stockValue": 2095.5
+      "quantity": 238,
+      "stockValue": 2087
     },
     {
       "key": "parts",
       "name": "Parts",
       "sku": 687,
-      "quantity": 3891.5,
-      "stockValue": 127309.24999999993
+      "quantity": 3890.5,
+      "stockValue": 127294.24999999993
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 800,
-      "quantity": 2003,
-      "stockValue": 184162.75
+      "sku": 801,
+      "quantity": 2004,
+      "stockValue": 184362.75
     },
     {
       "key": "used-tayar",
@@ -148,15 +148,15 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 11390,
-      "stockValue": 64053.590000000004
+      "quantity": 11372,
+      "stockValue": 63958.14
     },
     {
       "key": "non-stock-item",
       "name": "Non-Stock Item",
-      "sku": 11,
-      "quantity": 40,
-      "stockValue": 5035
+      "sku": 10,
+      "quantity": 22,
+      "stockValue": 2029
     },
     {
       "key": "tool-and-stationery",
@@ -522,7 +522,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 178,
           "price": 190
         }
@@ -798,6 +798,15 @@
           "quantity": 4,
           "cost": 208,
           "price": 230
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 208,
+          "price": 230
         }
       ]
     },
@@ -956,7 +965,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 250,
           "price": 290
         }
@@ -1050,7 +1059,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 212,
           "price": 218
         }
@@ -2141,6 +2150,25 @@
       ]
     },
     {
+      "code": "TPGN176514ALTGC5-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "GENERAL 175/65/14 ALTIMAX GC5 82H TL(2026)",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SK",
+          "company": "G Tayar",
+          "location": "",
+          "quantity": 18,
+          "cost": 167,
+          "price": 138
+        }
+      ]
+    },
+    {
       "code": "TPGN176514GC5-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -2218,7 +2246,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 13,
+          "quantity": 9,
           "cost": 173,
           "price": 148
         }
@@ -2237,7 +2265,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 14,
           "cost": 172,
           "price": 0
         }
@@ -3121,7 +3149,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 9,
           "cost": 233,
           "price": 268
         }
@@ -3309,7 +3337,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 199,
           "price": 208
         }
@@ -3347,8 +3375,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
-          "cost": 260,
+          "quantity": 4,
+          "cost": 259,
           "price": 288
         },
         {
@@ -3357,7 +3385,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 260,
+          "cost": 259,
           "price": 288
         }
       ]
@@ -7765,25 +7793,6 @@
           "quantity": 1,
           "cost": 850,
           "price": 688
-        }
-      ]
-    },
-    {
-      "code": "SIMPHB158HCE28",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SP/RIM 15X6.5 8X100/114.3 ET40 HYPER BRONZE CE28 1108A-03754",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 719,
-          "price": 739
         }
       ]
     },
@@ -16462,7 +16471,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 900,
           "price": 960
         }
@@ -21120,7 +21129,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 19,
+          "quantity": 18,
           "cost": 100,
           "price": 180
         },
@@ -22484,7 +22493,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 10,
           "cost": 8.5,
           "price": 25
         },
@@ -24479,7 +24488,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 15,
           "price": 45
         },
@@ -52783,6 +52792,25 @@
       ]
     },
     {
+      "code": "US2621722",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -54648,7 +54676,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 89,
+          "quantity": 87,
           "cost": 3.5,
           "price": 35
         }
@@ -55526,7 +55554,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 304,
+          "quantity": 324,
           "cost": 2,
           "price": 150
         },
@@ -55535,7 +55563,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 20,
           "cost": 40,
           "price": 130
         }
@@ -55723,7 +55751,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 200,
+          "quantity": 180,
           "cost": 2,
           "price": 150
         },
@@ -57482,7 +57510,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 12,
           "price": 100
         }
@@ -58603,7 +58631,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 514,
+          "quantity": 505,
           "cost": 1.65,
           "price": 10
         },
@@ -58630,7 +58658,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 923,
+          "quantity": 919,
           "cost": 1.65,
           "price": 10
         }
@@ -58658,7 +58686,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 7,
           "cost": 15,
           "price": 50
         }
@@ -59276,25 +59304,6 @@
           "quantity": 1,
           "cost": 135,
           "price": 270
-        }
-      ]
-    },
-    {
-      "code": "TPGN176514ALTGC5-26",
-      "groupKey": "non-stock-item",
-      "groupName": "Non-Stock Item",
-      "brand": "",
-      "name": "GENERAL 175/65/14 ALTIMAX GC5 82H TL(2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SK",
-          "company": "G Tayar",
-          "location": "",
-          "quantity": 18,
-          "cost": 167,
-          "price": 138
         }
       ]
     },
