@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-18T10:26:14.166Z",
+  "updatedAt": "2026-12-18T11:32:16.835Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 232,
-      "quantity": 2203,
-      "stockValue": 445534.38999999996
+      "quantity": 2199,
+      "stockValue": 444848.38999999996
     },
     {
       "key": "sport-rim",
@@ -84,16 +84,16 @@
     {
       "key": "oil",
       "name": "Oil",
-      "sku": 92,
-      "quantity": 2395,
-      "stockValue": 168289.25
+      "sku": 97,
+      "quantity": 2514,
+      "stockValue": 182171.25
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 237,
-      "stockValue": 2078.5
+      "quantity": 236,
+      "stockValue": 2069
     },
     {
       "key": "parts",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 11360,
-      "stockValue": 63938.340000000004
+      "quantity": 11356,
+      "stockValue": 63931.740000000005
     },
     {
       "key": "non-stock-item",
@@ -2971,7 +2971,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 6,
           "cost": 179,
           "price": 0
         }
@@ -3215,7 +3215,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 12,
           "cost": 164,
           "price": 168
         }
@@ -21167,6 +21167,101 @@
       ]
     },
     {
+      "code": "OEPN0W20SE",
+      "groupKey": "oil",
+      "groupName": "Oil",
+      "brand": "",
+      "name": "PETRONAS 0W20 SYNTIUM SUPREME E FULLY SYNTHETIC ENG OIL",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 20,
+          "cost": 135,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "OEPN0W20SE3.5L",
+      "groupKey": "oil",
+      "groupName": "Oil",
+      "brand": "",
+      "name": "PETRONAS 0W20 SYNTIUM SUPREME E 3.5L FULLY SYNTHETIC ENG OIL",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 20,
+          "cost": 105,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "OEPN10W40PDM",
+      "groupKey": "oil",
+      "groupName": "Oil",
+      "brand": "",
+      "name": "PETRONAS 10W40 SYNTIUM PRIME DM SEMI SYNTHETIC ENG OIL",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 40,
+          "cost": 90,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "OEPN5W30SE",
+      "groupKey": "oil",
+      "groupName": "Oil",
+      "brand": "",
+      "name": "PETRONAS 5W30 SYNTIUM SUPREME E FULLY SYNTHETIC ENG OIL",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 20,
+          "cost": 140,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "OEPN5W40SAV",
+      "groupKey": "oil",
+      "groupName": "Oil",
+      "brand": "",
+      "name": "PETRONAS 5W40 SYNTIUM SUPREME AV FULLY SYNTHETIC ENG OIL",
+      "spec": "78",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 20,
+          "cost": 140,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "OETL0W20Q9000",
       "groupKey": "oil",
       "groupName": "Oil",
@@ -21197,7 +21292,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 41,
+          "quantity": 40,
           "cost": 118,
           "price": 240
         },
@@ -22625,7 +22720,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 22,
+          "quantity": 21,
           "cost": 9.5,
           "price": 25
         }
@@ -58801,7 +58896,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 497,
+          "quantity": 495,
           "cost": 1.65,
           "price": 10
         },
@@ -58828,7 +58923,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 917,
+          "quantity": 915,
           "cost": 1.65,
           "price": 10
         }
