@@ -7035,7 +7035,7 @@
           ]
         },
         "2026-12-18": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -7047,11 +7047,11 @@
             },
             {
               "key": "sport_rim",
-              "sales": 588,
-              "netSales": 588,
-              "cost": 720,
-              "grossProfit": -132,
-              "quantity": 1
+              "sales": 2088,
+              "netSales": 2088,
+              "cost": 2270,
+              "grossProfit": -182,
+              "quantity": 5
             },
             {
               "key": "foreman_item",
@@ -7063,14 +7063,24 @@
             },
             {
               "key": "other",
-              "sales": 270,
-              "netSales": 255.94,
-              "cost": 13.2,
-              "grossProfit": 242.74,
-              "quantity": 21
+              "sales": 600,
+              "netSales": 580.02,
+              "cost": 71.8,
+              "grossProfit": 508.22,
+              "quantity": 54
             }
           ],
           "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "SIMPGB1851ET40",
+              "itemName": "SPORT RIM 18X8.5 5X114 ET38 GLOSS BLACK -CE28",
+              "quantity": 4,
+              "sales": 1500,
+              "netSales": 1500,
+              "cost": 1550,
+              "grossProfit": -50
+            },
             {
               "category": "sport_rim",
               "itemCode": "SIMHB1541RE30",
@@ -7095,11 +7105,21 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 10,
-              "sales": 100,
-              "netSales": 92.6,
+              "quantity": 14,
+              "sales": 140,
+              "netSales": 129.64,
               "cost": 0,
-              "grossProfit": 92.6
+              "grossProfit": 129.64
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
             },
             {
               "category": "passenger_tire",
@@ -7123,19 +7143,39 @@
             },
             {
               "category": "other",
+              "itemCode": "MNRWRY150BLK",
+              "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
+              "quantity": 20,
+              "sales": 110,
+              "netSales": 110,
+              "cost": 40,
+              "grossProfit": 70
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 8,
-              "sales": 80,
-              "netSales": 80,
-              "cost": 13.2,
-              "grossProfit": 66.8
+              "quantity": 12,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 19.8,
+              "grossProfit": 100.2
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7364",
+              "itemName": "RINGCONE 7364 (CH10) - HONDA ACCORD CIVIC STREAM ODC",
+              "quantity": 4,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 12,
+              "grossProfit": 88
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:56:15.119Z"
+      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
     },
     "SR": {
       "days": {
@@ -13583,7 +13623,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:56:15.119Z"
+      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
     },
     "ST": {
       "days": {
@@ -17962,11 +18002,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 156,
-              "netSales": 156,
-              "cost": 154,
-              "grossProfit": 2,
-              "quantity": 2
+              "sales": 125.18,
+              "netSales": 125.18,
+              "cost": 498,
+              "grossProfit": -372.82,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -17978,19 +18018,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 44.35,
+              "netSales": 44.35,
+              "cost": 164.5,
+              "grossProfit": -120.15,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 50,
-              "netSales": 50,
-              "cost": 0,
-              "grossProfit": 50,
-              "quantity": 3
+              "sales": 36.47,
+              "netSales": 36.47,
+              "cost": 2.6,
+              "grossProfit": 33.87,
+              "quantity": 12
             }
           ],
           "items": [
@@ -17998,37 +18038,77 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 14.78,
+              "netSales": 14.78,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 14.78
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 6,
+              "sales": 14.79,
+              "netSales": 14.79,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 14.79
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 2,
-              "sales": 156,
-              "netSales": 156,
+              "sales": 38.44,
+              "netSales": 38.44,
               "cost": 154,
-              "grossProfit": 2
+              "grossProfit": -115.56
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 86.74,
+              "netSales": 86.74,
+              "cost": 344,
+              "grossProfit": -257.26
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "OIL FILTER PERODUA 00R01",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OEHX10W40Q7000",
+              "itemName": "HELIX HX7 4X4L 10W40 7000 SEMI SYTHENTIC ENG OIL",
+              "quantity": 1,
+              "sales": 44.35,
+              "netSales": 44.35,
+              "cost": 158,
+              "grossProfit": -113.65
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "TUBELESS VALVE RUBBER",
+              "quantity": 4,
+              "sales": 6.9,
+              "netSales": 6.9,
+              "cost": 2.6,
+              "grossProfit": 4.3
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:56:15.119Z"
+      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
     },
     "SK": {
       "days": {
@@ -21363,7 +21443,7 @@
           ]
         },
         "2026-12-18": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -21391,11 +21471,11 @@
             },
             {
               "key": "other",
-              "sales": 80,
-              "netSales": 80,
+              "sales": 110,
+              "netSales": 110,
               "cost": 0,
-              "grossProfit": 80,
-              "quantity": 6
+              "grossProfit": 110,
+              "quantity": 7
             }
           ],
           "items": [
@@ -21420,6 +21500,16 @@
               "grossProfit": 40
             },
             {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPTY185516CR1-26",
               "itemName": "TOYO 185/55/16 PXCR1 (2026)",
@@ -21433,7 +21523,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:56:15.119Z"
+      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
     },
     "KM": {
       "days": {
@@ -22123,8 +22213,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T02:56:15.119Z"
+      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
     }
   },
-  "updatedAt": "2026-12-18T02:56:15.119Z"
+  "updatedAt": "2026-12-18T03:02:22.548Z"
 }
