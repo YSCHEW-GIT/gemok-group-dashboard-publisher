@@ -7215,7 +7215,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
+      "lastCollectedAt": "2026-12-18T03:33:02.217Z"
     },
     "SR": {
       "days": {
@@ -13513,7 +13513,7 @@
           ]
         },
         "2026-12-18": {
-          "documents": 5,
+          "documents": 6,
           "categories": [
             {
               "key": "passenger_tire",
@@ -13525,11 +13525,11 @@
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 639,
+              "netSales": 639,
+              "cost": 688,
+              "grossProfit": -49,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -13541,33 +13541,43 @@
             },
             {
               "key": "other",
-              "sales": 124,
-              "netSales": 124,
-              "cost": 2.95,
-              "grossProfit": 121.05,
-              "quantity": 9
+              "sales": 234,
+              "netSales": 234,
+              "cost": 9.55,
+              "grossProfit": 224.45,
+              "quantity": 18
             }
           ],
           "items": [
             {
+              "category": "sport_rim",
+              "itemCode": "SIMPGGM158HCE28",
+              "itemName": "SPORT RIM 15X6.5 8X100/114.3 ET40 GLOSSY GUN METAL CE28 (1108A-02836)",
+              "quantity": 1,
+              "sales": 639,
+              "netSales": 639,
+              "cost": 688,
+              "grossProfit": -49
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 3,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 80
             },
             {
               "category": "passenger_tire",
@@ -13653,17 +13663,17 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
-              "cost": 1.65,
-              "grossProfit": 8.35
+              "quantity": 5,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 8.25,
+              "grossProfit": 41.75
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
+      "lastCollectedAt": "2026-12-18T03:33:02.217Z"
     },
     "ST": {
       "days": {
@@ -18042,35 +18052,35 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 578,
-              "netSales": 578,
+              "sales": 549.94,
+              "netSales": 549.94,
               "cost": 498,
-              "grossProfit": 80,
+              "grossProfit": 51.94,
               "quantity": 6
             },
             {
               "key": "sport_rim",
-              "sales": 688,
-              "netSales": 688,
+              "sales": 654.6,
+              "netSales": 654.6,
               "cost": 950,
-              "grossProfit": -262,
+              "grossProfit": -295.4,
               "quantity": 1
             },
             {
               "key": "foreman_item",
-              "sales": 180,
-              "netSales": 180,
+              "sales": 171.26,
+              "netSales": 171.26,
               "cost": 164.5,
-              "grossProfit": 15.5,
+              "grossProfit": 6.76,
               "quantity": 2
             },
             {
               "key": "other",
-              "sales": 318,
-              "netSales": 318,
-              "cost": 57.2,
-              "grossProfit": 260.8,
-              "quantity": 22
+              "sales": 388.2,
+              "netSales": 388.2,
+              "cost": 107.2,
+              "grossProfit": 281,
+              "quantity": 25
             }
           ],
           "items": [
@@ -18079,50 +18089,70 @@
               "itemCode": "SR167084ET40-DH-CE28",
               "itemName": "SPORT RIM 16X7 8HX100/114.3 ET40 DARK HYPER BRZ PROCE670F52 - (CE28) UL",
               "quantity": 1,
-              "sales": 688,
-              "netSales": 688,
+              "sales": 654.6,
+              "netSales": 654.6,
               "cost": 950,
-              "grossProfit": -262
+              "grossProfit": -295.4
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 3,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 57.08,
+              "netSales": 57.08,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 57.08
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 57.09,
+              "netSales": 57.09,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 57.09
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 38.06,
+              "netSales": 38.06,
+              "cost": 0,
+              "grossProfit": 38.06
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 47.57,
+              "netSales": 47.57,
+              "cost": 50,
+              "grossProfit": -2.43
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 2,
-              "sales": 156,
-              "netSales": 156,
+              "sales": 148.43,
+              "netSales": 148.43,
               "cost": 154,
-              "grossProfit": 2
+              "grossProfit": -5.57
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 422,
-              "netSales": 422,
+              "sales": 401.51,
+              "netSales": 401.51,
               "cost": 344,
-              "grossProfit": 78
+              "grossProfit": 57.51
             },
             {
               "category": "foreman_item",
@@ -18139,46 +18169,46 @@
               "itemCode": "OEHX10W40Q7000",
               "itemName": "HELIX HX7 4X4L 10W40 7000 SEMI SYTHENTIC ENG OIL",
               "quantity": 1,
-              "sales": 180,
-              "netSales": 180,
+              "sales": 171.26,
+              "netSales": 171.26,
               "cost": 158,
-              "grossProfit": 22
+              "grossProfit": 13.26
             },
             {
               "category": "other",
               "itemCode": "MNRARY150BLUE",
               "itemName": "RAYS ALLOY NUT 1.50MM BLUE SPLINE NUT",
               "quantity": 1,
-              "sales": 130,
-              "netSales": 130,
+              "sales": 123.69,
+              "netSales": 123.69,
               "cost": 48,
-              "grossProfit": 82
+              "grossProfit": 75.69
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "TUBELESS VALVE RUBBER",
               "quantity": 4,
-              "sales": 28,
-              "netSales": 28,
+              "sales": 26.64,
+              "netSales": 26.64,
               "cost": 2.6,
-              "grossProfit": 25.4
+              "grossProfit": 24.04
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 38.07,
+              "netSales": 38.07,
               "cost": 6.6,
-              "grossProfit": 33.4
+              "grossProfit": 31.47
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
+      "lastCollectedAt": "2026-12-18T03:33:02.217Z"
     },
     "SK": {
       "days": {
@@ -21593,7 +21623,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
+      "lastCollectedAt": "2026-12-18T03:33:02.217Z"
     },
     "KM": {
       "days": {
@@ -22283,8 +22313,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:26:54.572Z"
+      "lastCollectedAt": "2026-12-18T03:33:02.217Z"
     }
   },
-  "updatedAt": "2026-12-18T03:26:54.572Z"
+  "updatedAt": "2026-12-18T03:33:02.217Z"
 }
