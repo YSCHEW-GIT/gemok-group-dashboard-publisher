@@ -7039,10 +7039,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 868,
-              "netSales": 868,
+              "sales": 918,
+              "netSales": 918,
               "cost": 1008,
-              "grossProfit": -140,
+              "grossProfit": -90,
               "quantity": 6
             },
             {
@@ -7063,10 +7063,10 @@
             },
             {
               "key": "other",
-              "sales": 600,
-              "netSales": 580.02,
+              "sales": 550,
+              "netSales": 533.72,
               "cost": 71.8,
-              "grossProfit": 508.22,
+              "grossProfit": 461.92,
               "quantity": 54
             }
           ],
@@ -7096,20 +7096,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 3,
-              "sales": 90,
-              "netSales": 83.34,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 83.34
+              "grossProfit": 55.56
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 14,
-              "sales": 140,
-              "netSales": 129.64,
+              "sales": 120,
+              "netSales": 111.12,
               "cost": 0,
-              "grossProfit": 129.64
+              "grossProfit": 111.12
             },
             {
               "category": "other",
@@ -7136,10 +7136,10 @@
               "itemCode": "TPGN185515GC5-26",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V CN (2026)",
               "quantity": 2,
-              "sales": 316,
-              "netSales": 316,
+              "sales": 366,
+              "netSales": 366,
               "cost": 344,
-              "grossProfit": -28
+              "grossProfit": 22
             },
             {
               "category": "other",
@@ -7175,7 +7175,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
+      "lastCollectedAt": "2026-12-18T03:08:31.062Z"
     },
     "SR": {
       "days": {
@@ -13623,7 +13623,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
+      "lastCollectedAt": "2026-12-18T03:08:31.062Z"
     },
     "ST": {
       "days": {
@@ -17998,81 +17998,91 @@
           ]
         },
         "2026-12-18": {
-          "documents": 1,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 125.18,
-              "netSales": 125.18,
+              "sales": 508,
+              "netSales": 508,
               "cost": 498,
-              "grossProfit": -372.82,
+              "grossProfit": 10,
               "quantity": 6
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 688,
+              "netSales": 688,
+              "cost": 950,
+              "grossProfit": -262,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
-              "sales": 44.35,
-              "netSales": 44.35,
+              "sales": 180,
+              "netSales": 180,
               "cost": 164.5,
-              "grossProfit": -120.15,
+              "grossProfit": 15.5,
               "quantity": 2
             },
             {
               "key": "other",
-              "sales": 36.47,
-              "netSales": 36.47,
-              "cost": 2.6,
-              "grossProfit": 33.87,
-              "quantity": 12
+              "sales": 388,
+              "netSales": 388,
+              "cost": 57.2,
+              "grossProfit": 330.8,
+              "quantity": 22
             }
           ],
           "items": [
             {
+              "category": "sport_rim",
+              "itemCode": "SR167084ET40-DH-CE28",
+              "itemName": "SPORT RIM 16X7 8HX100/114.3 ET40 DARK HYPER BRZ PROCE670F52 - (CE28) UL",
+              "quantity": 1,
+              "sales": 688,
+              "netSales": 688,
+              "cost": 950,
+              "grossProfit": -262
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 14.78,
-              "netSales": 14.78,
+              "quantity": 3,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 14.78
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 14.79,
-              "netSales": 14.79,
+              "quantity": 10,
+              "sales": 100,
+              "netSales": 100,
               "cost": 0,
-              "grossProfit": 14.79
+              "grossProfit": 100
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 2,
-              "sales": 38.44,
-              "netSales": 38.44,
+              "sales": 156,
+              "netSales": 156,
               "cost": 154,
-              "grossProfit": -115.56
+              "grossProfit": 2
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 86.74,
-              "netSales": 86.74,
+              "sales": 352,
+              "netSales": 352,
               "cost": 344,
-              "grossProfit": -257.26
+              "grossProfit": 8
             },
             {
               "category": "foreman_item",
@@ -18089,26 +18099,46 @@
               "itemCode": "OEHX10W40Q7000",
               "itemName": "HELIX HX7 4X4L 10W40 7000 SEMI SYTHENTIC ENG OIL",
               "quantity": 1,
-              "sales": 44.35,
-              "netSales": 44.35,
+              "sales": 180,
+              "netSales": 180,
               "cost": 158,
-              "grossProfit": -113.65
+              "grossProfit": 22
+            },
+            {
+              "category": "other",
+              "itemCode": "MNRARY150BLUE",
+              "itemName": "RAYS ALLOY NUT 1.50MM BLUE SPLINE NUT",
+              "quantity": 1,
+              "sales": 130,
+              "netSales": 130,
+              "cost": 48,
+              "grossProfit": 82
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "TUBELESS VALVE RUBBER",
               "quantity": 4,
-              "sales": 6.9,
-              "netSales": 6.9,
+              "sales": 28,
+              "netSales": 28,
               "cost": 2.6,
-              "grossProfit": 4.3
+              "grossProfit": 25.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
+      "lastCollectedAt": "2026-12-18T03:08:31.062Z"
     },
     "SK": {
       "days": {
@@ -21523,7 +21553,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
+      "lastCollectedAt": "2026-12-18T03:08:31.062Z"
     },
     "KM": {
       "days": {
@@ -22213,8 +22243,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-18T03:02:22.548Z"
+      "lastCollectedAt": "2026-12-18T03:08:31.062Z"
     }
   },
-  "updatedAt": "2026-12-18T03:02:22.548Z"
+  "updatedAt": "2026-12-18T03:08:31.062Z"
 }
