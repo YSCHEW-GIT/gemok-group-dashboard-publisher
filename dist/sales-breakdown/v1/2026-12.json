@@ -7793,7 +7793,7 @@
             {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "Tubeless Valve-Steel",
+              "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 10,
               "sales": 100,
               "netSales": 100,
@@ -7804,7 +7804,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:40:40.928Z"
+      "lastCollectedAt": "2026-12-19T02:46:48.759Z"
     },
     "SR": {
       "days": {
@@ -14451,7 +14451,7 @@
           ]
         },
         "2026-12-19": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -14463,30 +14463,50 @@
             },
             {
               "key": "sport_rim",
-              "sales": 718,
-              "netSales": 718,
-              "cost": 750,
+              "sales": 568,
+              "netSales": 568,
+              "cost": 600,
               "grossProfit": -32,
-              "quantity": 1
+              "quantity": 0
             },
             {
               "key": "foreman_item",
-              "sales": 520,
-              "netSales": 520,
-              "cost": 312,
-              "grossProfit": 208,
-              "quantity": 4
+              "sales": 880,
+              "netSales": 880,
+              "cost": 571.5,
+              "grossProfit": 308.5,
+              "quantity": 8
             },
             {
               "key": "other",
-              "sales": 358,
-              "netSales": 358,
-              "cost": 64.6,
-              "grossProfit": 293.4,
-              "quantity": 19
+              "sales": 848,
+              "netSales": 848,
+              "cost": 288.54,
+              "grossProfit": 559.46,
+              "quantity": 27
             }
           ],
           "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "US2617963",
+              "itemName": "USED SPORT RIM 14X5 4X100",
+              "quantity": -1,
+              "sales": -150,
+              "netSales": -150,
+              "cost": -150,
+              "grossProfit": 0
+            },
+            {
+              "category": "other",
+              "itemCode": "SSD2MYOLD",
+              "itemName": "D2 SPORT SPRING MYVI OLD",
+              "quantity": 1,
+              "sales": 280,
+              "netSales": 280,
+              "cost": 178.34,
+              "grossProfit": 101.66
+            },
             {
               "category": "sport_rim",
               "itemCode": "SIMPNGM1541TNP",
@@ -14569,6 +14589,26 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "PD2AMALZA",
+              "itemName": "D2 MOUNTING ABSORBER ALZA/MYVI",
+              "quantity": 2,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 94,
+              "grossProfit": 86
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "OIL FILTER PERODUA 00R01",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
@@ -14576,6 +14616,16 @@
               "netSales": 180,
               "cost": 100,
               "grossProfit": 80
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OEHX10W40Q7000",
+              "itemName": "HELIX HX7 4X4L 10W40 7000 SEMI SYTHENTIC ENG OIL",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 158,
+              "grossProfit": 22
             },
             {
               "category": "foreman_item",
@@ -14589,6 +14639,26 @@
             },
             {
               "category": "other",
+              "itemCode": "MNRYSN15S",
+              "itemName": "RAYS RACING STEEL N 103G NUT 1.50 20' SHORT",
+              "quantity": 1,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 32,
+              "grossProfit": 68
+            },
+            {
+              "category": "other",
+              "itemCode": "MNCPRKNCL",
+              "itemName": "CAMBER NUT PERODUA",
+              "quantity": 2,
+              "sales": 70,
+              "netSales": 70,
+              "cost": 7,
+              "grossProfit": 63
+            },
+            {
+              "category": "other",
               "itemCode": "MRC7354",
               "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
               "quantity": 1,
@@ -14596,6 +14666,16 @@
               "netSales": 70,
               "cost": 12,
               "grossProfit": 58
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             },
             {
               "category": "other",
@@ -14611,7 +14691,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:40:40.928Z"
+      "lastCollectedAt": "2026-12-19T02:46:48.759Z"
     },
     "ST": {
       "days": {
@@ -19515,7 +19595,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:40:40.928Z"
+      "lastCollectedAt": "2026-12-19T02:46:48.759Z"
     },
     "SK": {
       "days": {
@@ -23049,7 +23129,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:40:40.928Z"
+      "lastCollectedAt": "2026-12-19T02:46:48.759Z"
     },
     "KM": {
       "days": {
@@ -23777,8 +23857,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:40:40.928Z"
+      "lastCollectedAt": "2026-12-19T02:46:48.759Z"
     }
   },
-  "updatedAt": "2026-12-19T02:40:40.928Z"
+  "updatedAt": "2026-12-19T02:46:48.759Z"
 }
