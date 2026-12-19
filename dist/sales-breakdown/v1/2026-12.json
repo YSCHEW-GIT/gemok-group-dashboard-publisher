@@ -7634,7 +7634,7 @@
           ]
         },
         "2026-12-19": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -7654,11 +7654,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 150,
+              "netSales": 150,
+              "cost": 112.4,
+              "grossProfit": 37.6,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -7701,6 +7701,16 @@
               "grossProfit": -112
             },
             {
+              "category": "foreman_item",
+              "itemCode": "OEHX15W40HX5",
+              "itemName": "HELIX HX5 4X4L 15W40 5000 SEMI SYTHENTIC ENG OIL",
+              "quantity": 1,
+              "sales": 150,
+              "netSales": 150,
+              "cost": 112.4,
+              "grossProfit": 37.6
+            },
+            {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
@@ -7714,7 +7724,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:22:19.040Z"
+      "lastCollectedAt": "2026-12-19T02:28:25.758Z"
     },
     "SR": {
       "days": {
@@ -14361,23 +14371,23 @@
           ]
         },
         "2026-12-19": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 352,
+              "netSales": 352,
+              "cost": 344,
+              "grossProfit": 8,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 718,
+              "netSales": 718,
+              "cost": 750,
+              "grossProfit": -32,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -14389,23 +14399,43 @@
             },
             {
               "key": "other",
-              "sales": 90,
-              "netSales": 90,
-              "cost": 50,
-              "grossProfit": 40,
-              "quantity": 3
+              "sales": 230,
+              "netSales": 230,
+              "cost": 62,
+              "grossProfit": 168,
+              "quantity": 9
             }
           ],
           "items": [
             {
+              "category": "sport_rim",
+              "itemCode": "SIMPNGM1541TNP",
+              "itemName": "SPORT RIM 15X6.5 4X100 ET40 NEW GUNMETAL TNP7022 (CE28)",
+              "quantity": 1,
+              "sales": 718,
+              "netSales": 718,
+              "cost": 750,
+              "grossProfit": -32
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
             },
             {
               "category": "other",
@@ -14416,6 +14446,16 @@
               "netSales": 60,
               "cost": 50,
               "grossProfit": 10
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 352,
+              "netSales": 352,
+              "cost": 344,
+              "grossProfit": 8
             },
             {
               "category": "foreman_item",
@@ -14436,12 +14476,22 @@
               "netSales": 170,
               "cost": 96,
               "grossProfit": 74
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 1,
+              "sales": 70,
+              "netSales": 70,
+              "cost": 12,
+              "grossProfit": 58
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:22:19.040Z"
+      "lastCollectedAt": "2026-12-19T02:28:25.758Z"
     },
     "ST": {
       "days": {
@@ -19345,7 +19395,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:22:19.040Z"
+      "lastCollectedAt": "2026-12-19T02:28:25.758Z"
     },
     "SK": {
       "days": {
@@ -22869,7 +22919,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:22:19.040Z"
+      "lastCollectedAt": "2026-12-19T02:28:25.758Z"
     },
     "KM": {
       "days": {
@@ -23597,8 +23647,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:22:19.040Z"
+      "lastCollectedAt": "2026-12-19T02:28:25.758Z"
     }
   },
-  "updatedAt": "2026-12-19T02:22:19.040Z"
+  "updatedAt": "2026-12-19T02:28:25.758Z"
 }
