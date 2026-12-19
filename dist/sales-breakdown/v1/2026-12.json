@@ -7804,7 +7804,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:59:03.758Z"
+      "lastCollectedAt": "2026-12-19T03:05:11.527Z"
     },
     "SR": {
       "days": {
@@ -14540,7 +14540,7 @@
             {
               "category": "other",
               "itemCode": "ADJCHM",
-              "itemName": "ADJUST CAMBER",
+              "itemName": "Adjust Camber",
               "quantity": 2,
               "sales": 60,
               "netSales": 60,
@@ -14691,7 +14691,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:59:03.758Z"
+      "lastCollectedAt": "2026-12-19T03:05:11.527Z"
     },
     "ST": {
       "days": {
@@ -19535,15 +19535,15 @@
           ]
         },
         "2026-12-19": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 792,
+              "netSales": 792,
+              "cost": 928,
+              "grossProfit": -136,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -19563,14 +19563,44 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 110,
+              "netSales": 110,
+              "cost": 6.6,
+              "grossProfit": 103.4,
+              "quantity": 9
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT195515CC7",
+              "itemName": "CONTINENTAL 195/55/15 CC7 (2026)",
+              "quantity": 4,
+              "sales": 792,
+              "netSales": 792,
+              "cost": 928,
+              "grossProfit": -136
+            },
             {
               "category": "foreman_item",
               "itemCode": "POFPRKN",
@@ -19590,12 +19620,22 @@
               "netSales": 180,
               "cost": 158,
               "grossProfit": 22
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:59:03.758Z"
+      "lastCollectedAt": "2026-12-19T03:05:11.527Z"
     },
     "SK": {
       "days": {
@@ -23087,11 +23127,11 @@
             },
             {
               "key": "other",
-              "sales": 150,
-              "netSales": 150,
+              "sales": 200,
+              "netSales": 200,
               "cost": 0,
-              "grossProfit": 150,
-              "quantity": 10
+              "grossProfit": 200,
+              "quantity": 12
             }
           ],
           "items": [
@@ -23117,6 +23157,16 @@
             },
             {
               "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "Adjust Camber",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 0,
+              "grossProfit": 50
+            },
+            {
+              "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
@@ -23129,7 +23179,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:59:03.758Z"
+      "lastCollectedAt": "2026-12-19T03:05:11.527Z"
     },
     "KM": {
       "days": {
@@ -23857,8 +23907,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-19T02:59:03.758Z"
+      "lastCollectedAt": "2026-12-19T03:05:11.527Z"
     }
   },
-  "updatedAt": "2026-12-19T02:59:03.758Z"
+  "updatedAt": "2026-12-19T03:05:11.527Z"
 }
