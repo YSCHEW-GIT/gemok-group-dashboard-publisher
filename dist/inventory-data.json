@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-19T10:17:58.036Z",
+  "updatedAt": "2026-12-19T11:25:54.238Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 227,
-      "quantity": 2112,
-      "stockValue": 426283.69
+      "quantity": 2136,
+      "stockValue": 433315.69
     },
     {
       "key": "sport-rim",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 97,
-      "quantity": 2494,
-      "stockValue": 180515.45
+      "quantity": 2492,
+      "stockValue": 180459.45
     },
     {
       "key": "oil-filter",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 808,
-      "quantity": 2011,
-      "stockValue": 186063.75
+      "sku": 809,
+      "quantity": 2012,
+      "stockValue": 186463.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 11002,
-      "stockValue": 63136.98
+      "quantity": 11000,
+      "stockValue": 63135.6
     },
     {
       "key": "non-stock-item",
@@ -2547,7 +2547,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 16,
           "cost": 120,
           "price": 128
         }
@@ -2674,6 +2674,15 @@
       "name": "MICHELIN 235/50/18 PRIMACY 5 97W (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 560,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -4669,7 +4678,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 4,
           "cost": 86,
           "price": 88
         }
@@ -5014,8 +5023,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
-          "cost": 232,
+          "quantity": 21,
+          "cost": 236,
           "price": 0
         },
         {
@@ -20417,7 +20426,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 58,
+          "quantity": 56,
           "cost": 28,
           "price": 0
         },
@@ -52964,6 +52973,25 @@
       ]
     },
     {
+      "code": "US2621759",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 18X8.5 5X114",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 400,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US2621765",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -53783,7 +53811,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 106,
+          "quantity": 105,
           "cost": 0.38,
           "price": 10
         }
@@ -58655,7 +58683,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 45,
+          "quantity": 44,
           "cost": 1,
           "price": 25
         }
