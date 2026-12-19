@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-19T04:35:04.599Z",
+  "updatedAt": "2026-12-19T05:44:06.781Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 231,
-      "quantity": 2158,
-      "stockValue": 438054.49
+      "quantity": 2165,
+      "stockValue": 440307.49
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 435,
-      "quantity": 745,
-      "stockValue": 447247.25999999995
+      "sku": 434,
+      "quantity": 744,
+      "stockValue": 446296.25999999995
     },
     {
       "key": "absorber",
@@ -85,29 +85,29 @@
       "key": "oil",
       "name": "Oil",
       "sku": 97,
-      "quantity": 2509,
-      "stockValue": 181614.85
+      "quantity": 2498,
+      "stockValue": 180981.45
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 234,
-      "stockValue": 2054
+      "quantity": 232,
+      "stockValue": 2035
     },
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 688,
-      "quantity": 3883.5,
-      "stockValue": 126900.24999999993
+      "sku": 687,
+      "quantity": 3877.5,
+      "stockValue": 125065.44999999994
     },
     {
       "key": "battery",
       "name": "Battery",
       "sku": 45,
-      "quantity": 79,
-      "stockValue": 16578.89
+      "quantity": 78,
+      "stockValue": 16310.890000000001
     },
     {
       "key": "flap",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 11269,
-      "stockValue": 63728.89000000001
+      "quantity": 11220,
+      "stockValue": 63554.34
     },
     {
       "key": "non-stock-item",
@@ -178,13 +178,6 @@
       "sku": 2,
       "quantity": 2,
       "stockValue": 58
-    },
-    {
-      "key": "4x4",
-      "name": "4x4",
-      "sku": 1,
-      "quantity": 1,
-      "stockValue": 488
     },
     {
       "key": "used-tire",
@@ -466,25 +459,6 @@
           "quantity": 4,
           "cost": 150,
           "price": 0
-        }
-      ]
-    },
-    {
-      "code": "TPAT204517X86-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "ATLANDER 205/45/17 XSPORT-86 BSW 88W XL TH (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 178,
-          "price": 190
         }
       ]
     },
@@ -1693,6 +1667,25 @@
       ]
     },
     {
+      "code": "TPCT206016UC7-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "CONTINENTAL 205/60/16 ULTRA CONTACT UC7 96V CN (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 386,
+          "price": 430
+        }
+      ]
+    },
+    {
       "code": "TPCT214517UC7-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -2263,7 +2256,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 10,
           "cost": 172,
           "price": 0
         }
@@ -2705,7 +2698,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 35,
+          "quantity": 31,
           "cost": 135,
           "price": 0
         }
@@ -2953,6 +2946,15 @@
           "quantity": 4,
           "cost": 180,
           "price": 179
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 180,
+          "price": 179
         }
       ]
     },
@@ -3007,7 +3009,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 181,
           "price": 228
         }
@@ -3141,6 +3143,15 @@
           "quantity": 9,
           "cost": 233,
           "price": 268
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 233,
+          "price": 268
         }
       ]
     },
@@ -3204,7 +3215,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 16,
           "cost": 164,
           "price": 168
         }
@@ -3326,7 +3337,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 4,
           "cost": 199,
           "price": 208
         }
@@ -5124,7 +5135,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 28,
+          "quantity": 26,
           "cost": 237,
           "price": 208
         },
@@ -12147,25 +12158,6 @@
           "location": "",
           "quantity": 1,
           "cost": 1059,
-          "price": 688
-        }
-      ]
-    },
-    {
-      "code": "SR167041ET35-DHB-RE30",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 16X7.0 4X100 ET35 DARK HYPER BRZ PROTE670A52 (CE28)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 951,
           "price": 688
         }
       ]
@@ -21243,7 +21235,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 40,
+          "quantity": 38,
           "cost": 118,
           "price": 240
         },
@@ -21429,7 +21421,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 73,
+          "quantity": 72,
           "cost": 169,
           "price": 0
         },
@@ -21774,7 +21766,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 9,
           "cost": 28,
           "price": 30
         }
@@ -22204,7 +22196,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 6,
           "cost": 38,
           "price": 75
         },
@@ -22335,7 +22327,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 24,
+          "quantity": 20,
           "cost": 21.6,
           "price": 70
         },
@@ -22671,7 +22663,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 19,
           "cost": 9.5,
           "price": 25
         }
@@ -24371,25 +24363,6 @@
       ]
     },
     {
-      "code": "PADHXPERSONAVVT",
-      "groupKey": "parts",
-      "groupName": "Parts",
-      "brand": "",
-      "name": "HYPERMAX ADJUSTABLE ABS PERSONA 16, VVT HILOW SOFT HARD F/R",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1680,
-          "price": 1888
-        }
-      ]
-    },
-    {
       "code": "PADTST1110-P",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -24977,7 +24950,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 29,
           "price": 0
         },
@@ -25475,7 +25448,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 15,
           "cost": 13.5,
           "price": 55
         }
@@ -28196,7 +28169,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 6,
           "cost": 52,
           "price": 0
         }
@@ -31251,7 +31224,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 52.8,
           "price": 130
         }
@@ -33625,7 +33598,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 20,
           "cost": 7.5,
           "price": 25
         }
@@ -38015,7 +37988,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 268,
           "price": 0
         }
@@ -54592,7 +54565,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 72,
+          "quantity": 70,
           "cost": 2.6,
           "price": 45
         }
@@ -54876,18 +54849,9 @@
       "groupKey": "miscellaneous",
       "groupName": "Miscellaneous",
       "brand": "",
-      "name": "CAMBER NUT PROTON (17MM)",
+      "name": "CAMBER NUT PROTON",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SK",
-          "company": "G Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 2.6,
-          "price": 0
-        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -55137,7 +55101,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 28,
+          "quantity": 26,
           "cost": 10,
           "price": 0
         },
@@ -55562,7 +55526,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 48,
+          "quantity": 28,
           "cost": 5.31,
           "price": 0
         }
@@ -58885,7 +58849,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 475,
+          "quantity": 461,
           "cost": 1.65,
           "price": 10
         },
@@ -58903,7 +58867,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 256,
+          "quantity": 255,
           "cost": 1.65,
           "price": 10
         },
@@ -58912,7 +58876,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 905,
+          "quantity": 897,
           "cost": 1.65,
           "price": 10
         }
@@ -63991,25 +63955,6 @@
           "quantity": 1,
           "cost": 58,
           "price": 0
-        }
-      ]
-    },
-    {
-      "code": "T4TY266517OPA34-26",
-      "groupKey": "4x4",
-      "groupName": "4x4",
-      "brand": "",
-      "name": "TOYO 235/65/17 OPA34 (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SK",
-          "company": "G Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 488,
-          "price": 510
         }
       ]
     },
