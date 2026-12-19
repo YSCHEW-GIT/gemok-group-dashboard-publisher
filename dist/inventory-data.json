@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-19T03:27:20.175Z",
+  "updatedAt": "2026-12-19T04:35:04.599Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 232,
-      "quantity": 2179,
-      "stockValue": 441260.38999999996
+      "sku": 231,
+      "quantity": 2158,
+      "stockValue": 438054.49
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
       "sku": 435,
-      "quantity": 746,
-      "stockValue": 448017.26
+      "quantity": 745,
+      "stockValue": 447247.25999999995
     },
     {
       "key": "absorber",
@@ -57,8 +57,8 @@
       "key": "spring",
       "name": "Spring",
       "sku": 59,
-      "quantity": 217,
-      "stockValue": 42154.7
+      "quantity": 216,
+      "stockValue": 41826.7
     },
     {
       "key": "brake-caliper",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 76,
-      "quantity": 277,
-      "stockValue": 13621.55
+      "quantity": 276,
+      "stockValue": 13567.15
     },
     {
       "key": "brake-pump",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 97,
-      "quantity": 2511,
-      "stockValue": 181755.25
+      "quantity": 2509,
+      "stockValue": 181614.85
     },
     {
       "key": "oil-filter",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 688,
-      "quantity": 3885.5,
-      "stockValue": 126990.24999999993
+      "quantity": 3883.5,
+      "stockValue": 126900.24999999993
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 802,
-      "quantity": 2005,
-      "stockValue": 184512.75
+      "sku": 803,
+      "quantity": 2006,
+      "stockValue": 184712.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 11332,
-      "stockValue": 63851.740000000005
+      "quantity": 11269,
+      "stockValue": 63728.89000000001
     },
     {
       "key": "non-stock-item",
@@ -180,6 +180,13 @@
       "stockValue": 58
     },
     {
+      "key": "4x4",
+      "name": "4x4",
+      "sku": 1,
+      "quantity": 1,
+      "stockValue": 488
+    },
+    {
       "key": "used-tire",
       "name": "Used Tire",
       "sku": 1,
@@ -188,25 +195,6 @@
     }
   ],
   "items": [
-    {
-      "code": "T4TY266517OPAT-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "TOYO 265/65/17 OPAT III 112H (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SK",
-          "company": "G Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 446,
-          "price": 510
-        }
-      ]
-    },
     {
       "code": "T4WL225519SU320TH",
       "groupKey": "passanger-tire",
@@ -258,7 +246,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 132,
           "price": 140
         },
@@ -286,7 +274,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 153,
           "price": 170
         }
@@ -359,25 +347,6 @@
       ]
     },
     {
-      "code": "TPAT195016X86-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "ATLANDER 195/50/16 XSPORT-86 BSW 84V TH (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 165,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "TPAT195016XS86-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -393,15 +362,6 @@
           "quantity": 4,
           "cost": 165,
           "price": 180
-        },
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 165,
-          "price": 190
         }
       ]
     },
@@ -522,7 +482,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 178,
           "price": 190
         }
@@ -616,7 +576,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 165,
           "price": 0
         },
@@ -811,6 +771,25 @@
       ]
     },
     {
+      "code": "TPAT215517XSPT",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "ATLANDER 215/55/17 XSPORT 86 BSW 98W XL (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 208,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "TPAT216016X86-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -892,6 +871,25 @@
           "quantity": 4,
           "cost": 211.11,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "TPAT224517XSPT",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "ATLANDER 225/45/17 XSPORT-86 BSW 94W XL TH (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 200,
+          "price": 230
         }
       ]
     },
@@ -1462,7 +1460,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 10,
           "cost": 267,
           "price": 258
         }
@@ -2331,7 +2329,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 4,
           "cost": 170,
           "price": 0
         }
@@ -2548,7 +2546,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 146,
           "price": 0
         }
@@ -2641,7 +2639,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 13,
+          "quantity": 11,
           "cost": 129,
           "price": 128
         }
@@ -2971,7 +2969,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 12,
           "cost": 179,
           "price": 0
         }
@@ -2990,7 +2988,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 12,
           "cost": 179,
           "price": 149
         }
@@ -3225,7 +3223,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 14,
           "cost": 163,
           "price": 158
         }
@@ -3386,9 +3384,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "TOYO 195/60/16 PXCR1 89H M'SIA (2026)",
+      "name": "TOYO 195/60/16 PROXES CR1 89H MY (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 259,
+          "price": 270
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -4230,34 +4237,6 @@
           "quantity": 2,
           "cost": 181.6,
           "price": 0
-        },
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 158.9,
-          "price": 180
-        }
-      ]
-    },
-    {
-      "code": "TPWL196016RP28-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "WEST LAKE 195/60/16 RP28 89H TL CN (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 159,
-          "price": 180
         }
       ]
     },
@@ -4700,7 +4679,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 6,
           "cost": 76,
           "price": 0
         },
@@ -4764,7 +4743,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 30,
+          "quantity": 28,
           "cost": 85,
           "price": 88
         },
@@ -5127,7 +5106,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 13,
+          "quantity": 9,
           "cost": 236,
           "price": 0
         },
@@ -5154,7 +5133,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 28,
+          "quantity": 24,
           "cost": 237,
           "price": 208
         }
@@ -6301,7 +6280,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 770,
           "price": 588
         }
@@ -17508,7 +17487,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 13,
+          "quantity": 12,
           "cost": 328,
           "price": 658
         }
@@ -18981,7 +18960,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 6,
           "cost": 54.4,
           "price": 140
         }
@@ -20596,7 +20575,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 60,
+          "quantity": 59,
           "cost": 28,
           "price": 0
         },
@@ -21020,7 +20999,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 112.4,
           "price": 0
         },
@@ -31187,7 +31166,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 52,
           "price": 0
         }
@@ -36935,7 +36914,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 7,
           "cost": 38,
           "price": 50
         }
@@ -53067,6 +53046,25 @@
       ]
     },
     {
+      "code": "US2621738",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -54679,7 +54677,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 13,
+          "quantity": 10,
           "cost": 10,
           "price": 55
         }
@@ -54932,7 +54930,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 87,
+          "quantity": 86,
           "cost": 3.5,
           "price": 35
         }
@@ -55810,7 +55808,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 324,
+          "quantity": 304,
           "cost": 2,
           "price": 150
         },
@@ -58832,7 +58830,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 451,
+          "quantity": 446,
           "cost": 0.65,
           "price": 7
         },
@@ -58841,7 +58839,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 236,
+          "quantity": 232,
           "cost": 0.65,
           "price": 10
         },
@@ -58850,7 +58848,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 257,
+          "quantity": 255,
           "cost": 0.65,
           "price": 7
         },
@@ -58859,7 +58857,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 813,
+          "quantity": 809,
           "cost": 0.65,
           "price": 7
         }
@@ -58887,7 +58885,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 491,
+          "quantity": 475,
           "cost": 1.65,
           "price": 10
         },
@@ -58896,7 +58894,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 233,
+          "quantity": 231,
           "cost": 1.65,
           "price": 10
         },
@@ -58914,7 +58912,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 911,
+          "quantity": 905,
           "cost": 1.65,
           "price": 10
         }
@@ -63993,6 +63991,25 @@
           "quantity": 1,
           "cost": 58,
           "price": 0
+        }
+      ]
+    },
+    {
+      "code": "T4TY266517OPA34-26",
+      "groupKey": "4x4",
+      "groupName": "4x4",
+      "brand": "",
+      "name": "TOYO 235/65/17 OPA34 (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SK",
+          "company": "G Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 488,
+          "price": 510
         }
       ]
     },
