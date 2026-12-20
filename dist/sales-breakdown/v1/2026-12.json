@@ -8513,7 +8513,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
+      "lastCollectedAt": "2026-12-20T02:30:58.857Z"
     },
     "SR": {
       "days": {
@@ -15659,15 +15659,15 @@
           ]
         },
         "2026-12-20": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 352,
+              "netSales": 352,
+              "cost": 344,
+              "grossProfit": 8,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -15687,11 +15687,11 @@
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
-              "cost": 0,
-              "grossProfit": 70,
-              "quantity": 5
+              "sales": 180,
+              "netSales": 180,
+              "cost": 6.6,
+              "grossProfit": 173.4,
+              "quantity": 14
             }
           ],
           "items": [
@@ -15699,21 +15699,31 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 80
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR185515R330-26",
+              "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 352,
+              "netSales": 352,
+              "cost": 344,
+              "grossProfit": 8
             },
             {
               "category": "foreman_item",
@@ -15736,6 +15746,16 @@
               "grossProfit": 80
             },
             {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            },
+            {
               "category": "foreman_item",
               "itemCode": "PBPCD2252PLT",
               "itemName": "BNC BRAKE PAD ALZA 1.5,TYT VIOS 1.5(NEW) NCP93 CD2252-FR",
@@ -15749,7 +15769,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
+      "lastCollectedAt": "2026-12-20T02:30:58.857Z"
     },
     "ST": {
       "days": {
@@ -21012,7 +21032,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
+      "lastCollectedAt": "2026-12-20T02:30:58.857Z"
     },
     "SK": {
       "days": {
@@ -24703,11 +24723,11 @@
             },
             {
               "key": "other",
-              "sales": 140,
-              "netSales": 140,
+              "sales": 143,
+              "netSales": 143,
               "cost": 3.3,
-              "grossProfit": 136.7,
-              "quantity": 10
+              "grossProfit": 139.7,
+              "quantity": 11
             }
           ],
           "items": [
@@ -24730,6 +24750,16 @@
               "netSales": 60,
               "cost": 0,
               "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "SRVCHG",
+              "itemName": "SERVICE CHARGE",
+              "quantity": 1,
+              "sales": 3,
+              "netSales": 3,
+              "cost": 0,
+              "grossProfit": 3
             },
             {
               "category": "passenger_tire",
@@ -24775,7 +24805,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
+      "lastCollectedAt": "2026-12-20T02:30:58.857Z"
     },
     "KM": {
       "days": {
@@ -25541,8 +25571,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
+      "lastCollectedAt": "2026-12-20T02:30:58.857Z"
     }
   },
-  "updatedAt": "2026-12-20T02:24:52.048Z"
+  "updatedAt": "2026-12-20T02:30:58.857Z"
 }
