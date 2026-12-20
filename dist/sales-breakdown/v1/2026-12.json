@@ -8373,15 +8373,15 @@
           ]
         },
         "2026-12-20": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 1400,
+              "netSales": 1400,
+              "cost": 1344,
+              "grossProfit": 56,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -8401,18 +8401,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 110,
+              "netSales": 104.82,
+              "cost": 6.6,
+              "grossProfit": 98.22,
+              "quantity": 9
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 27.78,
+              "cost": 0,
+              "grossProfit": 27.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGY216017MAX-26",
+              "itemName": "GOODYEAR 215/60/17 ASSURANCE MAXGUARD SUV 96H (2026)",
+              "quantity": 4,
+              "sales": 1400,
+              "netSales": 1400,
+              "cost": 1344,
+              "grossProfit": 56
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T01:39:14.803Z"
+      "lastCollectedAt": "2026-12-20T01:53:56.781Z"
     },
     "SR": {
       "days": {
@@ -15597,7 +15638,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T01:39:14.803Z"
+      "lastCollectedAt": "2026-12-20T01:53:56.781Z"
     },
     "ST": {
       "days": {
@@ -20790,7 +20831,7 @@
           ]
         },
         "2026-12-20": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -20818,18 +20859,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 10,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T01:39:14.803Z"
+      "lastCollectedAt": "2026-12-20T01:53:56.781Z"
     },
     "SK": {
       "days": {
@@ -24492,15 +24544,15 @@
           ]
         },
         "2026-12-20": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 176,
+              "netSales": 176,
+              "cost": 152,
+              "grossProfit": 24,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -24520,18 +24572,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 70,
+              "netSales": 70,
+              "cost": 3.3,
+              "grossProfit": 66.7,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 2,
+              "sales": 176,
+              "netSales": 176,
+              "cost": 152,
+              "grossProfit": 24
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T01:39:14.803Z"
+      "lastCollectedAt": "2026-12-20T01:53:56.781Z"
     },
     "KM": {
       "days": {
@@ -25297,8 +25390,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T01:39:14.803Z"
+      "lastCollectedAt": "2026-12-20T01:53:56.781Z"
     }
   },
-  "updatedAt": "2026-12-20T01:39:14.803Z"
+  "updatedAt": "2026-12-20T01:53:56.781Z"
 }
