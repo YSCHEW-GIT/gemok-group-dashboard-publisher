@@ -8492,7 +8492,7 @@
             {
               "category": "foreman_item",
               "itemCode": "OBFSRD4",
-              "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
+              "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
               "quantity": 1,
               "sales": 90,
               "netSales": 90,
@@ -8513,7 +8513,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:18:45.365Z"
+      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
     },
     "SR": {
       "days": {
@@ -15749,7 +15749,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:18:45.365Z"
+      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
     },
     "ST": {
       "days": {
@@ -21012,7 +21012,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:18:45.365Z"
+      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
     },
     "SK": {
       "days": {
@@ -24675,7 +24675,7 @@
           ]
         },
         "2026-12-20": {
-          "documents": 1,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -24695,19 +24695,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 220,
+              "netSales": 220,
+              "cost": 100,
+              "grossProfit": 120,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
+              "sales": 140,
+              "netSales": 140,
               "cost": 3.3,
-              "grossProfit": 66.7,
-              "quantity": 5
+              "grossProfit": 136.7,
+              "quantity": 10
             }
           ],
           "items": [
@@ -24715,21 +24715,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 60
             },
             {
               "category": "passenger_tire",
@@ -24740,6 +24740,26 @@
               "netSales": 176,
               "cost": 152,
               "grossProfit": 24
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPDMPSNFRT",
+              "itemName": "BRAKE PAD CD6900 BLUE DIAMOND IRIZ 1.3,NEW PERSONA 2016 FRT",
+              "quantity": 1,
+              "sales": 130,
+              "netSales": 130,
+              "cost": 72,
+              "grossProfit": 58
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT 4 1LT",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 28,
+              "grossProfit": 62
             },
             {
               "category": "other",
@@ -24755,7 +24775,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:18:45.365Z"
+      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
     },
     "KM": {
       "days": {
@@ -25521,8 +25541,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-20T02:18:45.365Z"
+      "lastCollectedAt": "2026-12-20T02:24:52.048Z"
     }
   },
-  "updatedAt": "2026-12-20T02:18:45.365Z"
+  "updatedAt": "2026-12-20T02:24:52.048Z"
 }
