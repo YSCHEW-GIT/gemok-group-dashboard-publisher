@@ -9122,15 +9122,15 @@
           ]
         },
         "2026-12-21": {
-          "documents": 31,
+          "documents": 32,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 14170,
-              "netSales": 14170,
-              "cost": 12329,
-              "grossProfit": 1841,
-              "quantity": 79
+              "sales": 14572,
+              "netSales": 14572,
+              "cost": 12669,
+              "grossProfit": 1903,
+              "quantity": 83
             },
             {
               "key": "sport_rim",
@@ -9150,11 +9150,11 @@
             },
             {
               "key": "other",
-              "sales": 2077,
-              "netSales": 2038.52,
-              "cost": 473.55,
-              "grossProfit": 1564.97,
-              "quantity": 196
+              "sales": 2137,
+              "netSales": 2097.04,
+              "cost": 480.15,
+              "grossProfit": 1616.89,
+              "quantity": 205
             }
           ],
           "items": [
@@ -9342,7 +9342,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 17,
+              "quantity": 18,
               "sales": 180,
               "netSales": 166.68,
               "cost": 0,
@@ -9352,11 +9352,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 64,
-              "sales": 220,
-              "netSales": 203.72,
+              "quantity": 68,
+              "sales": 240,
+              "netSales": 222.24,
               "cost": 0,
-              "grossProfit": 203.72
+              "grossProfit": 222.24
             },
             {
               "category": "other",
@@ -9450,6 +9450,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPWR185515R330-26",
+              "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 352,
+              "netSales": 352,
+              "cost": 340,
+              "grossProfit": 12
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPTY195515TR1-26",
               "itemName": "TOYO 195/55/15 PXTR1 (2026)",
               "quantity": 4,
@@ -9493,10 +9503,10 @@
               "itemCode": "TPGN195515GS5-26",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V CN (2026)",
               "quantity": 2,
-              "sales": 296,
-              "netSales": 296,
+              "sales": 346,
+              "netSales": 346,
               "cost": 310,
-              "grossProfit": -14
+              "grossProfit": 36
             },
             {
               "category": "passenger_tire",
@@ -9672,11 +9682,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 50,
-              "sales": 500,
-              "netSales": 500,
-              "cost": 82.5,
-              "grossProfit": 417.5
+              "quantity": 54,
+              "sales": 540,
+              "netSales": 540,
+              "cost": 89.1,
+              "grossProfit": 450.9
             },
             {
               "category": "other",
@@ -9722,7 +9732,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T10:00:36.761Z"
+      "lastCollectedAt": "2026-12-21T10:06:44.511Z"
     },
     "SR": {
       "days": {
@@ -17207,7 +17217,7 @@
           ]
         },
         "2026-12-21": {
-          "documents": 19,
+          "documents": 20,
           "categories": [
             {
               "key": "passenger_tire",
@@ -17227,11 +17237,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 2705,
-              "netSales": 2705,
-              "cost": 1038.06,
-              "grossProfit": 1666.94,
-              "quantity": 25
+              "sales": 3010,
+              "netSales": 3010,
+              "cost": 1224.56,
+              "grossProfit": 1785.44,
+              "quantity": 29
             },
             {
               "key": "other",
@@ -17415,6 +17425,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "PAFCCMYV",
+              "itemName": "AIR FILTER MYVI/ALZA BZ030",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 8,
+              "grossProfit": 22
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "POFFLPRO",
               "itemName": "OIL FILTER PROTON PC121102",
               "quantity": 2,
@@ -17435,6 +17455,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "OIL FILTER PERODUA 00R01",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
@@ -17447,11 +17477,11 @@
               "category": "foreman_item",
               "itemCode": "OETL5W30Q9000",
               "itemName": "TOTAL 5W30 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
-              "quantity": 1,
-              "sales": 270,
-              "netSales": 270,
-              "cost": 170,
-              "grossProfit": 100
+              "quantity": 2,
+              "sales": 540,
+              "netSales": 540,
+              "cost": 340,
+              "grossProfit": 200
             },
             {
               "category": "foreman_item",
@@ -17594,6 +17624,16 @@
               "grossProfit": 24
             },
             {
+              "category": "foreman_item",
+              "itemCode": "MISWHM12A",
+              "itemName": "ALUMINIUM WASHER M12A",
+              "quantity": 1,
+              "sales": 5,
+              "netSales": 5,
+              "cost": 1,
+              "grossProfit": 4
+            },
+            {
               "category": "other",
               "itemCode": "HPRCADJWJA",
               "itemName": "HYPER RACING ADJ ABSORBER H/BODY SHIFT WIRA WAJA F/R",
@@ -17617,7 +17657,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T10:00:36.761Z"
+      "lastCollectedAt": "2026-12-21T10:06:44.511Z"
     },
     "ST": {
       "days": {
@@ -23053,10 +23093,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4136,
-              "netSales": 4136,
+              "sales": 4186,
+              "netSales": 4186,
               "cost": 4216,
-              "grossProfit": -80,
+              "grossProfit": -30,
               "quantity": 24
             },
             {
@@ -23077,10 +23117,10 @@
             },
             {
               "key": "other",
-              "sales": 600,
-              "netSales": 600,
+              "sales": 550,
+              "netSales": 550,
               "cost": 50,
-              "grossProfit": 550,
+              "grossProfit": 500,
               "quantity": 63
             }
           ],
@@ -23110,20 +23150,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 11,
-              "sales": 150,
-              "netSales": 150,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 150
+              "grossProfit": 120
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 24,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 40
             },
             {
               "category": "foreman_item",
@@ -23160,10 +23200,10 @@
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 4,
-              "sales": 312,
-              "netSales": 312,
+              "sales": 362,
+              "netSales": 362,
               "cost": 308,
-              "grossProfit": 4
+              "grossProfit": 54
             },
             {
               "category": "passenger_tire",
@@ -23299,7 +23339,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T10:00:36.761Z"
+      "lastCollectedAt": "2026-12-21T10:06:44.511Z"
     },
     "SK": {
       "days": {
@@ -27381,7 +27421,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T10:00:36.761Z"
+      "lastCollectedAt": "2026-12-21T10:06:44.511Z"
     },
     "KM": {
       "days": {
@@ -28185,8 +28225,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T10:00:36.761Z"
+      "lastCollectedAt": "2026-12-21T10:06:44.511Z"
     }
   },
-  "updatedAt": "2026-12-21T10:00:36.761Z"
+  "updatedAt": "2026-12-21T10:06:44.511Z"
 }
