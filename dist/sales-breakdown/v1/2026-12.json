@@ -9126,19 +9126,19 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 3274,
-              "netSales": 3274,
+              "sales": 3344,
+              "netSales": 3344,
               "cost": 3357,
-              "grossProfit": -83,
+              "grossProfit": -13,
               "quantity": 11
             },
             {
               "key": "sport_rim",
               "sales": 588,
               "netSales": 588,
-              "cost": 770,
-              "grossProfit": -182,
-              "quantity": 1
+              "cost": 570,
+              "grossProfit": 18,
+              "quantity": 0
             },
             {
               "key": "foreman_item",
@@ -9150,43 +9150,53 @@
             },
             {
               "key": "other",
-              "sales": 507,
-              "netSales": 491.46,
+              "sales": 437,
+              "netSales": 426.64,
               "cost": 91.85,
-              "grossProfit": 399.61,
+              "grossProfit": 334.79,
               "quantity": 43
             }
           ],
           "items": [
             {
               "category": "sport_rim",
+              "itemCode": "US2621813",
+              "itemName": "USED SPORT RIM 15X6.5 4X100",
+              "quantity": -1,
+              "sales": -200,
+              "netSales": -200,
+              "cost": -200,
+              "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SR15741-DHB-TE37",
               "itemName": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONZE -TE37",
               "quantity": 1,
-              "sales": 588,
-              "netSales": 588,
+              "sales": 788,
+              "netSales": 788,
               "cost": 770,
-              "grossProfit": -182
+              "grossProfit": 18
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 60,
-              "netSales": 55.56,
+              "sales": 30,
+              "netSales": 27.78,
               "cost": 0,
-              "grossProfit": 55.56
+              "grossProfit": 27.78
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 100,
-              "netSales": 92.6,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 92.6
+              "grossProfit": 55.56
             },
             {
               "category": "other",
@@ -9203,10 +9213,10 @@
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V (2026)",
               "quantity": 4,
-              "sales": 792,
-              "netSales": 792,
+              "sales": 862,
+              "netSales": 862,
               "cost": 944,
-              "grossProfit": -152
+              "grossProfit": -82
             },
             {
               "category": "passenger_tire",
@@ -9342,7 +9352,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T02:45:59.404Z"
+      "lastCollectedAt": "2026-12-21T02:52:35.986Z"
     },
     "SR": {
       "days": {
@@ -16827,7 +16837,7 @@
           ]
         },
         "2026-12-21": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -16855,14 +16865,24 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 10,
+              "quantity": 1
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            },
             {
               "category": "foreman_item",
               "itemCode": "NSR26120060",
@@ -16887,7 +16907,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T02:45:59.404Z"
+      "lastCollectedAt": "2026-12-21T02:52:35.986Z"
     },
     "ST": {
       "days": {
@@ -22429,7 +22449,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T02:45:59.404Z"
+      "lastCollectedAt": "2026-12-21T02:52:35.986Z"
     },
     "SK": {
       "days": {
@@ -26360,7 +26380,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T02:45:59.404Z"
+      "lastCollectedAt": "2026-12-21T02:52:35.986Z"
     },
     "KM": {
       "days": {
@@ -27164,8 +27184,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T02:45:59.404Z"
+      "lastCollectedAt": "2026-12-21T02:52:35.986Z"
     }
   },
-  "updatedAt": "2026-12-21T02:45:59.404Z"
+  "updatedAt": "2026-12-21T02:52:35.986Z"
 }
