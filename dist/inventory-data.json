@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-21T05:24:38.925Z",
+  "updatedAt": "2026-12-21T06:32:22.812Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 224,
-      "quantity": 1954,
-      "stockValue": 398416.05000000005
+      "sku": 223,
+      "quantity": 2020,
+      "stockValue": 406956.85000000003
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
       "sku": 426,
-      "quantity": 723,
-      "stockValue": 434447.25999999995
+      "quantity": 722,
+      "stockValue": 433697.25999999995
     },
     {
       "key": "absorber",
@@ -85,15 +85,15 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2472,
-      "stockValue": 178807.28
+      "quantity": 2471,
+      "stockValue": 178640.28
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 226,
-      "stockValue": 1990
+      "quantity": 225,
+      "stockValue": 1981.5
     },
     {
       "key": "parts",
@@ -105,9 +105,9 @@
     {
       "key": "battery",
       "name": "Battery",
-      "sku": 44,
-      "quantity": 76,
-      "stockValue": 15808.640000000001
+      "sku": 50,
+      "quantity": 87,
+      "stockValue": 18651.09
     },
     {
       "key": "flap",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 826,
-      "quantity": 2021,
-      "stockValue": 189015.75
+      "sku": 823,
+      "quantity": 2006,
+      "stockValue": 188165.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10654,
-      "stockValue": 62465.38999999999
+      "quantity": 10634,
+      "stockValue": 62430.48999999999
     },
     {
       "key": "non-stock-item",
@@ -1227,7 +1227,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 278,
           "price": 280
         },
@@ -1850,8 +1850,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 484,
+          "quantity": 6,
+          "cost": 440,
           "price": 428
         }
       ]
@@ -2115,8 +2115,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
-          "cost": 167,
+          "quantity": 14,
+          "cost": 142,
           "price": 138
         },
         {
@@ -2125,7 +2125,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 167,
+          "cost": 142,
           "price": 138
         }
       ]
@@ -2162,8 +2162,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
-          "cost": 173,
+          "quantity": 20,
+          "cost": 158,
           "price": 148
         },
         {
@@ -2172,7 +2172,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 5,
-          "cost": 173,
+          "cost": 158,
           "price": 148
         }
       ]
@@ -2225,11 +2225,20 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 10,
+          "cost": 155,
+          "price": 138
+        },
+        {
+          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 14,
-          "cost": 171,
+          "cost": 155,
           "price": 138
         }
       ]
@@ -2277,9 +2286,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "GENERAL 195/60/16 ALTIMAX GS6 - (2026)",
+      "name": "GENERAL 195/60/16 ALTIMAX GS6 89H FR CN (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 280,
+          "price": 280
+        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -3774,7 +3792,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 117.6,
           "price": 99
         }
@@ -4592,11 +4610,20 @@
         },
         {
           "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 94,
+          "price": 108
+        },
+        {
+          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 2,
-          "cost": 95,
+          "cost": 94,
           "price": 108
         }
       ]
@@ -4626,6 +4653,15 @@
           "quantity": 12,
           "cost": 109,
           "price": 118
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 109,
+          "price": 128
         }
       ]
     },
@@ -4669,8 +4705,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
-          "cost": 86,
+          "quantity": 21,
+          "cost": 85,
           "price": 88
         }
       ]
@@ -4702,6 +4738,15 @@
       "name": "WINRUN 205/45/16 R330 87W XL TL - (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 111,
+          "price": 148
+        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -4741,11 +4786,20 @@
         },
         {
           "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 116,
+          "price": 0
+        },
+        {
+          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 6,
-          "cost": 117,
+          "cost": 116,
           "price": 0
         }
       ]
@@ -4809,8 +4863,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
-          "cost": 117,
+          "quantity": 8,
+          "cost": 116,
           "price": 148
         },
         {
@@ -4819,7 +4873,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 2,
-          "cost": 117,
+          "cost": 116,
           "price": 148
         }
       ]
@@ -4912,7 +4966,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 8,
           "cost": 217,
           "price": 198
         },
@@ -5040,25 +5094,6 @@
       ]
     },
     {
-      "code": "TPZT176514VD-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "ZETA 175/65/14 VERDANT 84T TL TH (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 105,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "TPZT185515VD-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -5128,7 +5163,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 128,
           "price": 138
         }
@@ -5973,7 +6008,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 750,
           "price": 588
         }
@@ -21092,7 +21127,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 167,
           "price": 0
         }
@@ -22260,7 +22295,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 25,
+          "quantity": 24,
           "cost": 8.5,
           "price": 25
         }
@@ -36805,6 +36840,25 @@
       ]
     },
     {
+      "code": "BAMGODIN55L",
+      "groupKey": "battery",
+      "groupName": "Battery",
+      "brand": "",
+      "name": "AMARON GO DIN55L (LN2)",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 277.43,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "BAMHLM60B24L",
       "groupKey": "battery",
       "groupName": "Battery",
@@ -36817,7 +36871,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 234.65,
           "price": 0
         }
@@ -36855,8 +36909,27 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 5,
           "cost": 196.25,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "BAMHLMF60B24LS",
+      "groupKey": "battery",
+      "groupName": "Battery",
+      "brand": "",
+      "name": "AMARON FLO-HILIFE 60B24LS (NS60LS)",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 234.61,
           "price": 0
         }
       ]
@@ -36914,6 +36987,44 @@
           "location": "",
           "quantity": 2,
           "cost": 301.67,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "BAMHLMF85D23L",
+      "groupKey": "battery",
+      "groupName": "Battery",
+      "brand": "",
+      "name": "AMARON HI-LIFE BATTERY MF 85D23L NS70L",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 309.36,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "BAMHLPRDIN74",
+      "groupKey": "battery",
+      "groupName": "Battery",
+      "brand": "",
+      "name": "AMARON HI-LIFE BATTERY MF PRO DIN74L",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 446.29,
           "price": 0
         }
       ]
@@ -37375,6 +37486,25 @@
       ]
     },
     {
+      "code": "BVRMFBKD60LS",
+      "groupKey": "battery",
+      "groupName": "Battery",
+      "brand": "",
+      "name": "VARTA BLUE DYNAMIC SLI BATTERY MF -55B24LS-",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 214.2,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "BVRMFBL105D31L",
       "groupKey": "battery",
       "groupName": "Battery",
@@ -37470,6 +37600,25 @@
       ]
     },
     {
+      "code": "BVRMFBLD65B24L",
+      "groupKey": "battery",
+      "groupName": "Battery",
+      "brand": "",
+      "name": "VARTA BLUE DYNAMIC SLI BATTERY MF -55B24L-",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 214.2,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "BVRMFSLEQ85",
       "groupKey": "battery",
       "groupName": "Battery",
@@ -37501,8 +37650,8 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
-          "cost": 267.14,
+          "quantity": 2,
+          "cost": 275.87,
           "price": 0
         },
         {
@@ -40585,25 +40734,6 @@
       ]
     },
     {
-      "code": "US2614184",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X6.5 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 50,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "US2614185",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -41573,25 +41703,6 @@
       ]
     },
     {
-      "code": "US2614842",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X7 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 62.5,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "US2614880",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -41877,25 +41988,6 @@
       ]
     },
     {
-      "code": "US2615144",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X7 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 62.5,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "US2615149",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -42176,25 +42268,6 @@
           "location": "",
           "quantity": 4,
           "cost": 75,
-          "price": 0
-        }
-      ]
-    },
-    {
-      "code": "US2615247",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X7 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 50,
           "price": 0
         }
       ]
@@ -52192,25 +52265,6 @@
       ]
     },
     {
-      "code": "US2621539",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 18X8.5 5X114",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 350,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "US2621547",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -52934,6 +52988,44 @@
     },
     {
       "code": "US2621813",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US2621818",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US2621826",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
       "brand": "",
@@ -54479,7 +54571,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 70,
+          "quantity": 68,
           "cost": 2.6,
           "price": 45
         }
@@ -58763,7 +58855,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 314,
+          "quantity": 298,
           "cost": 1.65,
           "price": 10
         },
@@ -58772,7 +58864,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 223,
+          "quantity": 221,
           "cost": 1.65,
           "price": 10
         },
