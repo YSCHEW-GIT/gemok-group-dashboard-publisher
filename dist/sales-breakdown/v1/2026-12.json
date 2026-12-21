@@ -9122,23 +9122,23 @@
           ]
         },
         "2026-12-21": {
-          "documents": 13,
+          "documents": 14,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 5470,
-              "netSales": 5470,
+              "sales": 6270,
+              "netSales": 6270,
               "cost": 5233,
-              "grossProfit": 237,
-              "quantity": 25
+              "grossProfit": 1037,
+              "quantity": 41
             },
             {
               "key": "sport_rim",
-              "sales": 1176,
-              "netSales": 1176,
-              "cost": 1150,
-              "grossProfit": 26,
-              "quantity": 0
+              "sales": 3076,
+              "netSales": 3076,
+              "cost": 2400,
+              "grossProfit": 676,
+              "quantity": 17
             },
             {
               "key": "foreman_item",
@@ -9169,6 +9169,16 @@
               "grossProfit": 100
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "UT195515",
+              "itemName": "USED TIRE 195/55/15",
+              "quantity": 16,
+              "sales": 800,
+              "netSales": 800,
+              "cost": 0,
+              "grossProfit": 800
+            },
+            {
               "category": "sport_rim",
               "itemCode": "US2621813",
               "itemName": "USED SPORT RIM 15X6.5 4X100",
@@ -9187,6 +9197,56 @@
               "netSales": -200,
               "cost": -200,
               "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2614184",
+              "itemName": "USED SPORT RIM 15X6.5 4X100",
+              "quantity": 4,
+              "sales": 350,
+              "netSales": 350,
+              "cost": 200,
+              "grossProfit": 150
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2614842",
+              "itemName": "USED SPORT RIM 15X7 4X100",
+              "quantity": 4,
+              "sales": 350,
+              "netSales": 350,
+              "cost": 250,
+              "grossProfit": 100
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2615144",
+              "itemName": "USED SPORT RIM 15X7 4X100",
+              "quantity": 4,
+              "sales": 350,
+              "netSales": 350,
+              "cost": 250,
+              "grossProfit": 100
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2615247",
+              "itemName": "USED SPORT RIM 15X7 4X100",
+              "quantity": 4,
+              "sales": 350,
+              "netSales": 350,
+              "cost": 200,
+              "grossProfit": 150
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2621539",
+              "itemName": "USED SPORT RIM 18X8.5 5X114",
+              "quantity": 1,
+              "sales": 500,
+              "netSales": 500,
+              "cost": 350,
+              "grossProfit": 150
             },
             {
               "category": "sport_rim",
@@ -9462,7 +9522,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:39:13.651Z"
+      "lastCollectedAt": "2026-12-21T05:45:22.065Z"
     },
     "SR": {
       "days": {
@@ -16967,11 +17027,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1168,
-              "netSales": 1168,
-              "cost": 604.3,
+              "sales": 1182,
+              "netSales": 1182,
+              "cost": 618.3,
               "grossProfit": 563.7,
-              "quantity": 11
+              "quantity": 12
             },
             {
               "key": "other",
@@ -17194,6 +17254,16 @@
               "grossProfit": 0
             },
             {
+              "category": "foreman_item",
+              "itemCode": "NSR26120063",
+              "itemName": "ABSORBER MOUNTING BUSH RR WIRA, WAJA, SAVVY, BLM (SUSA)",
+              "quantity": 1,
+              "sales": 14,
+              "netSales": 14,
+              "cost": 14,
+              "grossProfit": 0
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "TUBELESS VALVE RUBBER",
@@ -17257,7 +17327,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:39:13.651Z"
+      "lastCollectedAt": "2026-12-21T05:45:22.065Z"
     },
     "ST": {
       "days": {
@@ -22879,7 +22949,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:39:13.651Z"
+      "lastCollectedAt": "2026-12-21T05:45:22.065Z"
     },
     "SK": {
       "days": {
@@ -26861,7 +26931,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:39:13.651Z"
+      "lastCollectedAt": "2026-12-21T05:45:22.065Z"
     },
     "KM": {
       "days": {
@@ -27665,8 +27735,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:39:13.651Z"
+      "lastCollectedAt": "2026-12-21T05:45:22.065Z"
     }
   },
-  "updatedAt": "2026-12-21T05:39:13.651Z"
+  "updatedAt": "2026-12-21T05:45:22.065Z"
 }
