@@ -9122,15 +9122,15 @@
           ]
         },
         "2026-12-21": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4276,
-              "netSales": 4276,
+              "sales": 4376,
+              "netSales": 4376,
               "cost": 4301,
-              "grossProfit": -25,
-              "quantity": 15
+              "grossProfit": 75,
+              "quantity": 17
             },
             {
               "key": "sport_rim",
@@ -9158,6 +9158,16 @@
             }
           ],
           "items": [
+            {
+              "category": "passenger_tire",
+              "itemCode": "UT204516",
+              "itemName": "USED TIRE 205/45/16",
+              "quantity": 2,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 0,
+              "grossProfit": 100
+            },
             {
               "category": "sport_rim",
               "itemCode": "US2621813",
@@ -9422,7 +9432,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:07:44.811Z"
+      "lastCollectedAt": "2026-12-21T05:13:52.671Z"
     },
     "SR": {
       "days": {
@@ -17207,7 +17217,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:07:44.811Z"
+      "lastCollectedAt": "2026-12-21T05:13:52.671Z"
     },
     "ST": {
       "days": {
@@ -22829,7 +22839,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:07:44.811Z"
+      "lastCollectedAt": "2026-12-21T05:13:52.671Z"
     },
     "SK": {
       "days": {
@@ -26721,7 +26731,7 @@
           ]
         },
         "2026-12-21": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -26741,18 +26751,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 189,
-              "netSales": 189,
+              "sales": 210,
+              "netSales": 210,
               "cost": 130,
-              "grossProfit": 59,
+              "grossProfit": 80,
               "quantity": 3
             },
             {
               "key": "other",
-              "sales": 81,
-              "netSales": 81,
+              "sales": 90,
+              "netSales": 90,
               "cost": 2.2,
-              "grossProfit": 78.8,
+              "grossProfit": 87.8,
               "quantity": 3
             }
           ],
@@ -26762,56 +26772,56 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 27,
-              "netSales": 27,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 27
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 9,
-              "netSales": 9,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 9
+              "grossProfit": 10
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 2,
-              "sales": 27,
-              "netSales": 27,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 27
+              "grossProfit": 30
             },
             {
               "category": "foreman_item",
               "itemCode": "OPRCVTF4LT",
               "itemName": "PROTON EXORA,INSPIRA, PREVE, SAGA FLX CVT FLUID 4LT",
               "quantity": 1,
-              "sales": 162,
-              "netSales": 162,
+              "sales": 180,
+              "netSales": 180,
               "cost": 130,
-              "grossProfit": 32
+              "grossProfit": 50
             },
             {
               "category": "other",
               "itemCode": "XLPTBP00",
               "itemName": "LMS BP-00 TIRE PATCHES",
               "quantity": 1,
-              "sales": 45,
-              "netSales": 45,
+              "sales": 50,
+              "netSales": 50,
               "cost": 2.2,
-              "grossProfit": 42.8
+              "grossProfit": 47.8
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:07:44.811Z"
+      "lastCollectedAt": "2026-12-21T05:13:52.671Z"
     },
     "KM": {
       "days": {
@@ -27615,8 +27625,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-21T05:07:44.811Z"
+      "lastCollectedAt": "2026-12-21T05:13:52.671Z"
     }
   },
-  "updatedAt": "2026-12-21T05:07:44.811Z"
+  "updatedAt": "2026-12-21T05:13:52.671Z"
 }
