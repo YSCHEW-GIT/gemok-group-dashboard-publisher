@@ -9745,19 +9745,19 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2960,
-              "netSales": 2960,
+              "sales": 3030,
+              "netSales": 3030,
               "cost": 2846,
-              "grossProfit": 114,
+              "grossProfit": 184,
               "quantity": 14
             },
             {
               "key": "sport_rim",
               "sales": 488,
               "netSales": 488,
-              "cost": 759,
-              "grossProfit": -271,
-              "quantity": 1
+              "cost": 459,
+              "grossProfit": 29,
+              "quantity": 0
             },
             {
               "key": "foreman_item",
@@ -9769,43 +9769,53 @@
             },
             {
               "key": "other",
-              "sales": 660,
-              "netSales": 643.72,
+              "sales": 590,
+              "netSales": 578.9,
               "cost": 92.66,
-              "grossProfit": 551.06,
+              "grossProfit": 486.24,
               "quantity": 66
             }
           ],
           "items": [
             {
               "category": "sport_rim",
+              "itemCode": "US2621845",
+              "itemName": "USED SPORT RIM 15X7 4X100",
+              "quantity": -1,
+              "sales": -300,
+              "netSales": -300,
+              "cost": -300,
+              "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SIMPDHB1541TE37",
               "itemName": "SPORT RIM 15X7 4X100 ET38 HYPER BRONZE TE37",
               "quantity": 1,
-              "sales": 488,
-              "netSales": 488,
+              "sales": 788,
+              "netSales": 788,
               "cost": 759,
-              "grossProfit": -271
+              "grossProfit": 29
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 4,
-              "sales": 120,
-              "netSales": 111.12,
+              "sales": 90,
+              "netSales": 83.34,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 83.34
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 10,
-              "sales": 100,
-              "netSales": 92.6,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 92.6
+              "grossProfit": 55.56
             },
             {
               "category": "foreman_item",
@@ -9822,10 +9832,10 @@
               "itemCode": "TPZT195515VR-26",
               "itemName": "ZETA 195/55/15 VERDANT 85V TL TH (2026)",
               "quantity": 4,
-              "sales": 552,
-              "netSales": 552,
+              "sales": 622,
+              "netSales": 622,
               "cost": 512,
-              "grossProfit": 40
+              "grossProfit": 110
             },
             {
               "category": "passenger_tire",
@@ -9951,7 +9961,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T03:30:40.528Z"
+      "lastCollectedAt": "2026-12-22T03:36:51.357Z"
     },
     "SR": {
       "days": {
@@ -18005,7 +18015,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T03:30:40.528Z"
+      "lastCollectedAt": "2026-12-22T03:36:51.357Z"
     },
     "ST": {
       "days": {
@@ -23786,7 +23796,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T03:30:40.528Z"
+      "lastCollectedAt": "2026-12-22T03:36:51.357Z"
     },
     "SK": {
       "days": {
@@ -27967,7 +27977,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T03:30:40.528Z"
+      "lastCollectedAt": "2026-12-22T03:36:51.357Z"
     },
     "KM": {
       "days": {
@@ -28809,8 +28819,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T03:30:40.528Z"
+      "lastCollectedAt": "2026-12-22T03:36:51.357Z"
     }
   },
-  "updatedAt": "2026-12-22T03:30:40.528Z"
+  "updatedAt": "2026-12-22T03:36:51.357Z"
 }
