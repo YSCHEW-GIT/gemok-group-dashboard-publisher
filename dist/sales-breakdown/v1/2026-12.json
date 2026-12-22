@@ -10221,7 +10221,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T08:04:38.030Z"
+      "lastCollectedAt": "2026-12-22T08:10:46.628Z"
     },
     "SR": {
       "days": {
@@ -18155,15 +18155,15 @@
           ]
         },
         "2026-12-22": {
-          "documents": 15,
+          "documents": 17,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 3068,
-              "netSales": 3068,
-              "cost": 2849,
-              "grossProfit": 219,
-              "quantity": 11
+              "sales": 3324,
+              "netSales": 3324,
+              "cost": 3107,
+              "grossProfit": 217,
+              "quantity": 13
             },
             {
               "key": "sport_rim",
@@ -18175,19 +18175,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1133,
-              "netSales": 1133,
-              "cost": 526.5,
-              "grossProfit": 606.5,
-              "quantity": 12
+              "sales": 1253,
+              "netSales": 1253,
+              "cost": 578.5,
+              "grossProfit": 674.5,
+              "quantity": 13
             },
             {
               "key": "other",
-              "sales": 718,
-              "netSales": 718,
-              "cost": 86.2,
-              "grossProfit": 631.8,
-              "quantity": 54
+              "sales": 802,
+              "netSales": 802,
+              "cost": 87.5,
+              "grossProfit": 714.5,
+              "quantity": 61
             }
           ],
           "items": [
@@ -18215,21 +18215,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 11,
-              "sales": 220,
-              "netSales": 220,
+              "quantity": 12,
+              "sales": 250,
+              "netSales": 250,
               "cost": 0,
-              "grossProfit": 220
+              "grossProfit": 250
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 26,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 30,
+              "sales": 160,
+              "netSales": 160,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 160
             },
             {
               "category": "foreman_item",
@@ -18280,6 +18280,16 @@
               "netSales": 306,
               "cost": 240,
               "grossProfit": 66
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPLF195515LH41-26",
+              "itemName": "LAUFENN 195/55/15 LH41 85H TL (2026)",
+              "quantity": 2,
+              "sales": 256,
+              "netSales": 256,
+              "cost": 258,
+              "grossProfit": -2
             },
             {
               "category": "foreman_item",
@@ -18440,12 +18450,32 @@
               "netSales": 40,
               "cost": 13.2,
               "grossProfit": 26.8
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "Tubeless Valve-Rubber",
+              "quantity": 2,
+              "sales": 14,
+              "netSales": 14,
+              "cost": 1.3,
+              "grossProfit": 12.7
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPBNCD1288MPLT",
+              "itemName": "BRAKE PAD CD1288M-PLT ALMERAN17,LIVINA,LATIO 1.8,VIOS 23,NGC102",
+              "quantity": 1,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 52,
+              "grossProfit": 68
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T08:04:38.030Z"
+      "lastCollectedAt": "2026-12-22T08:10:46.628Z"
     },
     "ST": {
       "days": {
@@ -24130,10 +24160,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4592,
-              "netSales": 4592,
+              "sales": 4662,
+              "netSales": 4662,
               "cost": 4320,
-              "grossProfit": 272,
+              "grossProfit": 342,
               "quantity": 20
             },
             {
@@ -24146,18 +24176,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 445,
-              "netSales": 445,
+              "sales": 420,
+              "netSales": 420,
               "cost": 190.3,
-              "grossProfit": 254.7,
+              "grossProfit": 229.7,
               "quantity": 5
             },
             {
               "key": "other",
-              "sales": 334,
-              "netSales": 334,
+              "sales": 264,
+              "netSales": 264,
               "cost": 17.8,
-              "grossProfit": 316.2,
+              "grossProfit": 246.2,
               "quantity": 45
             }
           ],
@@ -24167,20 +24197,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 8,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 22,
-              "sales": 80,
-              "netSales": 80,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 40
             },
             {
               "category": "other",
@@ -24257,20 +24287,20 @@
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 4,
-              "sales": 632,
-              "netSales": 632,
+              "sales": 702,
+              "netSales": 702,
               "cost": 636,
-              "grossProfit": -4
+              "grossProfit": 66
             },
             {
               "category": "foreman_item",
               "itemCode": "POFPRKN",
               "itemName": "OIL FILTER PERODUA 00R01",
               "quantity": 1,
-              "sales": 25,
-              "netSales": 25,
+              "sales": 0,
+              "netSales": 0,
               "cost": 7.5,
-              "grossProfit": 17.5
+              "grossProfit": -7.5
             },
             {
               "category": "foreman_item",
@@ -24316,7 +24346,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T08:04:38.030Z"
+      "lastCollectedAt": "2026-12-22T08:10:46.628Z"
     },
     "SK": {
       "days": {
@@ -28547,7 +28577,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T08:04:38.030Z"
+      "lastCollectedAt": "2026-12-22T08:10:46.628Z"
     },
     "KM": {
       "days": {
@@ -29389,8 +29419,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T08:04:38.030Z"
+      "lastCollectedAt": "2026-12-22T08:10:46.628Z"
     }
   },
-  "updatedAt": "2026-12-22T08:04:38.030Z"
+  "updatedAt": "2026-12-22T08:10:46.628Z"
 }
