@@ -9911,7 +9911,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T02:43:38.040Z"
+      "lastCollectedAt": "2026-12-22T02:49:47.411Z"
     },
     "SR": {
       "days": {
@@ -17935,7 +17935,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T02:43:38.040Z"
+      "lastCollectedAt": "2026-12-22T02:49:47.411Z"
     },
     "ST": {
       "days": {
@@ -23616,7 +23616,7 @@
           ]
         },
         "2026-12-22": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -23644,11 +23644,11 @@
             },
             {
               "key": "other",
-              "sales": 30,
-              "netSales": 30,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 30,
-              "quantity": 9
+              "grossProfit": 40,
+              "quantity": 10
             }
           ],
           "items": [
@@ -23683,6 +23683,16 @@
               "grossProfit": 0
             },
             {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
@@ -23706,7 +23716,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T02:43:38.040Z"
+      "lastCollectedAt": "2026-12-22T02:49:47.411Z"
     },
     "SK": {
       "days": {
@@ -27857,7 +27867,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T02:43:38.040Z"
+      "lastCollectedAt": "2026-12-22T02:49:47.411Z"
     },
     "KM": {
       "days": {
@@ -28699,8 +28709,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T02:43:38.040Z"
+      "lastCollectedAt": "2026-12-22T02:49:47.411Z"
     }
   },
-  "updatedAt": "2026-12-22T02:43:38.040Z"
+  "updatedAt": "2026-12-22T02:49:47.411Z"
 }
