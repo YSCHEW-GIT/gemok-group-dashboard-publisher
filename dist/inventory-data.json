@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-22T06:29:05.047Z",
+  "updatedAt": "2026-12-22T07:37:25.671Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 221,
-      "quantity": 2102,
-      "stockValue": 412472.61000000004
+      "quantity": 2092,
+      "stockValue": 410370.61000000004
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 426,
-      "quantity": 722,
-      "stockValue": 433769.25999999995
+      "sku": 428,
+      "quantity": 724,
+      "stockValue": 435449.25999999995
     },
     {
       "key": "absorber",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2458,
-      "stockValue": 177769.02000000002
+      "quantity": 2457,
+      "stockValue": 177740.02000000002
     },
     {
       "key": "oil-filter",
@@ -105,9 +105,9 @@
     {
       "key": "battery",
       "name": "Battery",
-      "sku": 49,
-      "quantity": 84,
-      "stockValue": 17860.5
+      "sku": 50,
+      "quantity": 85,
+      "stockValue": 18136.950000000004
     },
     {
       "key": "flap",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10448,
-      "stockValue": 62047.69999999999
+      "quantity": 10436,
+      "stockValue": 62024.19999999999
     },
     {
       "key": "non-stock-item",
@@ -182,8 +182,8 @@
     {
       "key": "used-tire",
       "name": "Used Tire",
-      "sku": 1,
-      "quantity": 1,
+      "sku": 2,
+      "quantity": 2,
       "stockValue": 0
     }
   ],
@@ -2171,7 +2171,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 11,
           "cost": 159,
           "price": 148
         }
@@ -2209,7 +2209,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 12,
           "cost": 171,
           "price": 148
         }
@@ -2622,7 +2622,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 281,
           "price": 258
         }
@@ -8905,6 +8905,44 @@
           "quantity": 1,
           "cost": 770,
           "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR1541ET28-DG-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET28 DARK GOLD -TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 860,
+          "price": 688
+        }
+      ]
+    },
+    {
+      "code": "SR1541ET35-DG-TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 DARK GOLD SAND -TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 820,
+          "price": 688
         }
       ]
     },
@@ -20235,7 +20273,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 49,
+          "quantity": 48,
           "cost": 29,
           "price": 100
         },
@@ -37232,6 +37270,25 @@
           "location": "",
           "quantity": 1,
           "cost": 196.91,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "BCWNS65L",
+      "groupKey": "battery",
+      "groupName": "Battery",
+      "brand": "",
+      "name": "CWORKS BATTERY 75D23L MF",
+      "spec": "79",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 276.45,
           "price": 0
         }
       ]
@@ -54946,7 +55003,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 9,
           "cost": 3.5,
           "price": 35
         },
@@ -58910,7 +58967,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 215,
+          "quantity": 213,
           "cost": 1.65,
           "price": 10
         },
@@ -58919,7 +58976,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 223,
+          "quantity": 219,
           "cost": 1.65,
           "price": 10
         },
@@ -58928,7 +58985,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 853,
+          "quantity": 849,
           "cost": 1.65,
           "price": 10
         }
@@ -64006,6 +64063,25 @@
           "location": "",
           "quantity": 1,
           "cost": 58,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "UT186015",
+      "groupKey": "used-tire",
+      "groupName": "Used Tire",
+      "brand": "",
+      "name": "USED TIRE 185/60/15",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 0,
           "price": 0
         }
       ]
