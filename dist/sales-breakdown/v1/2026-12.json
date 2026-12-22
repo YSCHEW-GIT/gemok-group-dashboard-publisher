@@ -9741,15 +9741,15 @@
           ]
         },
         "2026-12-22": {
-          "documents": 27,
+          "documents": 28,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 8282,
-              "netSales": 8282,
-              "cost": 7948,
-              "grossProfit": 334,
-              "quantity": 42
+              "sales": 9162,
+              "netSales": 9162,
+              "cost": 8924,
+              "grossProfit": 238,
+              "quantity": 46
             },
             {
               "key": "sport_rim",
@@ -9761,19 +9761,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1825,
-              "netSales": 1823.52,
-              "cost": 892.59,
-              "grossProfit": 930.93,
-              "quantity": 10
+              "sales": 2045,
+              "netSales": 2043.52,
+              "cost": 1088.84,
+              "grossProfit": 954.68,
+              "quantity": 11
             },
             {
               "key": "other",
-              "sales": 1490,
-              "netSales": 1433.02,
-              "cost": 138.86,
-              "grossProfit": 1294.16,
-              "quantity": 164
+              "sales": 1600,
+              "netSales": 1537.84,
+              "cost": 145.46,
+              "grossProfit": 1392.38,
+              "quantity": 173
             }
           ],
           "items": [
@@ -9801,21 +9801,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 20,
-              "sales": 360,
-              "netSales": 333.36,
+              "quantity": 21,
+              "sales": 390,
+              "netSales": 361.14,
               "cost": 0,
-              "grossProfit": 333.36
+              "grossProfit": 361.14
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 62,
-              "sales": 360,
-              "netSales": 333.36,
+              "quantity": 66,
+              "sales": 400,
+              "netSales": 370.4,
               "cost": 0,
-              "grossProfit": 333.36
+              "grossProfit": 370.4
             },
             {
               "category": "foreman_item",
@@ -9978,6 +9978,16 @@
               "grossProfit": 50
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPCT185515CC7-26",
+              "itemName": "CONTINENTAL 185/55/15 COMFORT CONTACT CC7 82V CN (2026)",
+              "quantity": 4,
+              "sales": 880,
+              "netSales": 880,
+              "cost": 976,
+              "grossProfit": -96
+            },
+            {
               "category": "foreman_item",
               "itemCode": "PADTSTCK028-P",
               "itemName": "THUNDERSTORM BRAKE PAD FRT PRD BEZZA/AXIA/MYVI TCK028-P",
@@ -10081,11 +10091,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 38,
-              "sales": 380,
-              "netSales": 380,
-              "cost": 62.7,
-              "grossProfit": 317.3
+              "quantity": 42,
+              "sales": 420,
+              "netSales": 420,
+              "cost": 69.3,
+              "grossProfit": 350.7
             },
             {
               "category": "other",
@@ -10116,12 +10126,22 @@
               "netSales": 530,
               "cost": 398.09,
               "grossProfit": 131.91
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "BAMHLMF50B20L",
+              "itemName": "AMARON HI-LIFE 50B20L NS40ZL",
+              "quantity": 1,
+              "sales": 220,
+              "netSales": 220,
+              "cost": 196.25,
+              "grossProfit": 23.75
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T06:13:23.129Z"
+      "lastCollectedAt": "2026-12-22T06:19:30.862Z"
     },
     "SR": {
       "days": {
@@ -18285,7 +18305,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T06:13:23.129Z"
+      "lastCollectedAt": "2026-12-22T06:19:30.862Z"
     },
     "ST": {
       "days": {
@@ -24116,7 +24136,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T06:13:23.129Z"
+      "lastCollectedAt": "2026-12-22T06:19:30.862Z"
     },
     "SK": {
       "days": {
@@ -28327,7 +28347,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T06:13:23.129Z"
+      "lastCollectedAt": "2026-12-22T06:19:30.862Z"
     },
     "KM": {
       "days": {
@@ -29169,8 +29189,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-22T06:13:23.129Z"
+      "lastCollectedAt": "2026-12-22T06:19:30.862Z"
     }
   },
-  "updatedAt": "2026-12-22T06:13:23.129Z"
+  "updatedAt": "2026-12-22T06:19:30.862Z"
 }
