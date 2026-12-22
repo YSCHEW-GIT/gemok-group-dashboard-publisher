@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-22T07:37:25.671Z",
+  "updatedAt": "2026-12-22T08:46:25.972Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 221,
-      "quantity": 2092,
-      "stockValue": 410370.61000000004
+      "sku": 220,
+      "quantity": 2078,
+      "stockValue": 407509.81000000006
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 428,
-      "quantity": 724,
-      "stockValue": 435449.25999999995
+      "sku": 427,
+      "quantity": 723,
+      "stockValue": 434740.25999999995
     },
     {
       "key": "absorber",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 76,
-      "quantity": 273,
-      "stockValue": 13422.75
+      "quantity": 272,
+      "stockValue": 13370.75
     },
     {
       "key": "brake-pump",
@@ -85,15 +85,15 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2457,
-      "stockValue": 177740.02000000002
+      "quantity": 2453,
+      "stockValue": 177557.22
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 15,
-      "quantity": 222,
-      "stockValue": 1957
+      "quantity": 221,
+      "stockValue": 1949.5
     },
     {
       "key": "parts",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 826,
-      "quantity": 2009,
-      "stockValue": 188865.75
+      "sku": 827,
+      "quantity": 2010,
+      "stockValue": 189116.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10436,
-      "stockValue": 62024.19999999999
+      "quantity": 10416,
+      "stockValue": 61969.99999999999
     },
     {
       "key": "non-stock-item",
@@ -182,8 +182,8 @@
     {
       "key": "used-tire",
       "name": "Used Tire",
-      "sku": 2,
-      "quantity": 2,
+      "sku": 1,
+      "quantity": 1,
       "stockValue": 0
     }
   ],
@@ -381,7 +381,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 145,
           "price": 0
         },
@@ -1331,7 +1331,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 9,
           "cost": 231,
           "price": 198
         },
@@ -2435,7 +2435,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 26,
+          "quantity": 24,
           "cost": 145,
           "price": 0
         }
@@ -2519,7 +2519,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 8,
           "cost": 129,
           "price": 128
         },
@@ -3075,7 +3075,16 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 238,
+          "cost": 265,
+          "price": 270
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 265,
           "price": 270
         }
       ]
@@ -3676,25 +3685,6 @@
       ]
     },
     {
-      "code": "TPTY226517CR1-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "TOYO 225/65/17 PXCR1 SUV 106V (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 334,
-          "price": 360
-        }
-      ]
-    },
-    {
       "code": "TPTY235018CR1",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -4209,7 +4199,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 194.4,
           "price": 210
         }
@@ -4992,7 +4982,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 7,
           "cost": 237,
           "price": 208
         }
@@ -10743,25 +10733,6 @@
           "location": "",
           "quantity": 1,
           "cost": 688,
-          "price": 488
-        }
-      ]
-    },
-    {
-      "code": "SR157044H-UHB-TE37",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7.0 4X114.3 ET38 73.1 ULTRA HYPER BLACK 657E-04899 (TE37)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 709,
           "price": 488
         }
       ]
@@ -18837,7 +18808,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 52,
           "price": 130
         }
@@ -20941,7 +20912,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 8,
           "cost": 118,
           "price": 240
         }
@@ -21930,7 +21901,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 13,
+          "quantity": 10,
           "cost": 21.6,
           "price": 60
         }
@@ -22501,7 +22472,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 22,
+          "quantity": 21,
           "cost": 7.5,
           "price": 25
         }
@@ -47475,6 +47446,25 @@
       ]
     },
     {
+      "code": "US2618046",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 8H",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 251,
+          "price": 251
+        }
+      ]
+    },
+    {
       "code": "US2618060",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -56868,7 +56858,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 8,
           "cost": 16.5,
           "price": 100
         },
@@ -58245,7 +58235,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 9,
           "cost": 12,
           "price": 80
         },
@@ -58903,7 +58893,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 445,
+          "quantity": 443,
           "cost": 0.65,
           "price": 7
         },
@@ -58921,7 +58911,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 249,
+          "quantity": 247,
           "cost": 0.65,
           "price": 7
         },
@@ -58958,7 +58948,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 230,
+          "quantity": 224,
           "cost": 1.65,
           "price": 10
         },
@@ -58976,7 +58966,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 219,
+          "quantity": 211,
           "cost": 1.65,
           "price": 10
         },
@@ -64063,25 +64053,6 @@
           "location": "",
           "quantity": 1,
           "cost": 58,
-          "price": 0
-        }
-      ]
-    },
-    {
-      "code": "UT186015",
-      "groupKey": "used-tire",
-      "groupName": "Used Tire",
-      "brand": "",
-      "name": "USED TIRE 185/60/15",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 0,
           "price": 0
         }
       ]
