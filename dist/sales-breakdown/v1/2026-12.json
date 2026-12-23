@@ -10269,7 +10269,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
+      "lastCollectedAt": "2026-12-23T02:06:07.330Z"
     },
     "SR": {
       "days": {
@@ -18592,15 +18592,15 @@
           ]
         },
         "2026-12-23": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 50,
+              "netSales": 50,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 50,
+              "quantity": 1
             },
             {
               "key": "sport_rim",
@@ -18629,6 +18629,16 @@
           ],
           "items": [
             {
+              "category": "passenger_tire",
+              "itemCode": "NSK215017",
+              "itemName": "USED TAYAR 215/50/17-911",
+              "quantity": 1,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 0,
+              "grossProfit": 50
+            },
+            {
               "category": "other",
               "itemCode": "SRVCHG",
               "itemName": "SERVICE CHARGE",
@@ -18642,7 +18652,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
+      "lastCollectedAt": "2026-12-23T02:06:07.330Z"
     },
     "ST": {
       "days": {
@@ -24601,7 +24611,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
+      "lastCollectedAt": "2026-12-23T02:06:07.330Z"
     },
     "SK": {
       "days": {
@@ -28870,7 +28880,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
+      "lastCollectedAt": "2026-12-23T02:06:07.330Z"
     },
     "KM": {
       "days": {
@@ -29750,8 +29760,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
+      "lastCollectedAt": "2026-12-23T02:06:07.330Z"
     }
   },
-  "updatedAt": "2026-12-23T01:58:29.208Z"
+  "updatedAt": "2026-12-23T02:06:07.330Z"
 }
