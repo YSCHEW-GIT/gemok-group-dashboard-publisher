@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-23T07:37:13.237Z",
+  "updatedAt": "2026-12-23T08:46:20.027Z",
   "stores": [
     {
       "code": "SI",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2451,
-      "stockValue": 177337.22
+      "quantity": 2463,
+      "stockValue": 177596.41999999998
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
-      "sku": 15,
-      "quantity": 220,
-      "stockValue": 1941.5
+      "sku": 16,
+      "quantity": 253,
+      "stockValue": 2335
     },
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 685,
-      "quantity": 3853.5,
-      "stockValue": 124028.24999999994
+      "sku": 686,
+      "quantity": 3862.5,
+      "stockValue": 124356.74999999994
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 827,
-      "quantity": 2011,
-      "stockValue": 189416.75
+      "sku": 828,
+      "quantity": 2012,
+      "stockValue": 189667.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10748,
-      "stockValue": 63377.09999999999
+      "quantity": 10746,
+      "stockValue": 63370.09999999999
     },
     {
       "key": "non-stock-item",
@@ -21985,7 +21985,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 23,
           "cost": 21.6,
           "price": 70
         },
@@ -22340,7 +22340,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 20,
           "cost": 8.5,
           "price": 25
         },
@@ -22413,6 +22413,25 @@
       ]
     },
     {
+      "code": "POFMZ302BIG",
+      "groupKey": "oil-filter",
+      "groupName": "Oil Filter",
+      "brand": "",
+      "name": "OIL FILTER MAZDA 3,5,6,CX7,CX9,2.0,2.5CC (SH01-14-302)",
+      "spec": "83",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 25,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "POFNS65F00",
       "groupKey": "oil-filter",
       "groupName": "Oil Filter",
@@ -22425,7 +22444,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 6,
           "cost": 8.5,
           "price": 25
         },
@@ -22519,7 +22538,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 5,
           "cost": 20,
           "price": 30
         },
@@ -22547,7 +22566,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 7,
           "cost": 20,
           "price": 40
         }
@@ -22566,7 +22585,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 6,
           "cost": 8.5,
           "price": 25
         }
@@ -22604,8 +22623,8 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
-          "cost": 6.5,
+          "quantity": 4,
+          "cost": 7.5,
           "price": 30
         },
         {
@@ -22614,7 +22633,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 22,
-          "cost": 6.5,
+          "cost": 7.5,
           "price": 30
         }
       ]
@@ -22632,7 +22651,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 12,
           "cost": 7.5,
           "price": 25
         },
@@ -25266,7 +25285,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 8,
           "cost": 10,
           "price": 30
         },
@@ -25588,7 +25607,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 5,
           "cost": 8,
           "price": 45
         },
@@ -36122,6 +36141,25 @@
           "quantity": 1,
           "cost": 49.5,
           "price": 100
+        }
+      ]
+    },
+    {
+      "code": "PWBPRTFRT",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "WHEEL BEARING HUB FRT WAJA/GEN2/PERSONA/EXORA/SATRIA/NEO + OIL SEAL (NTN)(AU0823)",
+      "spec": "83",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 5,
+          "cost": 58.5,
+          "price": 0
         }
       ]
     },
@@ -47559,6 +47597,25 @@
       ]
     },
     {
+      "code": "US2618069",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 251,
+          "price": 251
+        }
+      ]
+    },
+    {
       "code": "US2618085",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -55030,7 +55087,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 59,
+          "quantity": 57,
           "cost": 3.5,
           "price": 35
         },
