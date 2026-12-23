@@ -10269,7 +10269,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:21:23.922Z"
+      "lastCollectedAt": "2026-12-23T02:29:02.173Z"
     },
     "SR": {
       "days": {
@@ -18592,15 +18592,15 @@
           ]
         },
         "2026-12-23": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 50,
-              "netSales": 50,
-              "cost": 0,
-              "grossProfit": 50,
-              "quantity": 1
+              "sales": 642,
+              "netSales": 642,
+              "cost": 636,
+              "grossProfit": 6,
+              "quantity": 5
             },
             {
               "key": "sport_rim",
@@ -18620,11 +18620,11 @@
             },
             {
               "key": "other",
-              "sales": 10,
-              "netSales": 10,
-              "cost": 0,
-              "grossProfit": 10,
-              "quantity": 1
+              "sales": 280,
+              "netSales": 280,
+              "cost": 58.6,
+              "grossProfit": 221.4,
+              "quantity": 12
             }
           ],
           "items": [
@@ -18640,6 +18640,26 @@
             },
             {
               "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
               "itemCode": "SRVCHG",
               "itemName": "SERVICE CHARGE",
               "quantity": 1,
@@ -18647,12 +18667,52 @@
               "netSales": 10,
               "cost": 0,
               "grossProfit": 10
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN185515GC5",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
+              "quantity": 4,
+              "sales": 592,
+              "netSales": 592,
+              "cost": 636,
+              "grossProfit": -44
+            },
+            {
+              "category": "other",
+              "itemCode": "MNRYSN15S",
+              "itemName": "RAYS RACING STEEL N 103G NUT 1.50 20' SHORT",
+              "quantity": 1,
+              "sales": 70,
+              "netSales": 70,
+              "cost": 40,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 12,
+              "grossProfit": 78
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:21:23.922Z"
+      "lastCollectedAt": "2026-12-23T02:29:02.173Z"
     },
     "ST": {
       "days": {
@@ -24611,7 +24671,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:21:23.922Z"
+      "lastCollectedAt": "2026-12-23T02:29:02.173Z"
     },
     "SK": {
       "days": {
@@ -28880,7 +28940,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:21:23.922Z"
+      "lastCollectedAt": "2026-12-23T02:29:02.173Z"
     },
     "KM": {
       "days": {
@@ -29760,8 +29820,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:21:23.922Z"
+      "lastCollectedAt": "2026-12-23T02:29:02.173Z"
     }
   },
-  "updatedAt": "2026-12-23T02:21:23.922Z"
+  "updatedAt": "2026-12-23T02:29:02.173Z"
 }
