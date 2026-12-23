@@ -10269,7 +10269,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:51:54.747Z"
+      "lastCollectedAt": "2026-12-23T03:06:31.143Z"
     },
     "SR": {
       "days": {
@@ -18592,39 +18592,39 @@
           ]
         },
         "2026-12-23": {
-          "documents": 4,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 517.01,
-              "netSales": 517.01,
-              "cost": 636,
-              "grossProfit": -118.99,
-              "quantity": 5
+              "sales": 976.77,
+              "netSales": 976.77,
+              "cost": 980,
+              "grossProfit": -3.23,
+              "quantity": 9
             },
             {
               "key": "sport_rim",
-              "sales": 415.12,
-              "netSales": 415.12,
-              "cost": 650,
-              "grossProfit": -234.88,
+              "sales": 1145.22,
+              "netSales": 1145.22,
+              "cost": 1300,
+              "grossProfit": -154.78,
               "quantity": 0
             },
             {
               "key": "foreman_item",
-              "sales": 354.34,
-              "netSales": 354.34,
-              "cost": 302,
-              "grossProfit": 52.34,
-              "quantity": 2
+              "sales": 678.04,
+              "netSales": 678.04,
+              "cost": 430.7,
+              "grossProfit": 247.34,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 233.53,
-              "netSales": 233.53,
-              "cost": 58.6,
-              "grossProfit": 174.93,
-              "quantity": 13
+              "sales": 569.97,
+              "netSales": 569.97,
+              "cost": 117.2,
+              "grossProfit": 452.77,
+              "quantity": 24
             }
           ],
           "items": [
@@ -18633,136 +18633,176 @@
               "itemCode": "NSK215017",
               "itemName": "USED TAYAR 215/50/17-911",
               "quantity": 1,
-              "sales": 40.27,
-              "netSales": 40.27,
+              "sales": 49.13,
+              "netSales": 49.13,
               "cost": 0,
-              "grossProfit": 40.27
+              "grossProfit": 49.13
             },
             {
               "category": "sport_rim",
               "itemCode": "US2618053",
               "itemName": "USED SPORT RIM 14X5 4HX100",
               "quantity": -1,
-              "sales": -179.2,
-              "netSales": -179.2,
+              "sales": -152.6,
+              "netSales": -152.6,
               "cost": -150,
-              "grossProfit": -29.2
+              "grossProfit": -2.6
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2618057",
+              "itemName": "USED SPORT RIM 14X5 4HX100",
+              "quantity": -1,
+              "sales": -152.6,
+              "netSales": -152.6,
+              "cost": -150,
+              "grossProfit": -2.6
             },
             {
               "category": "sport_rim",
               "itemCode": "SR156541ET40-HBML-ADVGT",
               "itemName": "SPORT RIM 15X6.5 4X100 ET40 HYPER BLACK MILLING ML FFGT035A08ML (ADV GT)",
               "quantity": 1,
-              "sales": 594.32,
-              "netSales": 594.32,
+              "sales": 725.21,
+              "netSales": 725.21,
               "cost": 800,
-              "grossProfit": -205.68
+              "grossProfit": -74.79
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "SIMPCRM1541ADV",
+              "itemName": "SP/RIM 15X6.5 4X100 ET40 CANDY RED MIL ADV GT-A49",
+              "quantity": 1,
+              "sales": 725.21,
+              "netSales": 725.21,
+              "cost": 800,
+              "grossProfit": -74.79
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 24.16,
-              "netSales": 24.16,
+              "quantity": 2,
+              "sales": 58.96,
+              "netSales": 58.96,
               "cost": 0,
-              "grossProfit": 24.16
+              "grossProfit": 58.96
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 32.21,
-              "netSales": 32.21,
+              "quantity": 8,
+              "sales": 78.62,
+              "netSales": 78.62,
               "cost": 0,
-              "grossProfit": 32.21
+              "grossProfit": 78.62
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 8.05,
-              "netSales": 8.05,
+              "sales": 9.83,
+              "netSales": 9.83,
               "cost": 0,
-              "grossProfit": 8.05
+              "grossProfit": 9.83
             },
             {
               "category": "other",
               "itemCode": "SRVCHG",
               "itemName": "SERVICE CHARGE",
               "quantity": 1,
-              "sales": 8.05,
-              "netSales": 8.05,
+              "sales": 9.83,
+              "netSales": 9.83,
               "cost": 0,
-              "grossProfit": 8.05
+              "grossProfit": 9.83
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR185515R330-26",
+              "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 345.9,
+              "netSales": 345.9,
+              "cost": 344,
+              "grossProfit": 1.9
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 4,
-              "sales": 476.74,
-              "netSales": 476.74,
+              "sales": 581.74,
+              "netSales": 581.74,
               "cost": 636,
-              "grossProfit": -159.26
+              "grossProfit": -54.26
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWBNTNALRR",
+              "itemName": "NTN WHEEL BEARING (AU0504) ALMERA RR",
+              "quantity": 1,
+              "sales": 245.67,
+              "netSales": 245.67,
+              "cost": 128.7,
+              "grossProfit": 116.97
             },
             {
               "category": "other",
               "itemCode": "MNRYSN15S",
               "itemName": "RAYS RACING STEEL N 103G NUT 1.50 20' SHORT",
-              "quantity": 1,
-              "sales": 56.37,
-              "netSales": 56.37,
-              "cost": 40,
-              "grossProfit": 16.37
+              "quantity": 2,
+              "sales": 167.06,
+              "netSales": 167.06,
+              "cost": 80,
+              "grossProfit": 87.06
             },
             {
               "category": "other",
               "itemCode": "MRC7354",
               "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
-              "quantity": 1,
-              "sales": 72.48,
-              "netSales": 72.48,
-              "cost": 12,
-              "grossProfit": 60.48
+              "quantity": 2,
+              "sales": 167.05,
+              "netSales": 167.05,
+              "cost": 24,
+              "grossProfit": 143.05
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 4,
-              "sales": 32.21,
-              "netSales": 32.21,
-              "cost": 6.6,
-              "grossProfit": 25.61
+              "quantity": 8,
+              "sales": 78.62,
+              "netSales": 78.62,
+              "cost": 13.2,
+              "grossProfit": 65.42
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNCD1288MPLT",
               "itemName": "BRAKE PAD CD1288M-PLT ALMERAN17,LIVINA,LATIO 1.8,VIOS 23,NGC102",
               "quantity": 1,
-              "sales": 96.64,
-              "netSales": 96.64,
+              "sales": 117.92,
+              "netSales": 117.92,
               "cost": 52,
-              "grossProfit": 44.64
+              "grossProfit": 65.92
             },
             {
               "category": "foreman_item",
               "itemCode": "PABSVKNSRR",
               "itemName": "VERKE ABSORBER SR NS G/LIVINA,SLYPH,LATIO,ALMERA 06-19 (341M034/4301) RR",
               "quantity": 1,
-              "sales": 257.7,
-              "netSales": 257.7,
+              "sales": 314.45,
+              "netSales": 314.45,
               "cost": 250,
-              "grossProfit": 7.7
+              "grossProfit": 64.45
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:51:54.747Z"
+      "lastCollectedAt": "2026-12-23T03:06:31.143Z"
     },
     "ST": {
       "days": {
@@ -24721,7 +24761,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:51:54.747Z"
+      "lastCollectedAt": "2026-12-23T03:06:31.143Z"
     },
     "SK": {
       "days": {
@@ -28990,7 +29030,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:51:54.747Z"
+      "lastCollectedAt": "2026-12-23T03:06:31.143Z"
     },
     "KM": {
       "days": {
@@ -29870,8 +29910,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T02:51:54.747Z"
+      "lastCollectedAt": "2026-12-23T03:06:31.143Z"
     }
   },
-  "updatedAt": "2026-12-23T02:51:54.747Z"
+  "updatedAt": "2026-12-23T03:06:31.143Z"
 }
