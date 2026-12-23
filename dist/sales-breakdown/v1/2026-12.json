@@ -10269,7 +10269,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:45:50.255Z"
+      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
     },
     "SR": {
       "days": {
@@ -18592,7 +18592,7 @@
           ]
         },
         "2026-12-23": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -18620,18 +18620,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 10,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "SRVCHG",
+              "itemName": "SERVICE CHARGE",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:45:50.255Z"
+      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
     },
     "ST": {
       "days": {
@@ -24590,7 +24601,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:45:50.255Z"
+      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
     },
     "SK": {
       "days": {
@@ -28859,7 +28870,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:45:50.255Z"
+      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
     },
     "KM": {
       "days": {
@@ -29739,8 +29750,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-23T01:45:50.255Z"
+      "lastCollectedAt": "2026-12-23T01:58:29.208Z"
     }
   },
-  "updatedAt": "2026-12-23T01:45:50.255Z"
+  "updatedAt": "2026-12-23T01:58:29.208Z"
 }
