@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-23T06:28:15.128Z",
+  "updatedAt": "2026-12-23T07:37:13.237Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 220,
-      "quantity": 2047,
-      "stockValue": 402518.81000000006
+      "quantity": 2039,
+      "stockValue": 401262.81000000006
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
       "sku": 427,
-      "quantity": 729,
-      "stockValue": 439177.25999999995
+      "quantity": 727,
+      "stockValue": 437627.25999999995
     },
     {
       "key": "absorber",
@@ -134,8 +134,8 @@
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
       "sku": 827,
-      "quantity": 2010,
-      "stockValue": 189116.75
+      "quantity": 2011,
+      "stockValue": 189416.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10756,
-      "stockValue": 63390.299999999996
+      "quantity": 10748,
+      "stockValue": 63377.09999999999
     },
     {
       "key": "non-stock-item",
@@ -2162,7 +2162,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 10,
           "cost": 159,
           "price": 148
         },
@@ -2228,7 +2228,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 6,
           "cost": 155,
           "price": 138
         },
@@ -8197,15 +8197,6 @@
       "stockRows": [
         {
           "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 750,
-          "price": 488
-        },
-        {
-          "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
@@ -9535,7 +9526,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 800,
           "price": 488
         }
@@ -22341,7 +22332,7 @@
       "groupKey": "oil-filter",
       "groupName": "Oil Filter",
       "brand": "",
-      "name": "OIL FILTER HONDA 15400-RTA-003",
+      "name": "OIL FILTER HONDA 15400-RAF-003",
       "spec": "",
       "stockRows": [
         {
@@ -47555,6 +47546,15 @@
           "quantity": 4,
           "cost": 50,
           "price": 0
+        },
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 300,
+          "price": 0
         }
       ]
     },
@@ -59003,7 +59003,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 395,
+          "quantity": 387,
           "cost": 1.65,
           "price": 10
         },
