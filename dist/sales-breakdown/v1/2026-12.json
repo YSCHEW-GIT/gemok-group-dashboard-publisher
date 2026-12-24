@@ -10538,7 +10538,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T04:58:25.812Z"
+      "lastCollectedAt": "2026-12-24T05:04:34.212Z"
     },
     "SR": {
       "days": {
@@ -19250,15 +19250,15 @@
           ]
         },
         "2026-12-24": {
-          "documents": 12,
+          "documents": 13,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2736,
-              "netSales": 2736,
-              "cost": 2685.2,
-              "grossProfit": 50.8,
-              "quantity": 15
+              "sales": 2952,
+              "netSales": 2952,
+              "cost": 2875.2,
+              "grossProfit": 76.8,
+              "quantity": 17
             },
             {
               "key": "sport_rim",
@@ -19270,19 +19270,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 628,
-              "netSales": 628,
+              "sales": 658,
+              "netSales": 658,
               "cost": 376.5,
-              "grossProfit": 251.5,
-              "quantity": 6
+              "grossProfit": 281.5,
+              "quantity": 7
             },
             {
               "key": "other",
-              "sales": 454,
-              "netSales": 454,
-              "cost": 100.7,
-              "grossProfit": 353.3,
-              "quantity": 42
+              "sales": 594,
+              "netSales": 594,
+              "cost": 111,
+              "grossProfit": 483,
+              "quantity": 49
             }
           ],
           "items": [
@@ -19290,21 +19290,31 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 9,
-              "sales": 130,
-              "netSales": 130,
+              "quantity": 10,
+              "sales": 160,
+              "netSales": 160,
               "cost": 0,
-              "grossProfit": 130
+              "grossProfit": 160
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 16,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 18,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 40
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
             },
             {
               "category": "other",
@@ -19365,6 +19375,16 @@
               "netSales": 1132,
               "cost": 1160,
               "grossProfit": -28
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195015R330-26",
+              "itemName": "WINRUN 195/50/15 R330 82V TL (2026)",
+              "quantity": 2,
+              "sales": 216,
+              "netSales": 216,
+              "cost": 190,
+              "grossProfit": 26
             },
             {
               "category": "foreman_item",
@@ -19440,11 +19460,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
-              "cost": 9.9,
-              "grossProfit": 50.1
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 13.2,
+              "grossProfit": 66.8
             },
             {
               "category": "other",
@@ -19460,17 +19480,17 @@
               "category": "other",
               "itemCode": "MNCPRKNCL",
               "itemName": "CAMBER NUT PERODUA",
-              "quantity": 3,
-              "sales": 105,
-              "netSales": 105,
-              "cost": 10.5,
-              "grossProfit": 94.5
+              "quantity": 5,
+              "sales": 175,
+              "netSales": 175,
+              "cost": 17.5,
+              "grossProfit": 157.5
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T04:58:25.812Z"
+      "lastCollectedAt": "2026-12-24T05:04:34.212Z"
     },
     "ST": {
       "days": {
@@ -25668,7 +25688,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T04:58:25.812Z"
+      "lastCollectedAt": "2026-12-24T05:04:34.212Z"
     },
     "SK": {
       "days": {
@@ -29964,11 +29984,11 @@
             },
             {
               "key": "other",
-              "sales": 380,
-              "netSales": 380,
-              "cost": 10.5,
-              "grossProfit": 369.5,
-              "quantity": 30
+              "sales": 470,
+              "netSales": 470,
+              "cost": 17.5,
+              "grossProfit": 452.5,
+              "quantity": 32
             }
           ],
           "items": [
@@ -30054,6 +30074,16 @@
             },
             {
               "category": "other",
+              "itemCode": "MNCPRKNCL",
+              "itemName": "CAMBER NUT PERODUA",
+              "quantity": 2,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 7,
+              "grossProfit": 83
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 4,
@@ -30076,7 +30106,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T04:58:25.812Z"
+      "lastCollectedAt": "2026-12-24T05:04:34.212Z"
     },
     "KM": {
       "days": {
@@ -30994,8 +31024,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T04:58:25.812Z"
+      "lastCollectedAt": "2026-12-24T05:04:34.212Z"
     }
   },
-  "updatedAt": "2026-12-24T04:58:25.812Z"
+  "updatedAt": "2026-12-24T05:04:34.212Z"
 }
