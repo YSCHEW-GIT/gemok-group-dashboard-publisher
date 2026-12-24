@@ -10268,7 +10268,7 @@
           "items": []
         },
         "2026-12-24": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -10288,19 +10288,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 270,
+              "netSales": 250,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 250,
+              "quantity": 1
             },
             {
               "key": "other",
-              "sales": 50,
-              "netSales": 46.3,
+              "sales": 130,
+              "netSales": 120.38,
               "cost": 0,
-              "grossProfit": 46.3,
-              "quantity": 3
+              "grossProfit": 120.38,
+              "quantity": 6
             }
           ],
           "items": [
@@ -10308,11 +10308,11 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 27.78,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 55.56
             },
             {
               "category": "other",
@@ -10323,12 +10323,32 @@
               "netSales": 18.52,
               "cost": 0,
               "grossProfit": 18.52
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 46.3,
+              "cost": 0,
+              "grossProfit": 46.3
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 270,
+              "netSales": 250,
+              "cost": 0,
+              "grossProfit": 250
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T02:17:53.500Z"
+      "lastCollectedAt": "2026-12-24T02:24:31.072Z"
     },
     "SR": {
       "days": {
@@ -19160,7 +19180,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T02:17:53.500Z"
+      "lastCollectedAt": "2026-12-24T02:24:31.072Z"
     },
     "ST": {
       "days": {
@@ -25218,7 +25238,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T02:17:53.500Z"
+      "lastCollectedAt": "2026-12-24T02:24:31.072Z"
     },
     "SK": {
       "days": {
@@ -29525,7 +29545,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T02:17:53.500Z"
+      "lastCollectedAt": "2026-12-24T02:24:31.072Z"
     },
     "KM": {
       "days": {
@@ -30443,8 +30463,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-24T02:17:53.500Z"
+      "lastCollectedAt": "2026-12-24T02:24:31.072Z"
     }
   },
-  "updatedAt": "2026-12-24T02:17:53.500Z"
+  "updatedAt": "2026-12-24T02:24:31.072Z"
 }
