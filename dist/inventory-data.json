@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-24T01:46:55.391Z",
+  "updatedAt": "2026-12-24T02:56:27.070Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 220,
-      "quantity": 2039,
-      "stockValue": 401262.81000000006
+      "quantity": 2053,
+      "stockValue": 404527.61000000004
     },
     {
       "key": "sport-rim",
@@ -56,9 +56,9 @@
     {
       "key": "spring",
       "name": "Spring",
-      "sku": 59,
-      "quantity": 212,
-      "stockValue": 40006.94
+      "sku": 60,
+      "quantity": 218,
+      "stockValue": 41974.94
     },
     {
       "key": "brake-caliper",
@@ -85,15 +85,15 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2463,
-      "stockValue": 177596.41999999998
+      "quantity": 2460,
+      "stockValue": 177322.41999999998
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 16,
-      "quantity": 253,
-      "stockValue": 2335
+      "quantity": 252,
+      "stockValue": 2327.5
     },
     {
       "key": "parts",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10746,
-      "stockValue": 63370.09999999999
+      "quantity": 10730,
+      "stockValue": 63345.69999999999
     },
     {
       "key": "non-stock-item",
@@ -1312,7 +1312,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 6,
           "cost": 304,
           "price": 310
         }
@@ -2322,7 +2322,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 256,
           "price": 0
         }
@@ -3149,7 +3149,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 2,
           "cost": 201,
           "price": 178
         }
@@ -3746,15 +3746,6 @@
           "company": "G Tayar",
           "location": "",
           "quantity": 5,
-          "cost": 117.6,
-          "price": 99
-        },
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 2,
           "cost": 117.6,
           "price": 99
         }
@@ -4901,18 +4892,9 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 84V JP (2026)",
+      "name": "YOKOHAMA 195/50/16 ADVAN V701 (2026)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 262,
-          "price": 248
-        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -4937,7 +4919,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 31,
           "cost": 236,
           "price": 0
         },
@@ -17130,9 +17112,18 @@
       "groupKey": "spring",
       "groupName": "Spring",
       "brand": "",
-      "name": "D2 SPORT SPRING HONDA CITY 13/14",
+      "name": "D2 SPORT SPRING HONDA CITY 13 / 14",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 328,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -17169,6 +17160,25 @@
           "quantity": 1,
           "cost": 329,
           "price": 658
+        }
+      ]
+    },
+    {
+      "code": "SSD2HDJAZZ",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "D2 SPORT SPRING HD JAZZ",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 3,
+          "cost": 328,
+          "price": 0
         }
       ]
     },
@@ -20995,7 +21005,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 11,
           "cost": 100,
           "price": 180
         },
@@ -21415,7 +21425,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 6,
           "cost": 56,
           "price": 120
         },
@@ -21471,7 +21481,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 118,
           "price": 210
         },
@@ -22368,7 +22378,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 19,
+          "quantity": 18,
           "cost": 7.5,
           "price": 25
         }
@@ -59005,7 +59015,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 347,
+          "quantity": 345,
           "cost": 0.65,
           "price": 7
         },
@@ -59042,7 +59052,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 224,
+          "quantity": 216,
           "cost": 1.65,
           "price": 10
         },
@@ -59069,7 +59079,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 839,
+          "quantity": 833,
           "cost": 1.65,
           "price": 10
         }
