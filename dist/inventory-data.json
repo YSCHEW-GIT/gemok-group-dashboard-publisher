@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-25T10:51:31.530Z",
+  "updatedAt": "2026-12-25T11:59:26.877Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 221,
-      "quantity": 2011,
-      "stockValue": 390808.66000000003
+      "quantity": 2007,
+      "stockValue": 390296.66000000003
     },
     {
       "key": "sport-rim",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 686,
-      "quantity": 3848.5,
-      "stockValue": 123772.74999999996
+      "quantity": 3847.5,
+      "stockValue": 123766.24999999996
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 846,
-      "quantity": 2030,
-      "stockValue": 193269.75
+      "sku": 847,
+      "quantity": 2031,
+      "stockValue": 193469.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10232,
-      "stockValue": 62196.619999999995
+      "quantity": 10230,
+      "stockValue": 62193.32
     },
     {
       "key": "non-stock-item",
@@ -5078,7 +5078,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 28,
+          "quantity": 24,
           "cost": 128,
           "price": 138
         }
@@ -32954,7 +32954,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 17,
+          "quantity": 16,
           "cost": 6.5,
           "price": 25
         }
@@ -53364,6 +53364,25 @@
       ]
     },
     {
+      "code": "US2621938",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US2621940",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -59195,7 +59214,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 89,
+          "quantity": 87,
           "cost": 1.65,
           "price": 10
         },
