@@ -10817,22 +10817,22 @@
           ]
         },
         "2026-12-25": {
-          "documents": 1,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 163.38,
-              "netSales": 163.38,
-              "cost": 716,
-              "grossProfit": -552.62,
-              "quantity": 4
+              "sales": 1799.34,
+              "netSales": 1799.34,
+              "cost": 1842,
+              "grossProfit": -42.66,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
-              "sales": 142.96,
-              "netSales": 142.96,
+              "sales": 587.13,
+              "netSales": 587.13,
               "cost": 820,
-              "grossProfit": -677.04,
+              "grossProfit": -232.87,
               "quantity": 1
             },
             {
@@ -10845,11 +10845,11 @@
             },
             {
               "key": "other",
-              "sales": 79.66,
-              "netSales": 70.78,
-              "cost": 49.9,
-              "grossProfit": 20.88,
-              "quantity": 34
+              "sales": 329.53,
+              "netSales": 319.91,
+              "cost": 53.2,
+              "grossProfit": 266.71,
+              "quantity": 39
             }
           ],
           "items": [
@@ -10858,76 +10858,96 @@
               "itemCode": "SR1541ET35-DG-TE37",
               "itemName": "SPORT RIM 15X7 4X100 ET35 DARK GOLD SAND -TE37",
               "quantity": 1,
-              "sales": 142.96,
-              "netSales": 142.96,
+              "sales": 587.13,
+              "netSales": 587.13,
               "cost": 820,
-              "grossProfit": -677.04
+              "grossProfit": -232.87
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 17.94,
-              "netSales": 13.5,
+              "sales": 29.96,
+              "netSales": 27.74,
               "cost": 0,
-              "grossProfit": 13.5
+              "grossProfit": 27.74
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 17.95,
-              "netSales": 13.51,
+              "quantity": 8,
+              "sales": 59.92,
+              "netSales": 55.48,
               "cost": 0,
-              "grossProfit": 13.51
+              "grossProfit": 55.48
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 39.95,
+              "netSales": 36.99,
+              "cost": 0,
+              "grossProfit": 36.99
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY195515TR1-26",
               "itemName": "TOYO 195/55/15 PXTR1 (2026)",
               "quantity": 2,
-              "sales": 86.55,
-              "netSales": 86.55,
+              "sales": 355.47,
+              "netSales": 355.47,
               "cost": 400,
-              "grossProfit": -313.45
+              "grossProfit": -44.53
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPMC234018PS5-26",
+              "itemName": "MICHELIN 235/40/18 PILOT SPORT 5 95Y (2026)",
+              "quantity": 2,
+              "sales": 1078.41,
+              "netSales": 1078.41,
+              "cost": 1126,
+              "grossProfit": -47.59
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5-26",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V CN (2026)",
               "quantity": 2,
-              "sales": 76.83,
-              "netSales": 76.83,
+              "sales": 365.46,
+              "netSales": 365.46,
               "cost": 316,
-              "grossProfit": -239.17
+              "grossProfit": 49.46
             },
             {
               "category": "other",
               "itemCode": "MNRWRY150BLK",
               "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
               "quantity": 20,
-              "sales": 29.18,
-              "netSales": 29.18,
+              "sales": 119.82,
+              "netSales": 119.82,
               "cost": 40,
-              "grossProfit": -10.82
+              "grossProfit": 79.82
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
-              "quantity": 6,
-              "sales": 14.59,
-              "netSales": 14.59,
-              "cost": 9.9,
-              "grossProfit": 4.69
+              "quantity": 8,
+              "sales": 79.88,
+              "netSales": 79.88,
+              "cost": 13.2,
+              "grossProfit": 66.68
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T02:15:44.295Z"
+      "lastCollectedAt": "2026-12-25T02:21:51.767Z"
     },
     "SR": {
       "days": {
@@ -19952,10 +19972,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 180,
-              "netSales": 180,
+              "sales": 155.45,
+              "netSales": 155.45,
               "cost": 145,
-              "grossProfit": 35,
+              "grossProfit": 10.45,
               "quantity": 1
             },
             {
@@ -19976,39 +19996,49 @@
             },
             {
               "key": "other",
-              "sales": 10,
-              "netSales": 10,
+              "sales": 34.55,
+              "netSales": 34.55,
               "cost": 1.65,
-              "grossProfit": 8.35,
-              "quantity": 1
+              "grossProfit": 32.9,
+              "quantity": 2
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 25.91,
+              "netSales": 25.91,
+              "cost": 0,
+              "grossProfit": 25.91
+            },
             {
               "category": "passenger_tire",
               "itemCode": "TPAT196015AX77",
               "itemName": "ATLANDER 195/60/15 AX77 BSW 88V (2026)",
               "quantity": 1,
-              "sales": 180,
-              "netSales": 180,
+              "sales": 155.45,
+              "netSales": 155.45,
               "cost": 145,
-              "grossProfit": 35
+              "grossProfit": 10.45
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 8.64,
+              "netSales": 8.64,
               "cost": 1.65,
-              "grossProfit": 8.35
+              "grossProfit": 6.99
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T02:15:44.295Z"
+      "lastCollectedAt": "2026-12-25T02:21:51.767Z"
     },
     "ST": {
       "days": {
@@ -26475,7 +26505,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T02:15:44.295Z"
+      "lastCollectedAt": "2026-12-25T02:21:51.767Z"
     },
     "SK": {
       "days": {
@@ -31132,7 +31162,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T02:15:44.295Z"
+      "lastCollectedAt": "2026-12-25T02:21:51.767Z"
     },
     "KM": {
       "days": {
@@ -32088,8 +32118,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T02:15:44.295Z"
+      "lastCollectedAt": "2026-12-25T02:21:51.767Z"
     }
   },
-  "updatedAt": "2026-12-25T02:15:44.295Z"
+  "updatedAt": "2026-12-25T02:21:51.767Z"
 }
