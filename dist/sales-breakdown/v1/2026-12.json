@@ -10856,7 +10856,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T01:37:23.906Z"
+      "lastCollectedAt": "2026-12-25T01:48:03.466Z"
     },
     "SR": {
       "days": {
@@ -19916,7 +19916,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T01:37:23.906Z"
+      "lastCollectedAt": "2026-12-25T01:48:03.466Z"
     },
     "ST": {
       "days": {
@@ -26293,7 +26293,7 @@
           ]
         },
         "2026-12-25": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -26321,18 +26321,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 10,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T01:37:23.906Z"
+      "lastCollectedAt": "2026-12-25T01:48:03.466Z"
     },
     "SK": {
       "days": {
@@ -30958,7 +30969,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T01:37:23.906Z"
+      "lastCollectedAt": "2026-12-25T01:48:03.466Z"
     },
     "KM": {
       "days": {
@@ -31914,8 +31925,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-25T01:37:23.906Z"
+      "lastCollectedAt": "2026-12-25T01:48:03.466Z"
     }
   },
-  "updatedAt": "2026-12-25T01:37:23.906Z"
+  "updatedAt": "2026-12-25T01:48:03.466Z"
 }
