@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-26T09:43:21.910Z",
+  "updatedAt": "2026-12-26T10:51:56.964Z",
   "stores": [
     {
       "code": "SI",
@@ -35,9 +35,9 @@
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 412,
-      "quantity": 710,
-      "stockValue": 426736.25999999995
+      "sku": 417,
+      "quantity": 718,
+      "stockValue": 433686.25999999995
     },
     {
       "key": "absorber",
@@ -5610,6 +5610,25 @@
       ]
     },
     {
+      "code": "SIMPBZ1541CE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X100 ET35 PRO BRONZE CE28",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SIMPBZ1643TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -5663,6 +5682,25 @@
           "quantity": 1,
           "cost": 1050,
           "price": 788
+        }
+      ]
+    },
+    {
+      "code": "SIMPCR1851TE37",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 18X8.5 5X114 ET38 CANDY RED TE37",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1700,
+          "price": 1488
         }
       ]
     },
@@ -5994,9 +6032,18 @@
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
       "brand": "",
-      "name": "SPORT RIM 15X6.5 4X100 ET40 GLOSS BLACK T-7022 (CE28)",
+      "name": "SPORT RIM 15X7 4X100 ET35 GLOSS BLACK - CE28",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -10533,6 +10580,44 @@
       ]
     },
     {
+      "code": "SR15714-DHB-CE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X114 ET35 DARK HYPER BRONZE -CE28",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR15714-PB-CE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X114 ET35 PRO BRONZE -CE28",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 750,
+          "price": 588
+        }
+      ]
+    },
+    {
       "code": "SR15741-BL-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -11345,6 +11430,25 @@
           "location": "",
           "quantity": 5,
           "cost": 860,
+          "price": 588
+        }
+      ]
+    },
+    {
+      "code": "SR1581-HB-CE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X7 4X114 ET35 HYPER BRONZE -CE28",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 750,
           "price": 588
         }
       ]
