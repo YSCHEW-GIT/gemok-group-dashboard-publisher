@@ -11435,7 +11435,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
+      "lastCollectedAt": "2026-12-26T02:25:35.821Z"
     },
     "SR": {
       "days": {
@@ -20845,7 +20845,7 @@
           ]
         },
         "2026-12-26": {
-          "documents": 2,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -20865,19 +20865,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 160.54,
+              "netSales": 160.54,
+              "cost": 107.5,
+              "grossProfit": 53.04,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 30,
-              "netSales": 30,
-              "cost": 0,
-              "grossProfit": 30,
-              "quantity": 4
+              "sales": 169.46,
+              "netSales": 169.46,
+              "cost": 6.6,
+              "grossProfit": 162.86,
+              "quantity": 15
             }
           ],
           "items": [
@@ -20886,36 +20886,86 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 5,
-              "netSales": 5,
+              "sales": 8.92,
+              "netSales": 8.92,
               "cost": 0,
-              "grossProfit": 5
+              "grossProfit": 8.92
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 15,
-              "netSales": 15,
+              "quantity": 2,
+              "sales": 53.52,
+              "netSales": 53.52,
               "cost": 0,
-              "grossProfit": 15
+              "grossProfit": 53.52
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 6,
+              "sales": 53.52,
+              "netSales": 53.52,
+              "cost": 0,
+              "grossProfit": 53.52
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 0,
+              "grossProfit": 0
             },
             {
               "category": "other",
               "itemCode": "SRVCHG",
               "itemName": "SERVICE CHARGE",
               "quantity": 2,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 17.84,
+              "netSales": 17.84,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 17.84
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFFLPRO",
+              "itemName": "OIL FILTER PROTON PC121102",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 160.54,
+              "netSales": 160.54,
+              "cost": 100,
+              "grossProfit": 60.54
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 35.66,
+              "netSales": 35.66,
+              "cost": 6.6,
+              "grossProfit": 29.06
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
+      "lastCollectedAt": "2026-12-26T02:25:35.821Z"
     },
     "ST": {
       "days": {
@@ -27610,7 +27660,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
+      "lastCollectedAt": "2026-12-26T02:25:35.821Z"
     },
     "SK": {
       "days": {
@@ -32526,7 +32576,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
+      "lastCollectedAt": "2026-12-26T02:25:35.821Z"
     },
     "KM": {
       "days": {
@@ -33520,8 +33570,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
+      "lastCollectedAt": "2026-12-26T02:25:35.821Z"
     }
   },
-  "updatedAt": "2026-12-26T02:18:25.872Z"
+  "updatedAt": "2026-12-26T02:25:35.821Z"
 }
