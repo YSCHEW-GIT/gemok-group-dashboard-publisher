@@ -11396,7 +11396,7 @@
           ]
         },
         "2026-12-26": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -11424,11 +11424,11 @@
             },
             {
               "key": "other",
-              "sales": 428,
-              "netSales": 412.46,
+              "sales": 438,
+              "netSales": 421.72,
               "cost": 55.8,
-              "grossProfit": 356.66,
-              "quantity": 47
+              "grossProfit": 365.92,
+              "quantity": 48
             }
           ],
           "items": [
@@ -11461,6 +11461,16 @@
               "netSales": 111.12,
               "cost": 0,
               "grossProfit": 111.12
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 9.26,
+              "cost": 0,
+              "grossProfit": 9.26
             },
             {
               "category": "passenger_tire",
@@ -11526,7 +11536,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:08:06.055Z"
+      "lastCollectedAt": "2026-12-26T03:14:31.830Z"
     },
     "SR": {
       "days": {
@@ -20936,14 +20946,14 @@
           ]
         },
         "2026-12-26": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 472.52,
-              "netSales": 472.52,
+              "sales": 648,
+              "netSales": 648,
               "cost": 662,
-              "grossProfit": -189.48,
+              "grossProfit": -14,
               "quantity": 6
             },
             {
@@ -20956,18 +20966,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 516.25,
-              "netSales": 516.25,
+              "sales": 708,
+              "netSales": 708,
               "cost": 267.8,
-              "grossProfit": 248.45,
+              "grossProfit": 440.2,
               "quantity": 6
             },
             {
               "key": "other",
-              "sales": 255.23,
-              "netSales": 255.23,
+              "sales": 350,
+              "netSales": 350,
               "cost": 13.2,
-              "grossProfit": 242.03,
+              "grossProfit": 336.8,
               "quantity": 27
             }
           ],
@@ -20977,70 +20987,70 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 7.29,
-              "netSales": 7.29,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 7.29
+              "grossProfit": 10
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 4,
-              "sales": 87.52,
-              "netSales": 87.52,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 87.52
+              "grossProfit": 120
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 12,
-              "sales": 87.5,
-              "netSales": 87.5,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 87.5
+              "grossProfit": 120
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 1,
-              "sales": 182.3,
-              "netSales": 182.3,
+              "sales": 250,
+              "netSales": 250,
               "cost": 0,
-              "grossProfit": 182.3
+              "grossProfit": 250
             },
             {
               "category": "other",
               "itemCode": "SRVCHG",
               "itemName": "SERVICE CHARGE",
               "quantity": 2,
-              "sales": 14.58,
-              "netSales": 14.58,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 14.58
+              "grossProfit": 20
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 4,
-              "sales": 256.68,
-              "netSales": 256.68,
+              "sales": 352,
+              "netSales": 352,
               "cost": 344,
-              "grossProfit": -87.32
+              "grossProfit": 8
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515GC5",
               "itemName": "GENERAL 185/55/15 ALTIMAX GC5 82V FR CN (2026)",
               "quantity": 2,
-              "sales": 215.84,
-              "netSales": 215.84,
+              "sales": 296,
+              "netSales": 296,
               "cost": 318,
-              "grossProfit": -102.16
+              "grossProfit": -22
             },
             {
               "category": "foreman_item",
@@ -21067,36 +21077,36 @@
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 2,
-              "sales": 262.5,
-              "netSales": 262.5,
+              "sales": 360,
+              "netSales": 360,
               "cost": 200,
-              "grossProfit": 62.5
+              "grossProfit": 160
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 8,
-              "sales": 58.34,
-              "netSales": 58.34,
+              "sales": 80,
+              "netSales": 80,
               "cost": 13.2,
-              "grossProfit": 45.14
+              "grossProfit": 66.8
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNC6900FPLT",
               "itemName": "BRAKE PAD BNC IRIZ 1.3/1.5,PERSONA 'N' 17' SAGA VVT CD6900 FRT-PLT",
               "quantity": 1,
-              "sales": 71.45,
-              "netSales": 71.45,
+              "sales": 98,
+              "netSales": 98,
               "cost": 52.8,
-              "grossProfit": 18.65
+              "grossProfit": 45.2
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:08:06.055Z"
+      "lastCollectedAt": "2026-12-26T03:14:31.830Z"
     },
     "ST": {
       "days": {
@@ -27842,7 +27852,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:08:06.055Z"
+      "lastCollectedAt": "2026-12-26T03:14:31.830Z"
     },
     "SK": {
       "days": {
@@ -32798,7 +32808,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:08:06.055Z"
+      "lastCollectedAt": "2026-12-26T03:14:31.830Z"
     },
     "KM": {
       "days": {
@@ -33792,8 +33802,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:08:06.055Z"
+      "lastCollectedAt": "2026-12-26T03:14:31.830Z"
     }
   },
-  "updatedAt": "2026-12-26T03:08:06.055Z"
+  "updatedAt": "2026-12-26T03:14:31.830Z"
 }
