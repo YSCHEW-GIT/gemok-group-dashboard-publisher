@@ -11396,14 +11396,14 @@
           ]
         },
         "2026-12-26": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1334,
-              "netSales": 1334,
+              "sales": 1404,
+              "netSales": 1404,
               "cost": 1344,
-              "grossProfit": -10,
+              "grossProfit": 60,
               "quantity": 8
             },
             {
@@ -11416,11 +11416,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 90,
-              "netSales": 90,
-              "cost": 28,
-              "grossProfit": 62,
-              "quantity": 1
+              "sales": 1420,
+              "netSales": 1420,
+              "cost": 620.3,
+              "grossProfit": 799.7,
+              "quantity": 14
             },
             {
               "key": "other",
@@ -11428,7 +11428,7 @@
               "netSales": 403.2,
               "cost": 55.8,
               "grossProfit": 347.4,
-              "quantity": 50
+              "quantity": 55
             }
           ],
           "items": [
@@ -11456,7 +11456,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
+              "quantity": 4,
               "sales": 60,
               "netSales": 55.56,
               "cost": 0,
@@ -11466,7 +11466,7 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 12,
+              "quantity": 16,
               "sales": 80,
               "netSales": 74.08,
               "cost": 0,
@@ -11497,20 +11497,100 @@
               "itemCode": "TPCT195515CC7",
               "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V CN (2026)",
               "quantity": 4,
-              "sales": 792,
-              "netSales": 792,
+              "sales": 862,
+              "netSales": 862,
               "cost": 924,
-              "grossProfit": -132
+              "grossProfit": -62
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "OIL FILTER PERODUA 00R01",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 190,
+              "netSales": 190,
+              "cost": 99,
+              "grossProfit": 91
             },
             {
               "category": "foreman_item",
               "itemCode": "OBFSRD4",
               "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
+              "quantity": 2,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 56,
+              "grossProfit": 124
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OPRCLRSR",
+              "itemName": "SARAMOLY PRE-MIXED COOLANT RED",
               "quantity": 1,
-              "sales": 90,
-              "netSales": 90,
-              "cost": 28,
-              "grossProfit": 62
+              "sales": 120,
+              "netSales": 120,
+              "cost": 56,
+              "grossProfit": 64
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAOFD3RED",
+              "itemName": "ATF OIL PERODUA SP3 (RED)",
+              "quantity": 3,
+              "sales": 165,
+              "netSales": 165,
+              "cost": 64.8,
+              "grossProfit": 100.2
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKABSLINK",
+              "itemName": "OEM ABS LINK FRT ALZA",
+              "quantity": 2,
+              "sales": 160,
+              "netSales": 160,
+              "cost": 60,
+              "grossProfit": 100
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKAIRCONFILTER",
+              "itemName": "AIRCOND FILTER ALZA",
+              "quantity": 1,
+              "sales": 45,
+              "netSales": 45,
+              "cost": 10,
+              "grossProfit": 35
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKBELT",
+              "itemName": "ORG FAN BELT 6PK1735 ALZA",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 48,
+              "grossProfit": 132
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKLOWERARM",
+              "itemName": "LOWER ARM F/RH",
+              "quantity": 2,
+              "sales": 380,
+              "netSales": 380,
+              "cost": 220,
+              "grossProfit": 160
             },
             {
               "category": "other",
@@ -11546,7 +11626,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:52:04.969Z"
+      "lastCollectedAt": "2026-12-26T04:04:15.295Z"
     },
     "SR": {
       "days": {
@@ -20956,15 +21036,15 @@
           ]
         },
         "2026-12-26": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 698,
-              "netSales": 698,
+              "sales": 738,
+              "netSales": 738,
               "cost": 662,
-              "grossProfit": 36,
-              "quantity": 6
+              "grossProfit": 76,
+              "quantity": 7
             },
             {
               "key": "sport_rim",
@@ -20984,14 +21064,24 @@
             },
             {
               "key": "other",
-              "sales": 465,
-              "netSales": 465,
+              "sales": 475,
+              "netSales": 475,
               "cost": 41.7,
-              "grossProfit": 423.3,
-              "quantity": 34
+              "grossProfit": 433.3,
+              "quantity": 35
             }
           ],
           "items": [
+            {
+              "category": "passenger_tire",
+              "itemCode": "NSR176514",
+              "itemName": "USED TAYAR 175/65/14 911",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
             {
               "category": "other",
               "itemCode": "PATCH",
@@ -21016,11 +21106,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 16,
-              "sales": 160,
-              "netSales": 160,
+              "quantity": 17,
+              "sales": 170,
+              "netSales": 170,
               "cost": 0,
-              "grossProfit": 160
+              "grossProfit": 170
             },
             {
               "category": "foreman_item",
@@ -21136,7 +21226,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:52:04.969Z"
+      "lastCollectedAt": "2026-12-26T04:04:15.295Z"
     },
     "ST": {
       "days": {
@@ -27972,7 +28062,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:52:04.969Z"
+      "lastCollectedAt": "2026-12-26T04:04:15.295Z"
     },
     "SK": {
       "days": {
@@ -32938,7 +33028,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:52:04.969Z"
+      "lastCollectedAt": "2026-12-26T04:04:15.295Z"
     },
     "KM": {
       "days": {
@@ -33932,8 +34022,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T03:52:04.969Z"
+      "lastCollectedAt": "2026-12-26T04:04:15.295Z"
     }
   },
-  "updatedAt": "2026-12-26T03:52:04.969Z"
+  "updatedAt": "2026-12-26T04:04:15.295Z"
 }
