@@ -11435,7 +11435,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
+      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
     },
     "SR": {
       "days": {
@@ -20845,7 +20845,7 @@
           ]
         },
         "2026-12-26": {
-          "documents": 0,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -20873,18 +20873,49 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 30,
+              "quantity": 4
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 5,
+              "netSales": 5,
+              "cost": 0,
+              "grossProfit": 5
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 15,
+              "netSales": 15,
+              "cost": 0,
+              "grossProfit": 15
+            },
+            {
+              "category": "other",
+              "itemCode": "SRVCHG",
+              "itemName": "SERVICE CHARGE",
+              "quantity": 2,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
+      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
     },
     "ST": {
       "days": {
@@ -27579,7 +27610,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
+      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
     },
     "SK": {
       "days": {
@@ -32495,7 +32526,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
+      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
     },
     "KM": {
       "days": {
@@ -33489,8 +33520,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
+      "lastCollectedAt": "2026-12-26T02:18:25.872Z"
     }
   },
-  "updatedAt": "2026-12-26T02:03:36.469Z"
+  "updatedAt": "2026-12-26T02:18:25.872Z"
 }
