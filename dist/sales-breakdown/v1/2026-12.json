@@ -11435,7 +11435,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T01:47:46.476Z"
+      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
     },
     "SR": {
       "days": {
@@ -20884,7 +20884,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T01:47:46.476Z"
+      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
     },
     "ST": {
       "days": {
@@ -27579,7 +27579,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T01:47:46.476Z"
+      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
     },
     "SK": {
       "days": {
@@ -32425,15 +32425,15 @@
           ]
         },
         "2026-12-26": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 596,
+              "netSales": 596,
+              "cost": 652,
+              "grossProfit": -56,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -32453,18 +32453,49 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 70,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY195515CR1",
+              "itemName": "TOYO 195/55/15 85V PXCR1 M'SIA (2026)",
+              "quantity": 4,
+              "sales": 596,
+              "netSales": 596,
+              "cost": 652,
+              "grossProfit": -56
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T01:47:46.476Z"
+      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
     },
     "KM": {
       "days": {
@@ -33458,8 +33489,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-26T01:47:46.476Z"
+      "lastCollectedAt": "2026-12-26T02:03:36.469Z"
     }
   },
-  "updatedAt": "2026-12-26T01:47:46.476Z"
+  "updatedAt": "2026-12-26T02:03:36.469Z"
 }
