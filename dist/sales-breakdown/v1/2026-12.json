@@ -11935,7 +11935,7 @@
           ]
         },
         "2026-12-27": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -11955,26 +11955,67 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 190,
+              "netSales": 190,
+              "cost": 105.5,
+              "grossProfit": 84.5,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 70,
+              "netSales": 64.82,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 64.82,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 27.78,
+              "cost": 0,
+              "grossProfit": 27.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFPRKN",
+              "itemName": "PERODUA OIL FILTER",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 190,
+              "netSales": 190,
+              "cost": 99,
+              "grossProfit": 91
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T01:56:58.103Z"
+      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
     },
     "SR": {
       "days": {
@@ -21742,7 +21783,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T01:56:58.103Z"
+      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
     },
     "ST": {
       "days": {
@@ -28826,7 +28867,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T01:56:58.103Z"
+      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
     },
     "SK": {
       "days": {
@@ -33961,15 +34002,15 @@
           ]
         },
         "2026-12-27": {
-          "documents": 0,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 1028,
+              "netSales": 1028,
+              "cost": 1108.24,
+              "grossProfit": -80.24,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -33989,18 +34030,69 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 160,
+              "netSales": 160,
+              "cost": 6.6,
+              "grossProfit": 153.4,
+              "quantity": 12
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 0,
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 0,
+              "grossProfit": 60
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGN185515ALTGC5-26",
+              "itemName": "GENERAL 185/55/15 ALTIMAX GS5 85V (2026)",
+              "quantity": 4,
+              "sales": 592,
+              "netSales": 592,
+              "cost": 692,
+              "grossProfit": -100
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPBS195515RE005-26",
+              "itemName": "BRIDGESTONE 195/55/15 RE005 (2026)",
+              "quantity": 2,
+              "sales": 436,
+              "netSales": 436,
+              "cost": 416.24,
+              "grossProfit": 19.76
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T01:56:58.103Z"
+      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
     },
     "KM": {
       "days": {
@@ -35032,8 +35124,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T01:56:58.103Z"
+      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
     }
   },
-  "updatedAt": "2026-12-27T01:56:58.103Z"
+  "updatedAt": "2026-12-27T02:04:12.162Z"
 }
