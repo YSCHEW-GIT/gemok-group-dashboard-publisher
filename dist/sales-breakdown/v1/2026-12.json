@@ -12033,8 +12033,8 @@
             },
             {
               "category": "foreman_item",
-              "itemCode": "POFPRKN",
-              "itemName": "PERODUA OIL FILTER",
+              "itemCode": "POFFLPRO",
+              "itemName": "OIL FILTER PROTON PC121102",
               "quantity": 1,
               "sales": 0,
               "netSales": 0,
@@ -12095,7 +12095,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T03:07:40.133Z"
+      "lastCollectedAt": "2026-12-27T03:13:49.874Z"
     },
     "SR": {
       "days": {
@@ -21924,7 +21924,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T03:07:40.133Z"
+      "lastCollectedAt": "2026-12-27T03:13:49.874Z"
     },
     "ST": {
       "days": {
@@ -28973,19 +28973,19 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2134,
-              "netSales": 2134,
-              "cost": 2208,
-              "grossProfit": -74,
-              "quantity": 10
+              "sales": 2003.21,
+              "netSales": 2003.21,
+              "cost": 2552,
+              "grossProfit": -548.79,
+              "quantity": 14
             },
             {
               "key": "sport_rim",
-              "sales": 588,
-              "netSales": 588,
-              "cost": 784,
-              "grossProfit": -196,
-              "quantity": 1
+              "sales": 715.55,
+              "netSales": 715.55,
+              "cost": 984,
+              "grossProfit": -268.45,
+              "quantity": 2
             },
             {
               "key": "foreman_item",
@@ -28997,109 +28997,139 @@
             },
             {
               "key": "other",
-              "sales": 390,
-              "netSales": 390,
-              "cost": 78.5,
-              "grossProfit": 311.5,
-              "quantity": 26
+              "sales": 393.24,
+              "netSales": 393.24,
+              "cost": 81.1,
+              "grossProfit": 312.14,
+              "quantity": 35
             }
           ],
           "items": [
             {
               "category": "sport_rim",
+              "itemCode": "US26125610",
+              "itemName": "USED SPORT RIM 15X6.5JJ PCD100",
+              "quantity": 1,
+              "sales": 241.74,
+              "netSales": 241.74,
+              "cost": 200,
+              "grossProfit": 41.74
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SR156541ET40-GSML-WKS1",
               "itemName": "SPORT RIM 15X6.5 4X100 ET40 GLOSY SILVER ML 1121A 01953 F4 (WORK S1)",
               "quantity": 1,
-              "sales": 588,
-              "netSales": 588,
+              "sales": 473.81,
+              "netSales": 473.81,
               "cost": 784,
-              "grossProfit": -196
+              "grossProfit": -310.19
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 4,
+              "sales": 72.51,
+              "netSales": 72.51,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 72.51
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 10,
-              "sales": 80,
-              "netSales": 80,
+              "quantity": 14,
+              "sales": 96.69,
+              "netSales": 96.69,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 96.69
             },
             {
               "category": "other",
               "itemCode": "ADJCHM",
               "itemName": "ADJUST CAMBER",
               "quantity": 2,
-              "sales": 50,
-              "netSales": 50,
+              "sales": 40.29,
+              "netSales": 40.29,
               "cost": 50,
-              "grossProfit": 0
+              "grossProfit": -9.71
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195015V701-26",
               "itemName": "YOKOHAMA 195/50/15 FLEVA V701 82V JP (2026)",
               "quantity": 2,
-              "sales": 586,
-              "netSales": 586,
+              "sales": 472.2,
+              "netSales": 472.2,
               "cost": 476,
-              "grossProfit": 110
+              "grossProfit": -3.8
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 4,
-              "sales": 792,
-              "netSales": 792,
+              "sales": 638.19,
+              "netSales": 638.19,
               "cost": 948,
-              "grossProfit": -156
+              "grossProfit": -309.81
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 4,
+              "sales": 283.64,
+              "netSales": 283.64,
+              "cost": 344,
+              "grossProfit": -60.36
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY195015TR1",
               "itemName": "TOYO TIRES 195/50/15 82V TR1 (2026)",
               "quantity": 4,
-              "sales": 756,
-              "netSales": 756,
+              "sales": 609.18,
+              "netSales": 609.18,
               "cost": 784,
-              "grossProfit": -28
+              "grossProfit": -174.82
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 10,
-              "sales": 100,
-              "netSales": 100,
+              "sales": 80.58,
+              "netSales": 80.58,
               "cost": 16.5,
-              "grossProfit": 83.5
+              "grossProfit": 64.08
             },
             {
               "category": "other",
               "itemCode": "MRC7354",
               "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
               "quantity": 1,
-              "sales": 100,
-              "netSales": 100,
+              "sales": 80.58,
+              "netSales": 80.58,
               "cost": 12,
-              "grossProfit": 88
+              "grossProfit": 68.58
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "Tubeless Valve-Rubber",
+              "quantity": 4,
+              "sales": 22.59,
+              "netSales": 22.59,
+              "cost": 2.6,
+              "grossProfit": 19.99
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T03:07:40.133Z"
+      "lastCollectedAt": "2026-12-27T03:13:49.874Z"
     },
     "SK": {
       "days": {
@@ -34364,7 +34394,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T03:07:40.133Z"
+      "lastCollectedAt": "2026-12-27T03:13:49.874Z"
     },
     "KM": {
       "days": {
@@ -35396,8 +35426,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T03:07:40.133Z"
+      "lastCollectedAt": "2026-12-27T03:13:49.874Z"
     }
   },
-  "updatedAt": "2026-12-27T03:07:40.133Z"
+  "updatedAt": "2026-12-27T03:13:49.874Z"
 }
