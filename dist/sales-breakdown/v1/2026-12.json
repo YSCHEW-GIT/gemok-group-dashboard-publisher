@@ -12105,7 +12105,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T04:03:57.343Z"
+      "lastCollectedAt": "2026-12-27T04:10:05.459Z"
     },
     "SR": {
       "days": {
@@ -21834,7 +21834,7 @@
           ]
         },
         "2026-12-27": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -21854,11 +21854,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 35,
+              "netSales": 35,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 35,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -21889,6 +21889,16 @@
               "netSales": 80,
               "cost": 0,
               "grossProfit": 80
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 35,
+              "netSales": 35,
+              "cost": 0,
+              "grossProfit": 35
             },
             {
               "category": "other",
@@ -21944,7 +21954,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T04:03:57.343Z"
+      "lastCollectedAt": "2026-12-27T04:10:05.459Z"
     },
     "ST": {
       "days": {
@@ -29179,7 +29189,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T04:03:57.343Z"
+      "lastCollectedAt": "2026-12-27T04:10:05.459Z"
     },
     "SK": {
       "days": {
@@ -34454,7 +34464,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T04:03:57.343Z"
+      "lastCollectedAt": "2026-12-27T04:10:05.459Z"
     },
     "KM": {
       "days": {
@@ -35486,8 +35496,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T04:03:57.343Z"
+      "lastCollectedAt": "2026-12-27T04:10:05.459Z"
     }
   },
-  "updatedAt": "2026-12-27T04:03:57.343Z"
+  "updatedAt": "2026-12-27T04:10:05.459Z"
 }
