@@ -11935,38 +11935,38 @@
           ]
         },
         "2026-12-27": {
-          "documents": 1,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 69.23,
-              "netSales": 69.23,
+              "sales": 176,
+              "netSales": 176,
               "cost": 170,
-              "grossProfit": -100.77,
+              "grossProfit": 6,
               "quantity": 2
             },
             {
               "key": "sport_rim",
-              "sales": 38.94,
-              "netSales": 38.94,
+              "sales": 99,
+              "netSales": 99,
               "cost": 250,
-              "grossProfit": -211.06,
+              "grossProfit": -151,
               "quantity": 4
             },
             {
               "key": "foreman_item",
-              "sales": 74.74,
-              "netSales": 74.74,
-              "cost": 105.5,
-              "grossProfit": -30.76,
-              "quantity": 2
+              "sales": 600,
+              "netSales": 600,
+              "cost": 331.5,
+              "grossProfit": 268.5,
+              "quantity": 5
             },
             {
               "key": "other",
-              "sales": 77.09,
-              "netSales": 66.73,
+              "sales": 180,
+              "netSales": 169.64,
               "cost": 6.6,
-              "grossProfit": 60.13,
+              "grossProfit": 163.04,
               "quantity": 14
             }
           ],
@@ -11976,40 +11976,40 @@
               "itemCode": "US2614129",
               "itemName": "USED SPORT RIM 15X7 4X100",
               "quantity": 4,
-              "sales": 38.94,
-              "netSales": 38.94,
+              "sales": 99,
+              "netSales": 99,
               "cost": 250,
-              "grossProfit": -211.06
+              "grossProfit": -151
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 26.3,
-              "netSales": 21.86,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 21.86
+              "grossProfit": 55.56
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 8,
-              "sales": 35.06,
-              "netSales": 29.14,
+              "sales": 80,
+              "netSales": 74.08,
               "cost": 0,
-              "grossProfit": 29.14
+              "grossProfit": 74.08
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 2,
-              "sales": 69.23,
-              "netSales": 69.23,
+              "sales": 176,
+              "netSales": 176,
               "cost": 170,
-              "grossProfit": -100.77
+              "grossProfit": 6
             },
             {
               "category": "foreman_item",
@@ -12026,26 +12026,56 @@
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 74.74,
-              "netSales": 74.74,
+              "sales": 190,
+              "netSales": 190,
               "cost": 99,
-              "grossProfit": -24.26
+              "grossProfit": 91
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL5W40Q9000",
+              "itemName": "TOTAL 5W40 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 275,
+              "netSales": 275,
+              "cost": 166,
+              "grossProfit": 109
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFFX50",
+              "itemName": "OIL FILTER PROTON X-50",
+              "quantity": 1,
+              "sales": 70,
+              "netSales": 70,
+              "cost": 35,
+              "grossProfit": 35
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKENGOIL",
+              "itemName": "TOTAL 5W40 1L QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 65,
+              "netSales": 65,
+              "cost": 25,
+              "grossProfit": 40
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 4,
-              "sales": 15.73,
-              "netSales": 15.73,
+              "sales": 40,
+              "netSales": 40,
               "cost": 6.6,
-              "grossProfit": 9.13
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
+      "lastCollectedAt": "2026-12-27T02:18:28.984Z"
     },
     "SR": {
       "days": {
@@ -21813,7 +21843,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
+      "lastCollectedAt": "2026-12-27T02:18:28.984Z"
     },
     "ST": {
       "days": {
@@ -28897,7 +28927,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
+      "lastCollectedAt": "2026-12-27T02:18:28.984Z"
     },
     "SK": {
       "days": {
@@ -34036,10 +34066,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1028,
-              "netSales": 1028,
+              "sales": 1098,
+              "netSales": 1098,
               "cost": 1108.24,
-              "grossProfit": -80.24,
+              "grossProfit": -10.24,
               "quantity": 6
             },
             {
@@ -34060,11 +34090,11 @@
             },
             {
               "key": "other",
-              "sales": 160,
-              "netSales": 160,
-              "cost": 6.6,
-              "grossProfit": 153.4,
-              "quantity": 12
+              "sales": 110,
+              "netSales": 110,
+              "cost": 7.9,
+              "grossProfit": 102.1,
+              "quantity": 14
             }
           ],
           "items": [
@@ -34073,30 +34103,30 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 20
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN185515ALTGC5-26",
               "itemName": "GENERAL 185/55/15 ALTIMAX GS5 85V (2026)",
               "quantity": 4,
-              "sales": 592,
-              "netSales": 592,
+              "sales": 662,
+              "netSales": 662,
               "cost": 692,
-              "grossProfit": -100
+              "grossProfit": -30
             },
             {
               "category": "passenger_tire",
@@ -34117,12 +34147,22 @@
               "netSales": 40,
               "cost": 6.6,
               "grossProfit": 33.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "Tubeless Valve-Rubber",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 1.3,
+              "grossProfit": 18.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
+      "lastCollectedAt": "2026-12-27T02:18:28.984Z"
     },
     "KM": {
       "days": {
@@ -35154,8 +35194,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
+      "lastCollectedAt": "2026-12-27T02:18:28.984Z"
     }
   },
-  "updatedAt": "2026-12-27T02:11:20.516Z"
+  "updatedAt": "2026-12-27T02:18:28.984Z"
 }
