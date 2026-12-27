@@ -11939,57 +11939,77 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 69.23,
+              "netSales": 69.23,
+              "cost": 170,
+              "grossProfit": -100.77,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 38.94,
+              "netSales": 38.94,
+              "cost": 250,
+              "grossProfit": -211.06,
+              "quantity": 4
             },
             {
               "key": "foreman_item",
-              "sales": 190,
-              "netSales": 190,
+              "sales": 74.74,
+              "netSales": 74.74,
               "cost": 105.5,
-              "grossProfit": 84.5,
+              "grossProfit": -30.76,
               "quantity": 2
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 64.82,
-              "cost": 0,
-              "grossProfit": 64.82,
-              "quantity": 5
+              "sales": 77.09,
+              "netSales": 66.73,
+              "cost": 6.6,
+              "grossProfit": 60.13,
+              "quantity": 14
             }
           ],
           "items": [
             {
+              "category": "sport_rim",
+              "itemCode": "US2614129",
+              "itemName": "USED SPORT RIM 15X7 4X100",
+              "quantity": 4,
+              "sales": 38.94,
+              "netSales": 38.94,
+              "cost": 250,
+              "grossProfit": -211.06
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 27.78,
+              "quantity": 2,
+              "sales": 26.3,
+              "netSales": 21.86,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 21.86
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 37.04,
+              "quantity": 8,
+              "sales": 35.06,
+              "netSales": 29.14,
               "cost": 0,
-              "grossProfit": 37.04
+              "grossProfit": 29.14
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 2,
+              "sales": 69.23,
+              "netSales": 69.23,
+              "cost": 170,
+              "grossProfit": -100.77
             },
             {
               "category": "foreman_item",
@@ -12006,16 +12026,26 @@
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 190,
-              "netSales": 190,
+              "sales": 74.74,
+              "netSales": 74.74,
               "cost": 99,
-              "grossProfit": 91
+              "grossProfit": -24.26
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 15.73,
+              "netSales": 15.73,
+              "cost": 6.6,
+              "grossProfit": 9.13
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
+      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
     },
     "SR": {
       "days": {
@@ -21783,7 +21813,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
+      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
     },
     "ST": {
       "days": {
@@ -28867,7 +28897,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
+      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
     },
     "SK": {
       "days": {
@@ -34092,7 +34122,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
+      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
     },
     "KM": {
       "days": {
@@ -35124,8 +35154,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-27T02:04:12.162Z"
+      "lastCollectedAt": "2026-12-27T02:11:20.516Z"
     }
   },
-  "updatedAt": "2026-12-27T02:04:12.162Z"
+  "updatedAt": "2026-12-27T02:11:20.516Z"
 }
