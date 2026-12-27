@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-27T06:17:42.518Z",
+  "updatedAt": "2026-12-27T07:26:19.322Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 219,
-      "quantity": 1954,
-      "stockValue": 377126.42000000004
+      "quantity": 1938,
+      "stockValue": 373900.42000000004
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
       "sku": 419,
-      "quantity": 722,
-      "stockValue": 436660.25999999995
+      "quantity": 721,
+      "stockValue": 435909.25999999995
     },
     {
       "key": "absorber",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2453,
-      "stockValue": 185824.61999999997
+      "quantity": 2451,
+      "stockValue": 185606.61999999997
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 16,
-      "quantity": 239,
-      "stockValue": 2205
+      "quantity": 238,
+      "stockValue": 2197.5
     },
     {
       "key": "parts",
       "name": "Parts",
       "sku": 686,
-      "quantity": 3840.5,
-      "stockValue": 123688.74999999996
+      "quantity": 3839.5,
+      "stockValue": 123634.34999999996
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 854,
-      "quantity": 2035,
-      "stockValue": 194519.75
+      "sku": 855,
+      "quantity": 2036,
+      "stockValue": 194770.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10013,
-      "stockValue": 61906.88999999999
+      "quantity": 9998,
+      "stockValue": 61826.08999999999
     },
     {
       "key": "non-stock-item",
@@ -1044,15 +1044,6 @@
           "quantity": 17,
           "cost": 203,
           "price": 168
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 203,
-          "price": 168
         }
       ]
     },
@@ -1276,7 +1267,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 3,
           "cost": 219,
           "price": 198
         },
@@ -4335,7 +4326,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 13,
           "cost": 76,
           "price": 88
         },
@@ -4789,7 +4780,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 16,
           "cost": 237,
           "price": 208
         },
@@ -10113,15 +10104,6 @@
       "name": "SPORT RIM 15X7.0 4X100 ET35 GLOSS BLACK PROCE570A16 (CE28)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 751,
-          "price": 488
-        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -20780,7 +20762,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 17,
+          "quantity": 16,
           "cost": 100,
           "price": 180
         },
@@ -21256,7 +21238,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 118,
           "price": 210
         },
@@ -22153,7 +22135,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 7.5,
           "price": 25
         }
@@ -30469,7 +30451,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 54.4,
           "price": 0
         }
@@ -47667,6 +47649,25 @@
       ]
     },
     {
+      "code": "US2618165",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT TRIM 15X6 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 251,
+          "price": 251
+        }
+      ]
+    },
+    {
       "code": "US2618166",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -56676,7 +56677,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 38,
+          "quantity": 37,
           "cost": 40,
           "price": 100
         }
@@ -58200,7 +58201,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 17,
+          "quantity": 16,
           "cost": 12,
           "price": 100
         },
@@ -59275,7 +59276,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 162,
+          "quantity": 160,
           "cost": 0.65,
           "price": 10
         },
@@ -59293,7 +59294,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 713,
+          "quantity": 709,
           "cost": 0.65,
           "price": 7
         }
@@ -59321,7 +59322,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 21,
+          "quantity": 15,
           "cost": 1.65,
           "price": 10
         },
@@ -59367,7 +59368,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 38,
+          "quantity": 37,
           "cost": 15,
           "price": 50
         },
