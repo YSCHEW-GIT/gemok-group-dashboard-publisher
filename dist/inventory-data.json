@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-27T02:52:19.162Z",
+  "updatedAt": "2026-12-27T04:01:00.561Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 220,
-      "quantity": 1980,
-      "stockValue": 381210.42000000004
+      "quantity": 1970,
+      "stockValue": 380302.42000000004
     },
     {
       "key": "sport-rim",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 852,
-      "quantity": 2033,
-      "stockValue": 194219.75
+      "sku": 854,
+      "quantity": 2035,
+      "stockValue": 194519.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 256,
-      "quantity": 10052,
-      "stockValue": 61980.88999999999
+      "quantity": 10039,
+      "stockValue": 61945.68999999999
     },
     {
       "key": "non-stock-item",
@@ -161,9 +161,9 @@
     {
       "key": "tool-and-stationery",
       "name": "Tool&Stationery",
-      "sku": 193,
-      "quantity": 1294,
-      "stockValue": 124245.46
+      "sku": 195,
+      "quantity": 1296,
+      "stockValue": 124311.46
     },
     {
       "key": "ungrouped",
@@ -4400,7 +4400,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 14,
           "cost": 85,
           "price": 0
         },
@@ -4565,7 +4565,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 2,
           "cost": 86,
           "price": 88
         }
@@ -4603,7 +4603,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 112,
           "price": 148
         },
@@ -32938,7 +32938,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 15,
           "cost": 6.5,
           "price": 25
         }
@@ -33210,7 +33210,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 15,
           "cost": 6.5,
           "price": 25
         }
@@ -40070,25 +40070,6 @@
       ]
     },
     {
-      "code": "US26125610",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X6.5JJ PCD100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 200,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "US2612586",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -40103,6 +40084,44 @@
           "location": "",
           "quantity": 1,
           "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US2612598",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7JJ PCD 100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US2612599",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 14X5.5JJ PCD 100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 100,
           "price": 0
         }
       ]
@@ -53462,6 +53481,25 @@
       ]
     },
     {
+      "code": "US2621975",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -55319,7 +55357,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 46,
+          "quantity": 45,
           "cost": 3.5,
           "price": 35
         }
@@ -55347,7 +55385,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 44,
+          "quantity": 42,
           "cost": 3.5,
           "price": 35
         },
@@ -55356,7 +55394,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 78,
+          "quantity": 77,
           "cost": 3.5,
           "price": 35
         }
@@ -58190,7 +58228,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 9,
           "cost": 12,
           "price": 100
         }
@@ -59274,7 +59312,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 719,
+          "quantity": 715,
           "cost": 0.65,
           "price": 7
         }
@@ -59302,7 +59340,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 37,
+          "quantity": 33,
           "cost": 1.65,
           "price": 10
         },
@@ -60182,6 +60220,44 @@
           "location": "",
           "quantity": 1,
           "cost": 80,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "XDF0607",
+      "groupKey": "tool-and-stationery",
+      "groupName": "Tool&Stationery",
+      "brand": "",
+      "name": "DOUBLE FLEXIBLE TAIWAN 06 X 07 MM",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 34,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "XDF0810",
+      "groupKey": "tool-and-stationery",
+      "groupName": "Tool&Stationery",
+      "brand": "",
+      "name": "DOUBLE FLEXIBLE TAIWAN 08 X 10 MM",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 32,
           "price": 0
         }
       ]
