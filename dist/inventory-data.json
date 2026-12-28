@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-28T12:01:52.364Z",
+  "updatedAt": "2026-12-28T13:09:32.409Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 221,
-      "quantity": 1914,
-      "stockValue": 375377.30000000005
+      "quantity": 1912,
+      "stockValue": 375055.30000000005
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
       "sku": 420,
       "quantity": 721,
-      "stockValue": 436129.25999999995
+      "stockValue": 435809.25999999995
     },
     {
       "key": "absorber",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2425,
-      "stockValue": 183915.81999999998
+      "quantity": 2421,
+      "stockValue": 183711.02
     },
     {
       "key": "oil-filter",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 683,
-      "quantity": 3822.5,
-      "stockValue": 122772.24999999997
+      "quantity": 3820.5,
+      "stockValue": 122760.24999999997
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 9755,
-      "stockValue": 61166.99
+      "quantity": 9753,
+      "stockValue": 61163.69
     },
     {
       "key": "non-stock-item",
@@ -2173,7 +2173,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 161,
           "price": 0
         },
@@ -9281,6 +9281,25 @@
       ]
     },
     {
+      "code": "SR156541ET40-HB-TC105X",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 15X6.5 4X100 ET40 HB (TC105X)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 680,
+          "price": 488
+        }
+      ]
+    },
+    {
       "code": "SR156541ET40-HB-TE37",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -9542,25 +9561,6 @@
           "quantity": 1,
           "cost": 750,
           "price": 488
-        }
-      ]
-    },
-    {
-      "code": "SR156541ET40-PVD-TC105X",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X6.5 4X100 ET40 PVD (TC105X)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1000,
-          "price": 788
         }
       ]
     },
@@ -20632,7 +20632,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 19,
           "cost": 140,
           "price": 230
         }
@@ -21649,7 +21649,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 24,
+          "quantity": 21,
           "cost": 21.6,
           "price": 55
         }
@@ -24621,7 +24621,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 25,
+          "quantity": 24,
           "cost": 5.5,
           "price": 45
         },
@@ -33098,7 +33098,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 19,
           "cost": 6.5,
           "price": 25
         },
@@ -59361,7 +59361,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 184,
+          "quantity": 182,
           "cost": 1.65,
           "price": 10
         },
