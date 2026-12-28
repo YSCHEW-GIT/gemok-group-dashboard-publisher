@@ -12644,7 +12644,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:27:14.122Z"
+      "lastCollectedAt": "2026-12-28T03:33:24.844Z"
     },
     "SR": {
       "days": {
@@ -22622,7 +22622,7 @@
           ]
         },
         "2026-12-28": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -22634,11 +22634,11 @@
             },
             {
               "key": "sport_rim",
-              "sales": 458,
-              "netSales": 458,
+              "sales": 207,
+              "netSales": 207,
               "cost": 488,
-              "grossProfit": -30,
-              "quantity": 0
+              "grossProfit": -281,
+              "quantity": -1
             },
             {
               "key": "foreman_item",
@@ -22650,11 +22650,11 @@
             },
             {
               "key": "other",
-              "sales": 150,
-              "netSales": 150,
-              "cost": 56.6,
-              "grossProfit": 93.4,
-              "quantity": 14
+              "sales": 450,
+              "netSales": 450,
+              "cost": 123.6,
+              "grossProfit": 326.4,
+              "quantity": 22
             }
           ],
           "items": [
@@ -22670,6 +22670,16 @@
             },
             {
               "category": "sport_rim",
+              "itemCode": "US2618175",
+              "itemName": "USED SPORT RIM 15X5 4X100",
+              "quantity": -1,
+              "sales": -251,
+              "netSales": -251,
+              "cost": 0,
+              "grossProfit": -251
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SIMPGSV1541TE37",
               "itemName": "SPORT RIM 15X6.5 4X100 ET40 GLOSSY SILVER TE37 657B-03186",
               "quantity": 1,
@@ -22682,21 +22692,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 3,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 10,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 60
             },
             {
               "category": "other",
@@ -22730,6 +22740,16 @@
             },
             {
               "category": "other",
+              "itemCode": "MNRYSN15S",
+              "itemName": "RAYS RACING STEEL N 103G NUT 1.50 20' SHORT",
+              "quantity": 1,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 40,
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 4,
@@ -22737,12 +22757,32 @@
               "netSales": 40,
               "cost": 6.6,
               "grossProfit": 33.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
+              "quantity": 1,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 12,
+              "grossProfit": 68
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTLC",
+              "itemName": "COLOR STEEL VALVE",
+              "quantity": 1,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 15,
+              "grossProfit": 35
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:27:14.122Z"
+      "lastCollectedAt": "2026-12-28T03:33:24.844Z"
     },
     "ST": {
       "days": {
@@ -30176,7 +30216,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:27:14.122Z"
+      "lastCollectedAt": "2026-12-28T03:33:24.844Z"
     },
     "SK": {
       "days": {
@@ -35620,7 +35660,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:27:14.122Z"
+      "lastCollectedAt": "2026-12-28T03:33:24.844Z"
     },
     "KM": {
       "days": {
@@ -36690,8 +36730,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:27:14.122Z"
+      "lastCollectedAt": "2026-12-28T03:33:24.844Z"
     }
   },
-  "updatedAt": "2026-12-28T03:27:14.122Z"
+  "updatedAt": "2026-12-28T03:33:24.844Z"
 }
