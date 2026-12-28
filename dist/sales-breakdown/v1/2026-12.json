@@ -12954,7 +12954,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T08:45:19.577Z"
+      "lastCollectedAt": "2026-12-28T08:51:02.785Z"
     },
     "SR": {
       "days": {
@@ -23282,7 +23282,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T08:45:19.577Z"
+      "lastCollectedAt": "2026-12-28T08:51:02.785Z"
     },
     "ST": {
       "days": {
@@ -30886,7 +30886,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T08:45:19.577Z"
+      "lastCollectedAt": "2026-12-28T08:51:02.785Z"
     },
     "SK": {
       "days": {
@@ -36210,23 +36210,23 @@
           ]
         },
         "2026-12-28": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1528,
-              "netSales": 1528,
-              "cost": 1454,
-              "grossProfit": 74,
-              "quantity": 8
+              "sales": 1848,
+              "netSales": 1848,
+              "cost": 1744,
+              "grossProfit": 104,
+              "quantity": 10
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 739,
+              "netSales": 739,
+              "cost": 700,
+              "grossProfit": 39,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -36238,33 +36238,43 @@
             },
             {
               "key": "other",
-              "sales": 390,
-              "netSales": 390,
-              "cost": 25.9,
-              "grossProfit": 364.1,
-              "quantity": 34
+              "sales": 560,
+              "netSales": 560,
+              "cost": 46.2,
+              "grossProfit": 513.8,
+              "quantity": 42
             }
           ],
           "items": [
             {
+              "category": "sport_rim",
+              "itemCode": "SR157081ET35-HSN-ENKEI",
+              "itemName": "SPORT RIM 15X7.0 8H100/114.3 ET35 HYPER SILVER ENKEI",
+              "quantity": 1,
+              "sales": 739,
+              "netSales": 739,
+              "cost": 700,
+              "grossProfit": 39
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 5,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 6,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 18,
-              "sales": 100,
-              "netSales": 100,
+              "quantity": 22,
+              "sales": 140,
+              "netSales": 140,
               "cost": 0,
-              "grossProfit": 100
+              "grossProfit": 140
             },
             {
               "category": "other",
@@ -36325,6 +36335,16 @@
               "netSales": 622,
               "cost": 684,
               "grossProfit": -62
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPAT196015AX77-26",
+              "itemName": "ATLANDER 195/60/15 AX77 BSW 88V (2026)",
+              "quantity": 2,
+              "sales": 320,
+              "netSales": 320,
+              "cost": 290,
+              "grossProfit": 30
             },
             {
               "category": "foreman_item",
@@ -36410,11 +36430,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             },
             {
               "category": "other",
@@ -36435,12 +36455,22 @@
               "netSales": 40,
               "cost": 2.6,
               "grossProfit": 37.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MNWSH150",
+              "itemName": "HAPTAGON/WHEEL NUT SMALL HEAD 1.50 CHROME",
+              "quantity": 1,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 17,
+              "grossProfit": 63
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T08:45:19.577Z"
+      "lastCollectedAt": "2026-12-28T08:51:02.785Z"
     },
     "KM": {
       "days": {
@@ -37671,8 +37701,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T08:45:19.577Z"
+      "lastCollectedAt": "2026-12-28T08:51:02.785Z"
     }
   },
-  "updatedAt": "2026-12-28T08:45:19.577Z"
+  "updatedAt": "2026-12-28T08:51:02.785Z"
 }
