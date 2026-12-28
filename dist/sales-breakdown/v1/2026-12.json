@@ -12644,7 +12644,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:39:35.420Z"
+      "lastCollectedAt": "2026-12-28T03:45:44.507Z"
     },
     "SR": {
       "days": {
@@ -22634,11 +22634,11 @@
             },
             {
               "key": "sport_rim",
-              "sales": 207,
-              "netSales": 207,
-              "cost": 488,
-              "grossProfit": -281,
-              "quantity": -1
+              "sales": 846,
+              "netSales": 846,
+              "cost": 1208,
+              "grossProfit": -362,
+              "quantity": 0
             },
             {
               "key": "foreman_item",
@@ -22689,6 +22689,16 @@
               "grossProfit": -30
             },
             {
+              "category": "sport_rim",
+              "itemCode": "SR156541ET40-DGM-GL",
+              "itemName": "SPORT RIM 15X6.5 4X100 ET40 CB73.1 DGM TY-023 (GRAM LIGHT)",
+              "quantity": 1,
+              "sales": 639,
+              "netSales": 639,
+              "cost": 720,
+              "grossProfit": -81
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
@@ -22711,7 +22721,7 @@
             {
               "category": "other",
               "itemCode": "ADJCHM",
-              "itemName": "ADJUST CAMBER",
+              "itemName": "Adjust Camber",
               "quantity": 2,
               "sales": 60,
               "netSales": 60,
@@ -22782,7 +22792,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:39:35.420Z"
+      "lastCollectedAt": "2026-12-28T03:45:44.507Z"
     },
     "ST": {
       "days": {
@@ -30216,7 +30226,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:39:35.420Z"
+      "lastCollectedAt": "2026-12-28T03:45:44.507Z"
     },
     "SK": {
       "days": {
@@ -35540,7 +35550,7 @@
           ]
         },
         "2026-12-28": {
-          "documents": 2,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -35568,11 +35578,11 @@
             },
             {
               "key": "other",
-              "sales": 100,
-              "netSales": 100,
+              "sales": 230,
+              "netSales": 230,
               "cost": 3.3,
-              "grossProfit": 96.7,
-              "quantity": 10
+              "grossProfit": 226.7,
+              "quantity": 18
             }
           ],
           "items": [
@@ -35580,21 +35590,41 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 3,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 70
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 10,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 80
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "Adjust Camber",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 0,
+              "grossProfit": 50
             },
             {
               "category": "passenger_tire",
@@ -35660,7 +35690,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:39:35.420Z"
+      "lastCollectedAt": "2026-12-28T03:45:44.507Z"
     },
     "KM": {
       "days": {
@@ -36730,8 +36760,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T03:39:35.420Z"
+      "lastCollectedAt": "2026-12-28T03:45:44.507Z"
     }
   },
-  "updatedAt": "2026-12-28T03:39:35.420Z"
+  "updatedAt": "2026-12-28T03:45:44.507Z"
 }
