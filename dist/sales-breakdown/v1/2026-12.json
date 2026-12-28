@@ -12424,15 +12424,15 @@
           ]
         },
         "2026-12-28": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 296,
-              "netSales": 296,
-              "cost": 280,
-              "grossProfit": 16,
-              "quantity": 2
+              "sales": 1576,
+              "netSales": 1576,
+              "cost": 1476,
+              "grossProfit": 100,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -12444,19 +12444,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 200,
-              "netSales": 200,
-              "cost": 70,
-              "grossProfit": 130,
-              "quantity": 3
+              "sales": 500,
+              "netSales": 500,
+              "cost": 242.5,
+              "grossProfit": 257.5,
+              "quantity": 5
             },
             {
               "key": "other",
-              "sales": 80,
-              "netSales": 75.56,
+              "sales": 200,
+              "netSales": 189.64,
               "cost": 0,
-              "grossProfit": 75.56,
-              "quantity": 6
+              "grossProfit": 189.64,
+              "quantity": 15
             }
           ],
           "items": [
@@ -12474,11 +12474,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 18.52,
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 55.56,
               "cost": 0,
-              "grossProfit": 18.52
+              "grossProfit": 55.56
             },
             {
               "category": "other",
@@ -12491,6 +12491,16 @@
               "grossProfit": 9.26
             },
             {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPHK195515K435",
               "itemName": "HANKOOK 195/55/15 85H K435 (2026)",
@@ -12499,6 +12509,16 @@
               "netSales": 296,
               "cost": 280,
               "grossProfit": 16
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT205516CC7-26",
+              "itemName": "CONTINENTAL 205/55/16 COMFORT CONTACT CC7 91V CN (2026)",
+              "quantity": 4,
+              "sales": 1280,
+              "netSales": 1280,
+              "cost": 1196,
+              "grossProfit": 84
             },
             {
               "category": "foreman_item",
@@ -12522,6 +12542,26 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "POFKIAY500",
+              "itemName": "KIA OIL FILTER 263002Y500",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL5W40Q9000",
+              "itemName": "TOTAL 5W40 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 300,
+              "netSales": 300,
+              "cost": 166,
+              "grossProfit": 134
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OBFSRD4",
               "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
               "quantity": 1,
@@ -12534,17 +12574,17 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 60
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T02:37:57.861Z"
+      "lastCollectedAt": "2026-12-28T02:44:08.438Z"
     },
     "SR": {
       "days": {
@@ -22534,10 +22574,10 @@
             },
             {
               "key": "sport_rim",
-              "sales": 388,
-              "netSales": 388,
+              "sales": 458,
+              "netSales": 458,
               "cost": 488,
-              "grossProfit": -100,
+              "grossProfit": -30,
               "quantity": 0
             },
             {
@@ -22550,10 +22590,10 @@
             },
             {
               "key": "other",
-              "sales": 220,
-              "netSales": 220,
+              "sales": 150,
+              "netSales": 150,
               "cost": 56.6,
-              "grossProfit": 163.4,
+              "grossProfit": 93.4,
               "quantity": 14
             }
           ],
@@ -22573,30 +22613,30 @@
               "itemCode": "SIMPGSV1541TE37",
               "itemName": "SPORT RIM 15X6.5 4X100 ET40 GLOSSY SILVER TE37 657B-03186",
               "quantity": 1,
-              "sales": 639,
-              "netSales": 639,
+              "sales": 709,
+              "netSales": 709,
               "cost": 739,
-              "grossProfit": -100
+              "grossProfit": -30
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 2,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 20
             },
             {
               "category": "other",
@@ -22642,7 +22682,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T02:37:57.861Z"
+      "lastCollectedAt": "2026-12-28T02:44:08.438Z"
     },
     "ST": {
       "days": {
@@ -30056,7 +30096,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T02:37:57.861Z"
+      "lastCollectedAt": "2026-12-28T02:44:08.438Z"
     },
     "SK": {
       "days": {
@@ -35460,7 +35500,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T02:37:57.861Z"
+      "lastCollectedAt": "2026-12-28T02:44:08.438Z"
     },
     "KM": {
       "days": {
@@ -36530,8 +36570,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T02:37:57.861Z"
+      "lastCollectedAt": "2026-12-28T02:44:08.438Z"
     }
   },
-  "updatedAt": "2026-12-28T02:37:57.861Z"
+  "updatedAt": "2026-12-28T02:44:08.438Z"
 }
