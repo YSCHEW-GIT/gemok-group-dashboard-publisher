@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-28T13:09:32.409Z",
+  "updatedAt": "2026-12-28T14:17:44.848Z",
   "stores": [
     {
       "code": "SI",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 863,
-      "quantity": 2044,
-      "stockValue": 194821.75
+      "sku": 864,
+      "quantity": 2045,
+      "stockValue": 195121.75
     },
     {
       "key": "used-tayar",
@@ -38138,6 +38138,25 @@
           "location": "",
           "quantity": 1,
           "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US261009",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPOR RIM 16X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 300,
           "price": 0
         }
       ]
