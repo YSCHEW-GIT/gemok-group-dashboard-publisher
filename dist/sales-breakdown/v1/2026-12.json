@@ -12994,7 +12994,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T10:46:04.585Z"
+      "lastCollectedAt": "2026-12-28T10:56:45.540Z"
     },
     "SR": {
       "days": {
@@ -23332,7 +23332,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T10:46:04.585Z"
+      "lastCollectedAt": "2026-12-28T10:56:45.540Z"
     },
     "ST": {
       "days": {
@@ -30666,23 +30666,23 @@
           ]
         },
         "2026-12-28": {
-          "documents": 19,
+          "documents": 20,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 10390,
-              "netSales": 10390,
+              "sales": 10460,
+              "netSales": 10460,
               "cost": 9332,
-              "grossProfit": 1058,
+              "grossProfit": 1128,
               "quantity": 40
             },
             {
               "key": "sport_rim",
               "sales": 899,
               "netSales": 899,
-              "cost": 1301,
-              "grossProfit": -402,
-              "quantity": 1
+              "cost": 1101,
+              "grossProfit": -202,
+              "quantity": 0
             },
             {
               "key": "foreman_item",
@@ -30694,29 +30694,39 @@
             },
             {
               "key": "other",
-              "sales": 723,
-              "netSales": 723,
+              "sales": 683,
+              "netSales": 683,
               "cost": 63.85,
-              "grossProfit": 659.15,
-              "quantity": 103
+              "grossProfit": 619.15,
+              "quantity": 104
             }
           ],
           "items": [
             {
               "category": "sport_rim",
+              "itemCode": "US2612631",
+              "itemName": "USED SPORT RIM 17X8JJ PCD 114",
+              "quantity": -1,
+              "sales": -200,
+              "netSales": -200,
+              "cost": -200,
+              "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SR178553ET35-HB-CE28",
               "itemName": "SPORT RIM 17X8.5 5X113.1 ET35 TNP- 4231 (CE28)",
               "quantity": 1,
-              "sales": 899,
-              "netSales": 899,
+              "sales": 1099,
+              "netSales": 1099,
               "cost": 1301,
-              "grossProfit": -402
+              "grossProfit": -202
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 15,
+              "quantity": 16,
               "sales": 130,
               "netSales": 130,
               "cost": 0,
@@ -30727,10 +30737,10 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 46,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 80
             },
             {
               "category": "other",
@@ -30877,10 +30887,10 @@
               "itemCode": "TPHK195515K435-26",
               "itemName": "HANKOOK 195/55/15 K435 CHINA - 2026",
               "quantity": 6,
-              "sales": 958,
-              "netSales": 958,
+              "sales": 1028,
+              "netSales": 1028,
               "cost": 840,
-              "grossProfit": 118
+              "grossProfit": 188
             },
             {
               "category": "foreman_item",
@@ -30986,7 +30996,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T10:46:04.585Z"
+      "lastCollectedAt": "2026-12-28T10:56:45.540Z"
     },
     "SK": {
       "days": {
@@ -36630,7 +36640,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T10:46:04.585Z"
+      "lastCollectedAt": "2026-12-28T10:56:45.540Z"
     },
     "KM": {
       "days": {
@@ -37911,8 +37921,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T10:46:04.585Z"
+      "lastCollectedAt": "2026-12-28T10:56:45.540Z"
     }
   },
-  "updatedAt": "2026-12-28T10:46:04.585Z"
+  "updatedAt": "2026-12-28T10:56:45.540Z"
 }
