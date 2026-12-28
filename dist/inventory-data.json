@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-28T04:01:22.461Z",
+  "updatedAt": "2026-12-28T05:10:44.420Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 219,
-      "quantity": 1922,
-      "stockValue": 374709.22000000003
+      "sku": 221,
+      "quantity": 1950,
+      "stockValue": 380877.22000000003
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 418,
-      "quantity": 720,
-      "stockValue": 435240.25999999995
+      "sku": 420,
+      "quantity": 722,
+      "stockValue": 437630.25999999995
     },
     {
       "key": "absorber",
@@ -56,9 +56,9 @@
     {
       "key": "spring",
       "name": "Spring",
-      "sku": 60,
-      "quantity": 216,
-      "stockValue": 41518.94
+      "sku": 59,
+      "quantity": 215,
+      "stockValue": 41339.94
     },
     {
       "key": "brake-caliper",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2437,
-      "stockValue": 184885.81999999998
+      "quantity": 2431,
+      "stockValue": 184550.81999999998
     },
     {
       "key": "oil-filter",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 685,
-      "quantity": 3828.5,
-      "stockValue": 123147.54999999996
+      "quantity": 3827.5,
+      "stockValue": 123131.54999999996
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 9946,
-      "stockValue": 61623.13999999999
+      "quantity": 9921,
+      "stockValue": 61521.78999999999
     },
     {
       "key": "non-stock-item",
@@ -767,7 +767,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 235,
           "price": 0
         }
@@ -805,7 +805,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 4,
           "cost": 200,
           "price": 230
         }
@@ -1032,7 +1032,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 17,
+          "quantity": 15,
           "cost": 203,
           "price": 168
         }
@@ -1286,15 +1286,6 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 11,
-          "cost": 232,
-          "price": 208
-        },
-        {
-          "rowKey": "default#1",
-          "store": "ST",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
           "cost": 232,
           "price": 208
         }
@@ -1654,7 +1645,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 4,
-          "cost": 386,
+          "cost": 346,
           "price": 390
         }
       ]
@@ -2172,7 +2163,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 155,
           "price": 138
         }
@@ -2842,9 +2833,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "TOYO 185/55/16 PXCR1 (2026)",
+      "name": "TOYO 185/55/16 PROXES CR1 89H MY (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 180,
+          "price": 210
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -2960,6 +2960,25 @@
       ]
     },
     {
+      "code": "TPTY195016CR1-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "TOYO 195/50/16 PROXES CR1 84V MY (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 232,
+          "price": 255
+        }
+      ]
+    },
+    {
       "code": "TPTY195016PXTR1",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -3019,7 +3038,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 12,
           "cost": 163,
           "price": 158
         }
@@ -3033,15 +3052,6 @@
       "name": "TOYO 195/55/15 85V TR1 (2026)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 201,
-          "price": 178
-        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -3058,7 +3068,7 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "TOYO 195/55/15 PXTR1 (2026)",
+      "name": "TOYO 195/55/15 PROXES TR1 85V MY (2026)",
       "spec": "0",
       "stockRows": [
         {
@@ -3066,9 +3076,9 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 8,
           "cost": 200,
-          "price": 0
+          "price": 178
         },
         {
           "rowKey": "default#1",
@@ -4380,7 +4390,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 10,
           "cost": 77,
           "price": 78
         }
@@ -4771,9 +4781,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "YOKOHAMA 195/50/16 ADVAN V701 (2026)",
+      "name": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 84V JP (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 287,
+          "price": 248
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -4819,6 +4838,25 @@
           "quantity": 1,
           "cost": 237,
           "price": 208
+        }
+      ]
+    },
+    {
+      "code": "TPYH195515V701-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V JP (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 12,
+          "cost": 236,
+          "price": 198
         }
       ]
     },
@@ -9185,25 +9223,6 @@
       ]
     },
     {
-      "code": "SR156541ET40-GBML-RAYS",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X6.5 4X100 ET40 GBML GLOSS BLACK MACHINE LIP (RAYS)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 700,
-          "price": 588
-        }
-      ]
-    },
-    {
       "code": "SR156541ET40-HB-GL",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -12280,6 +12299,25 @@
       ]
     },
     {
+      "code": "SR1681-BLK-CE28",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 16X7 8X100/114 ET38 BLACK -CE28",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 850,
+          "price": 788
+        }
+      ]
+    },
+    {
       "code": "SR1681-CR-ADVANGT",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -12508,6 +12546,25 @@
       ]
     },
     {
+      "code": "SR177541ET38-HB-TC105X",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 17X7.5 4X100 ET38 HYPER BLACK 73.1 F/F CWR020 (TC105X)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1120,
+          "price": 788
+        }
+      ]
+    },
+    {
       "code": "SR177541ET40-HBML-RGD2",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -12523,6 +12580,25 @@
           "quantity": 1,
           "cost": 1170,
           "price": 888
+        }
+      ]
+    },
+    {
+      "code": "SR177543ET38-HB-TC105X",
+      "groupKey": "sport-rim",
+      "groupName": "Sport Rim",
+      "brand": "",
+      "name": "SPORT RIM 17X7.5 4X114.3 ET38 HYPER BLACK 73.1 F/F CWR020 (TC105X)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 1120,
+          "price": 788
         }
       ]
     },
@@ -17664,25 +17740,6 @@
       ]
     },
     {
-      "code": "SSHRMYVI18",
-      "groupKey": "spring",
-      "groupName": "Spring",
-      "brand": "",
-      "name": "HYPER RACING SPORT SPRING MYVI 18",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 179,
-          "price": 240
-        }
-      ]
-    },
-    {
       "code": "SSHRVIOS08",
       "groupKey": "spring",
       "groupName": "Spring",
@@ -19991,7 +20048,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 43,
+          "quantity": 42,
           "cost": 28,
           "price": 0
         },
@@ -20000,7 +20057,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 32,
+          "quantity": 30,
           "cost": 28,
           "price": 90
         },
@@ -20018,7 +20075,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 83,
+          "quantity": 82,
           "cost": 29,
           "price": 100
         }
@@ -20956,7 +21013,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 19,
           "cost": 166,
           "price": 0
         },
@@ -21153,7 +21210,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 16,
+          "quantity": 15,
           "cost": 56,
           "price": 0
         },
@@ -33040,7 +33097,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 17,
+          "quantity": 16,
           "cost": 16,
           "price": 25
         }
@@ -55036,7 +55093,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 4,
           "cost": 10,
           "price": 0
         }
@@ -56460,7 +56517,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 40,
           "price": 150
         },
@@ -58201,7 +58258,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 19,
           "cost": 12,
           "price": 100
         },
@@ -59302,7 +59359,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 699,
+          "quantity": 697,
           "cost": 0.65,
           "price": 7
         }
@@ -59321,7 +59378,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 200,
+          "quantity": 196,
           "cost": 1.65,
           "price": 10
         },
@@ -59330,7 +59387,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 27,
+          "quantity": 25,
           "cost": 0,
           "price": 10
         },
@@ -59348,7 +59405,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 335,
+          "quantity": 333,
           "cost": 1.65,
           "price": 10
         },
@@ -59357,7 +59414,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 745,
+          "quantity": 734,
           "cost": 1.65,
           "price": 10
         }
