@@ -12428,10 +12428,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2491.38,
-              "netSales": 2491.38,
+              "sales": 2551.38,
+              "netSales": 2551.38,
               "cost": 2306,
-              "grossProfit": 185.38,
+              "grossProfit": 245.38,
               "quantity": 10
             },
             {
@@ -12452,14 +12452,24 @@
             },
             {
               "key": "other",
-              "sales": 419.89,
-              "netSales": 396.21,
+              "sales": 409.89,
+              "netSales": 385.47,
               "cost": 0,
-              "grossProfit": 396.21,
-              "quantity": 28
+              "grossProfit": 385.47,
+              "quantity": 30
             }
           ],
           "items": [
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "Adjust Camber",
+              "quantity": 2,
+              "sales": 49.99,
+              "netSales": 46.29,
+              "cost": 0,
+              "grossProfit": 46.29
+            },
             {
               "category": "other",
               "itemCode": "ALGNF",
@@ -12495,10 +12505,10 @@
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 3,
-              "sales": 129.97,
-              "netSales": 120.35,
+              "sales": 89.98,
+              "netSales": 83.32,
               "cost": 0,
-              "grossProfit": 120.35
+              "grossProfit": 83.32
             },
             {
               "category": "passenger_tire",
@@ -12515,20 +12525,20 @@
               "itemCode": "TPDR226018RH01-26",
               "itemName": "DURUN 225/60/18 RH01 100H CN (2026)",
               "quantity": 2,
-              "sales": 559.86,
-              "netSales": 559.86,
+              "sales": 619.85,
+              "netSales": 619.85,
               "cost": 464,
-              "grossProfit": 95.86
+              "grossProfit": 155.85
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT205516CC7-26",
               "itemName": "CONTINENTAL 205/55/16 COMFORT CONTACT CC7 91V CN (2026)",
               "quantity": 4,
-              "sales": 1279.68,
-              "netSales": 1279.68,
+              "sales": 1279.69,
+              "netSales": 1279.69,
               "cost": 1196,
-              "grossProfit": 83.68
+              "grossProfit": 83.69
             },
             {
               "category": "passenger_tire",
@@ -12635,16 +12645,16 @@
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 10,
-              "sales": 99.96,
-              "netSales": 99.96,
+              "sales": 79.96,
+              "netSales": 79.96,
               "cost": 0,
-              "grossProfit": 99.96
+              "grossProfit": 79.96
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T04:04:04.964Z"
+      "lastCollectedAt": "2026-12-28T04:10:15.734Z"
     },
     "SR": {
       "days": {
@@ -22832,7 +22842,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T04:04:04.964Z"
+      "lastCollectedAt": "2026-12-28T04:10:15.734Z"
     },
     "ST": {
       "days": {
@@ -30166,15 +30176,15 @@
           ]
         },
         "2026-12-28": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 648,
-              "netSales": 648,
-              "cost": 624,
-              "grossProfit": 24,
-              "quantity": 6
+              "sales": 2240,
+              "netSales": 2240,
+              "cost": 2008,
+              "grossProfit": 232,
+              "quantity": 10
             },
             {
               "key": "sport_rim",
@@ -30194,11 +30204,11 @@
             },
             {
               "key": "other",
-              "sales": 244,
-              "netSales": 244,
-              "cost": 4.6,
-              "grossProfit": 239.4,
-              "quantity": 16
+              "sales": 284,
+              "netSales": 284,
+              "cost": 11.2,
+              "grossProfit": 272.8,
+              "quantity": 25
             }
           ],
           "items": [
@@ -30206,7 +30216,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
+              "quantity": 4,
               "sales": 90,
               "netSales": 90,
               "cost": 0,
@@ -30216,7 +30226,7 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 8,
+              "quantity": 12,
               "sales": 80,
               "netSales": 80,
               "cost": 0,
@@ -30254,6 +30264,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPCT216016UC7-26",
+              "itemName": "CONTINENTAL 215/60/16 ULTRACON UC7 87V (2026)",
+              "quantity": 4,
+              "sales": 1592,
+              "netSales": 1592,
+              "cost": 1384,
+              "grossProfit": 208
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPHK195515K435-26",
               "itemName": "HANKOOK 195/55/15 K435 CHINA - 2026",
               "quantity": 2,
@@ -30276,17 +30296,17 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 9.9,
+              "grossProfit": 50.1
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T04:04:04.964Z"
+      "lastCollectedAt": "2026-12-28T04:10:15.734Z"
     },
     "SK": {
       "days": {
@@ -35610,7 +35630,7 @@
           ]
         },
         "2026-12-28": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -35630,11 +35650,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1400,
-              "netSales": 1400,
+              "sales": 1440,
+              "netSales": 1440,
               "cost": 796,
-              "grossProfit": 604,
-              "quantity": 7
+              "grossProfit": 644,
+              "quantity": 8
             },
             {
               "key": "other",
@@ -35685,6 +35705,16 @@
               "netSales": 50,
               "cost": 0,
               "grossProfit": 50
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
             },
             {
               "category": "passenger_tire",
@@ -35780,7 +35810,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T04:04:04.964Z"
+      "lastCollectedAt": "2026-12-28T04:10:15.734Z"
     },
     "KM": {
       "days": {
@@ -36850,8 +36880,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-28T04:04:04.964Z"
+      "lastCollectedAt": "2026-12-28T04:10:15.734Z"
     }
   },
-  "updatedAt": "2026-12-28T04:04:04.964Z"
+  "updatedAt": "2026-12-28T04:10:15.734Z"
 }
