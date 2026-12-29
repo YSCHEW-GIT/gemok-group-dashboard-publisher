@@ -13263,7 +13263,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:01:51.700Z"
+      "lastCollectedAt": "2026-12-29T05:14:41.133Z"
     },
     "SR": {
       "days": {
@@ -23790,7 +23790,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:01:51.700Z"
+      "lastCollectedAt": "2026-12-29T05:14:41.133Z"
     },
     "ST": {
       "days": {
@@ -31573,7 +31573,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:01:51.700Z"
+      "lastCollectedAt": "2026-12-29T05:14:41.133Z"
     },
     "SK": {
       "days": {
@@ -37216,7 +37216,7 @@
           ]
         },
         "2026-12-29": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -37244,11 +37244,11 @@
             },
             {
               "key": "other",
-              "sales": 20,
-              "netSales": 20,
-              "cost": 1.3,
-              "grossProfit": 18.7,
-              "quantity": 5
+              "sales": 65,
+              "netSales": 65,
+              "cost": 3.5,
+              "grossProfit": 61.5,
+              "quantity": 6
             }
           ],
           "items": [
@@ -37291,12 +37291,22 @@
               "netSales": 20,
               "cost": 1.3,
               "grossProfit": 18.7
+            },
+            {
+              "category": "other",
+              "itemCode": "XLPTBP00",
+              "itemName": "LMS BP-00 TIRE PATCHES",
+              "quantity": 1,
+              "sales": 45,
+              "netSales": 45,
+              "cost": 2.2,
+              "grossProfit": 42.8
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:01:51.700Z"
+      "lastCollectedAt": "2026-12-29T05:14:41.133Z"
     },
     "KM": {
       "days": {
@@ -38630,34 +38640,34 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 3274.23,
-              "netSales": 3274.23,
+              "sales": 3296,
+              "netSales": 3296,
               "cost": 3620,
-              "grossProfit": -345.77,
+              "grossProfit": -324,
               "quantity": 16
             },
             {
               "key": "sport_rim",
-              "sales": 1565.59,
-              "netSales": 1565.59,
+              "sales": 1576,
+              "netSales": 1576,
               "cost": 1920,
-              "grossProfit": -354.41,
+              "grossProfit": -344,
               "quantity": 2
             },
             {
               "key": "foreman_item",
-              "sales": 360.6,
-              "netSales": 360.6,
-              "cost": 232,
-              "grossProfit": 128.6,
-              "quantity": 3
+              "sales": 431,
+              "netSales": 431,
+              "cost": 286.4,
+              "grossProfit": 144.6,
+              "quantity": 4
             },
             {
               "key": "other",
-              "sales": 814.58,
-              "netSales": 814.58,
+              "sales": 820,
+              "netSales": 820,
               "cost": 123.8,
-              "grossProfit": 690.78,
+              "grossProfit": 696.2,
               "quantity": 36
             }
           ],
@@ -38667,147 +38677,147 @@
               "itemCode": "SR17851ET40-GB-GRMLGHT57",
               "itemName": "SPORT RIM 17X8 5X113.1 ET40 GLOSS BLACK (GRAMLIGHT57)",
               "quantity": 1,
-              "sales": 981.47,
-              "netSales": 981.47,
+              "sales": 988,
+              "netSales": 988,
               "cost": 1170,
-              "grossProfit": -188.53
+              "grossProfit": -182
             },
             {
               "category": "sport_rim",
               "itemCode": "SR15741ET35-DHB-TE37",
               "itemName": "SPORT RIM 15X7 4X100 ET35 DARK HYPER BRONZE (TE37)",
               "quantity": 1,
-              "sales": 584.12,
-              "netSales": 584.12,
+              "sales": 588,
+              "netSales": 588,
               "cost": 750,
-              "grossProfit": -165.88
+              "grossProfit": -162
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 4,
-              "sales": 119.2,
-              "netSales": 119.2,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 119.2
+              "grossProfit": 120
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 16,
-              "sales": 158.96,
-              "netSales": 158.96,
+              "sales": 160,
+              "netSales": 160,
               "cost": 0,
-              "grossProfit": 158.96
+              "grossProfit": 160
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 1,
-              "sales": 24.83,
-              "netSales": 24.83,
+              "sales": 25,
+              "netSales": 25,
               "cost": 0,
-              "grossProfit": 24.83
+              "grossProfit": 25
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701-26",
               "itemName": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V JP (2026)",
               "quantity": 12,
-              "sales": 2360.31,
-              "netSales": 2360.31,
+              "sales": 2376,
+              "netSales": 2376,
               "cost": 2912,
-              "grossProfit": -551.69
+              "grossProfit": -536
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPDR215017RU06-26",
               "itemName": "DURUN 215/50/17 RU06 95W CN (2026)",
               "quantity": 4,
-              "sales": 913.92,
-              "netSales": 913.92,
+              "sales": 920,
+              "netSales": 920,
               "cost": 708,
-              "grossProfit": 205.92
+              "grossProfit": 212
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPPVIOS2252F",
               "itemName": "PLATINUM BRAKE PAD VIOS/ALZA 2252F",
               "quantity": 1,
-              "sales": 57.62,
-              "netSales": 57.62,
+              "sales": 58,
+              "netSales": 58,
               "cost": 52,
-              "grossProfit": 5.62
+              "grossProfit": 6
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPPM5168M",
+              "itemName": "PLATINUM BRAKE PAD HONDA CITY FRT 5168M/F",
+              "quantity": 1,
+              "sales": 68,
+              "netSales": 68,
+              "cost": 54.4,
+              "grossProfit": 13.6
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKDISCROTOR",
               "itemName": "DSR DISC ROTOR FRT ALZA",
               "quantity": 1,
-              "sales": 278.15,
-              "netSales": 278.15,
+              "sales": 280,
+              "netSales": 280,
               "cost": 180,
-              "grossProfit": 98.15
+              "grossProfit": 100
             },
             {
               "category": "other",
               "itemCode": "MNRWRY150RBW",
               "itemName": "RAYS RACING WHEEL NUTS 1.50 - RAINBOW",
               "quantity": 1,
-              "sales": 109.27,
-              "netSales": 109.27,
+              "sales": 110,
+              "netSales": 110,
               "cost": 40,
-              "grossProfit": 69.27
+              "grossProfit": 70
             },
             {
               "category": "other",
-              "itemCode": "MNRWRY150BLK",
-              "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
+              "itemCode": "MNRWRY150R",
+              "itemName": "RAYS RACING WHEEL NUTS 1.50 - RED",
               "quantity": 1,
-              "sales": 109.27,
-              "netSales": 109.27,
+              "sales": 110,
+              "netSales": 110,
               "cost": 40,
-              "grossProfit": 69.27
+              "grossProfit": 70
             },
             {
               "category": "other",
               "itemCode": "MRC7354",
               "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
-              "quantity": 1,
-              "sales": 99.34,
-              "netSales": 99.34,
-              "cost": 12,
-              "grossProfit": 87.34
+              "quantity": 2,
+              "sales": 200,
+              "netSales": 200,
+              "cost": 24,
+              "grossProfit": 176
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 12,
-              "sales": 119.2,
-              "netSales": 119.2,
+              "sales": 120,
+              "netSales": 120,
               "cost": 19.8,
-              "grossProfit": 99.4
-            },
-            {
-              "category": "other",
-              "itemCode": "MRC7356",
-              "itemName": "RINGCONE 7356(CH4) - SAGA BLM WIRA HONDA FIT CIVIC JAZZ PUTRA",
-              "quantity": 1,
-              "sales": 99.34,
-              "netSales": 99.34,
-              "cost": 12,
-              "grossProfit": 87.34
+              "grossProfit": 100.2
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:01:51.700Z"
+      "lastCollectedAt": "2026-12-29T05:14:41.133Z"
     }
   },
-  "updatedAt": "2026-12-29T05:01:51.700Z"
+  "updatedAt": "2026-12-29T05:14:41.133Z"
 }
