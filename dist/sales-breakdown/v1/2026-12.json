@@ -12993,15 +12993,15 @@
           ]
         },
         "2026-12-29": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 992,
-              "netSales": 992,
-              "cost": 944,
-              "grossProfit": 48,
-              "quantity": 8
+              "sales": 1872,
+              "netSales": 1872,
+              "cost": 1920,
+              "grossProfit": -48,
+              "quantity": 12
             },
             {
               "key": "sport_rim",
@@ -13021,11 +13021,11 @@
             },
             {
               "key": "other",
-              "sales": 140,
-              "netSales": 132.6,
-              "cost": 6.6,
-              "grossProfit": 126,
-              "quantity": 10
+              "sales": 250,
+              "netSales": 237.42,
+              "cost": 13.2,
+              "grossProfit": 224.22,
+              "quantity": 19
             }
           ],
           "items": [
@@ -13043,21 +13043,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
-              "sales": 60,
-              "netSales": 55.56,
+              "quantity": 3,
+              "sales": 90,
+              "netSales": 83.34,
               "cost": 0,
-              "grossProfit": 55.56
+              "grossProfit": 83.34
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 37.04,
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 74.08,
               "cost": 0,
-              "grossProfit": 37.04
+              "grossProfit": 74.08
             },
             {
               "category": "passenger_tire",
@@ -13068,6 +13068,16 @@
               "netSales": 792,
               "cost": 944,
               "grossProfit": -152
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT185515CC7-26",
+              "itemName": "CONTINENTAL 185/55/15 COMFORT CONTACT CC7 82V CN (2026)",
+              "quantity": 4,
+              "sales": 880,
+              "netSales": 880,
+              "cost": 976,
+              "grossProfit": -96
             },
             {
               "category": "foreman_item",
@@ -13093,11 +13103,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 13.2,
+              "grossProfit": 66.8
             },
             {
               "category": "foreman_item",
@@ -13113,7 +13123,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
+      "lastCollectedAt": "2026-12-29T02:25:10.143Z"
     },
     "SR": {
       "days": {
@@ -23470,11 +23480,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 35,
+              "netSales": 35,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 35,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -23507,6 +23517,16 @@
               "grossProfit": 20
             },
             {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 35,
+              "netSales": 35,
+              "cost": 0,
+              "grossProfit": 35
+            },
+            {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
@@ -23530,7 +23550,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
+      "lastCollectedAt": "2026-12-29T02:25:10.143Z"
     },
     "ST": {
       "days": {
@@ -31243,7 +31263,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
+      "lastCollectedAt": "2026-12-29T02:25:10.143Z"
     },
     "SK": {
       "days": {
@@ -36925,7 +36945,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
+      "lastCollectedAt": "2026-12-29T02:25:10.143Z"
     },
     "KM": {
       "days": {
@@ -38294,8 +38314,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
+      "lastCollectedAt": "2026-12-29T02:25:10.143Z"
     }
   },
-  "updatedAt": "2026-12-29T02:18:30.212Z"
+  "updatedAt": "2026-12-29T02:25:10.143Z"
 }
