@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-29T02:54:12.066Z",
+  "updatedAt": "2026-12-29T04:03:02.317Z",
   "stores": [
     {
       "code": "SI",
@@ -28,16 +28,16 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 222,
-      "quantity": 1904,
-      "stockValue": 371988.02
+      "sku": 223,
+      "quantity": 1893,
+      "stockValue": 370610.02
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 420,
-      "quantity": 721,
-      "stockValue": 435809.25999999995
+      "sku": 417,
+      "quantity": 718,
+      "stockValue": 432609.25999999995
     },
     {
       "key": "absorber",
@@ -50,8 +50,8 @@
       "key": "adj-absorber",
       "name": "Adj Absorber",
       "sku": 81,
-      "quantity": 156,
-      "stockValue": 118682.34999999999
+      "quantity": 155,
+      "stockValue": 117681.34999999999
     },
     {
       "key": "spring",
@@ -98,9 +98,9 @@
     {
       "key": "parts",
       "name": "Parts",
-      "sku": 683,
+      "sku": 684,
       "quantity": 3816.5,
-      "stockValue": 122748.24999999997
+      "stockValue": 122758.24999999997
     },
     {
       "key": "battery",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 9743,
-      "stockValue": 61149.189999999995
+      "quantity": 9721,
+      "stockValue": 61064.189999999995
     },
     {
       "key": "non-stock-item",
@@ -947,7 +947,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 215,
           "price": 218
         }
@@ -2571,6 +2571,25 @@
           "quantity": 4,
           "cost": 281,
           "price": 258
+        }
+      ]
+    },
+    {
+      "code": "TPMC224518PS5-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "MICHELIN 225/45/18 PILOT SPORT 5 95Y (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 539,
+          "price": 0
         }
       ]
     },
@@ -4772,18 +4791,9 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V (2026)",
+      "name": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 236,
-          "price": 0
-        },
         {
           "rowKey": "default#1",
           "store": "SR",
@@ -4817,7 +4827,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 2,
           "cost": 236,
           "price": 198
         }
@@ -4958,7 +4968,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 16,
           "cost": 104,
           "price": 108
         }
@@ -10761,25 +10771,6 @@
       ]
     },
     {
-      "code": "SR15741-PB-TE37",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7 4X100 ET35 PRO BRONZE -TE37",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 750,
-          "price": 588
-        }
-      ]
-    },
-    {
       "code": "SR15741-RG-GRAMLIGHT",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -12490,25 +12481,6 @@
       ]
     },
     {
-      "code": "SR1771-HB-RAYS",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 17X7.5 10H ET40 DARK HYPER BLACK -RAYS",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1280,
-          "price": 1000
-        }
-      ]
-    },
-    {
       "code": "SR177510ET40-HBDRK-RC26",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -12942,25 +12914,6 @@
           "quantity": 1,
           "cost": 1060,
           "price": 888
-        }
-      ]
-    },
-    {
-      "code": "SR17851ET40-GB-GRMLGHT57",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 17X8 5X113.1 ET40 GLOSS BLACK (GRAMLIGHT57)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1170,
-          "price": 988
         }
       ]
     },
@@ -14880,15 +14833,6 @@
       "name": "HYPER RACING ADJ ABSORBER H/BODY SHIFT HD CITY 08/13 F/R",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1001,
-          "price": 1088
-        },
         {
           "rowKey": "default#1",
           "store": "ST",
@@ -27576,7 +27520,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 4,
           "cost": 52,
           "price": 0
         }
@@ -35076,6 +35020,25 @@
           "quantity": 1,
           "cost": 55,
           "price": 200
+        }
+      ]
+    },
+    {
+      "code": "PTFCMWAXIANEW",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "AUTO FILTER GASKET ATIVA/AXIA NEW/CVT",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 62,
+          "price": 190
         }
       ]
     },
@@ -56575,7 +56538,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 40,
           "price": 150
         },
@@ -58279,7 +58242,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 17,
           "cost": 12,
           "price": 100
         },
@@ -59399,7 +59362,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 182,
+          "quantity": 178,
           "cost": 1.65,
           "price": 10
         },
@@ -59408,7 +59371,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 87,
+          "quantity": 75,
           "cost": 1.65,
           "price": 10
         },
@@ -59435,7 +59398,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 612,
+          "quantity": 608,
           "cost": 1.65,
           "price": 10
         }
