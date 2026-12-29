@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-29T05:11:51.018Z",
+  "updatedAt": "2026-12-29T06:17:32.987Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 223,
-      "quantity": 1937,
-      "stockValue": 378686.02
+      "sku": 227,
+      "quantity": 1997,
+      "stockValue": 389696.46
     },
     {
       "key": "sport-rim",
@@ -72,7 +72,7 @@
       "name": "Brake pad",
       "sku": 76,
       "quantity": 260,
-      "stockValue": 12844.349999999999
+      "stockValue": 12824.349999999999
     },
     {
       "key": "brake-pump",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2416,
-      "stockValue": 183525.62
+      "quantity": 2414,
+      "stockValue": 183238.62
     },
     {
       "key": "oil-filter",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 863,
-      "quantity": 2041,
-      "stockValue": 194971.75
+      "sku": 862,
+      "quantity": 2040,
+      "stockValue": 194720.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 9711,
-      "stockValue": 60998.99
+      "quantity": 9703,
+      "stockValue": 60968.89000000001
     },
     {
       "key": "non-stock-item",
@@ -253,6 +253,15 @@
       "name": "ATLANDER 185/55/16 XSPORT-76 83V TL TH (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 153,
+          "price": 170
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -444,6 +453,15 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 178,
+          "price": 190
+        },
+        {
+          "rowKey": "default#1",
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
@@ -480,6 +498,15 @@
       "name": "ATLANDER 205/50/16 XSPORT-86 BSW 87W (TH) (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 165,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -604,6 +631,25 @@
       ]
     },
     {
+      "code": "TPAT214517X86-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "ATLANDER 215/45/17 XSPORT-86 BSW 91W XL TH (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 190,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "TPAT214517XSPORT",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -676,6 +722,25 @@
           "quantity": 4,
           "cost": 196,
           "price": 188
+        }
+      ]
+    },
+    {
+      "code": "TPAT215517X86-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "ATLANDER 215/55/17 XSPORT-86 BSW 98W XL (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 208,
+          "price": 0
         }
       ]
     },
@@ -1323,7 +1388,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 7,
           "cost": 219,
           "price": 258
         },
@@ -1789,6 +1854,25 @@
           "quantity": 6,
           "cost": 440,
           "price": 428
+        }
+      ]
+    },
+    {
+      "code": "TPCT236018UX7-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "CONTI 235/60/18 ULTRACONTACT UX7 (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SK",
+          "company": "G Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 517.44,
+          "price": 590
         }
       ]
     },
@@ -2772,6 +2856,25 @@
       ]
     },
     {
+      "code": "TPTY176514CR1-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "TOYO 175/65/14 PXCR1 82H MY (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 138,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "TPTY185515CR1",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -2807,6 +2910,15 @@
       "name": "TOYO 185/55/15 82V PXCR1 82V (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 179,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -2861,9 +2973,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "TOYO 185/55/16 PXCR1 (2026)",
+      "name": "TOYO 185/55/16 PROXES CR1 89H MY (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 180,
+          "price": 210
+        },
         {
           "rowKey": "default#1",
           "store": "SK",
@@ -3006,6 +3127,15 @@
       "stockRows": [
         {
           "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 232,
+          "price": 255
+        },
+        {
+          "rowKey": "default#1",
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
@@ -3070,6 +3200,15 @@
       "name": "TOYO 195/55/15 PROXES CR1 85V MY (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 163,
+          "price": 158
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -17839,7 +17978,7 @@
           "company": "Gemok Tayar",
           "location": "",
           "quantity": 1,
-          "cost": 140,
+          "cost": 120,
           "price": 0
         }
       ]
@@ -20938,7 +21077,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 4,
           "cost": 167,
           "price": 0
         }
@@ -21415,7 +21554,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 120,
           "price": 220
         }
@@ -40394,25 +40533,6 @@
       ]
     },
     {
-      "code": "US2613980",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 15X7 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 251,
-          "price": 88
-        }
-      ]
-    },
-    {
       "code": "US2613988",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -57346,7 +57466,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 9,
           "cost": 20,
           "price": 100
         },
@@ -59342,7 +59462,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 697,
+          "quantity": 695,
           "cost": 0.65,
           "price": 7
         }
@@ -59361,7 +59481,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 170,
+          "quantity": 166,
           "cost": 1.65,
           "price": 10
         },
@@ -59784,7 +59904,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 33,
+          "quantity": 32,
           "cost": 2.2,
           "price": 0
         }
