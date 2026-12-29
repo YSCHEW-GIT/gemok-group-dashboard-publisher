@@ -12993,7 +12993,7 @@
           ]
         },
         "2026-12-29": {
-          "documents": 11,
+          "documents": 12,
           "categories": [
             {
               "key": "passenger_tire",
@@ -13005,11 +13005,11 @@
             },
             {
               "key": "sport_rim",
-              "sales": 1728,
-              "netSales": 1728,
-              "cost": 2180,
-              "grossProfit": -452,
-              "quantity": 6
+              "sales": 2316,
+              "netSales": 2316,
+              "cost": 2930,
+              "grossProfit": -614,
+              "quantity": 7
             },
             {
               "key": "foreman_item",
@@ -13021,11 +13021,11 @@
             },
             {
               "key": "other",
-              "sales": 528,
-              "netSales": 503.73,
-              "cost": 33,
-              "grossProfit": 470.73,
-              "quantity": 54
+              "sales": 1966,
+              "netSales": 1936.55,
+              "cost": 1918.8,
+              "grossProfit": 17.75,
+              "quantity": 87
             }
           ],
           "items": [
@@ -13080,24 +13080,34 @@
               "grossProfit": -162
             },
             {
+              "category": "sport_rim",
+              "itemCode": "SIMPBZ1541CE28",
+              "itemName": "SPORT RIM 15X7 4X100 ET35 PRO BRONZE CE28",
+              "quantity": 1,
+              "sales": 588,
+              "netSales": 588,
+              "cost": 750,
+              "grossProfit": -162
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 7,
-              "sales": 120,
-              "netSales": 111.12,
+              "quantity": 8,
+              "sales": 150,
+              "netSales": 138.9,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 138.9
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 24,
-              "sales": 120,
-              "netSales": 111.12,
+              "quantity": 28,
+              "sales": 160,
+              "netSales": 148.16,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 148.16
             },
             {
               "category": "other",
@@ -13241,13 +13251,33 @@
             },
             {
               "category": "other",
+              "itemCode": "MNRWRY150BLK",
+              "itemName": "RAYS RACING WHEEL NUTS 1.50 - BLACK",
+              "quantity": 20,
+              "sales": 150,
+              "netSales": 150,
+              "cost": 40,
+              "grossProfit": 110
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 20,
-              "sales": 200,
-              "netSales": 200,
-              "cost": 33,
-              "grossProfit": 167
+              "quantity": 24,
+              "sales": 240,
+              "netSales": 240,
+              "cost": 39.6,
+              "grossProfit": 200.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MNC019",
+              "itemName": "CAMBER NUT PERODUA/PROTON",
+              "quantity": 2,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 5.2,
+              "grossProfit": 84.8
             },
             {
               "category": "foreman_item",
@@ -13258,12 +13288,22 @@
               "netSales": 250,
               "cost": 234.61,
               "grossProfit": 15.39
+            },
+            {
+              "category": "other",
+              "itemCode": "PADHXMYVI17",
+              "itemName": "HYPERMAX ADJ ABSORBER MYVI 17/18 HILOW BODY SHIFT F/R",
+              "quantity": 2,
+              "sales": 1088,
+              "netSales": 1088,
+              "cost": 1834,
+              "grossProfit": -746
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:26:06.219Z"
+      "lastCollectedAt": "2026-12-29T05:31:48.705Z"
     },
     "SR": {
       "days": {
@@ -31603,7 +31643,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:26:06.219Z"
+      "lastCollectedAt": "2026-12-29T05:31:48.705Z"
     },
     "SK": {
       "days": {
@@ -37346,7 +37386,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:26:06.219Z"
+      "lastCollectedAt": "2026-12-29T05:31:48.705Z"
     },
     "KM": {
       "days": {
@@ -38856,8 +38896,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T05:26:06.219Z"
+      "lastCollectedAt": "2026-12-29T05:31:48.705Z"
     }
   },
-  "updatedAt": "2026-12-29T05:26:06.219Z"
+  "updatedAt": "2026-12-29T05:31:48.705Z"
 }
