@@ -13233,7 +13233,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T04:05:03.035Z"
+      "lastCollectedAt": "2026-12-29T04:10:44.679Z"
     },
     "SR": {
       "days": {
@@ -23570,15 +23570,15 @@
           ]
         },
         "2026-12-29": {
-          "documents": 5,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 306,
-              "netSales": 306,
-              "cost": 256,
-              "grossProfit": 50,
-              "quantity": 2
+              "sales": 746,
+              "netSales": 746,
+              "cost": 586,
+              "grossProfit": 160,
+              "quantity": 5
             },
             {
               "key": "sport_rim",
@@ -23598,14 +23598,24 @@
             },
             {
               "key": "other",
-              "sales": 1210,
-              "netSales": 1210,
+              "sales": 1280,
+              "netSales": 1280,
               "cost": 1051,
-              "grossProfit": 159,
-              "quantity": 9
+              "grossProfit": 229,
+              "quantity": 13
             }
           ],
           "items": [
+            {
+              "category": "passenger_tire",
+              "itemCode": "NSR205516",
+              "itemName": "USED TAYAR 205/55/16 911",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
             {
               "category": "other",
               "itemCode": "ALGNF",
@@ -23620,11 +23630,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 2,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 5,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 30
             },
             {
               "category": "foreman_item",
@@ -23648,6 +23658,16 @@
             },
             {
               "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
               "itemCode": "ADJCHM",
               "itemName": "ADJUST CAMBER",
               "quantity": 2,
@@ -23665,6 +23685,16 @@
               "netSales": 306,
               "cost": 256,
               "grossProfit": 50
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPAT205516XS86-26",
+              "itemName": "ATLANDER 205/55/16 XSPORT-86 BSW 91W (2026)",
+              "quantity": 2,
+              "sales": 400,
+              "netSales": 400,
+              "cost": 330,
+              "grossProfit": 70
             },
             {
               "category": "foreman_item",
@@ -23690,7 +23720,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T04:05:03.035Z"
+      "lastCollectedAt": "2026-12-29T04:10:44.679Z"
     },
     "ST": {
       "days": {
@@ -31443,7 +31473,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T04:05:03.035Z"
+      "lastCollectedAt": "2026-12-29T04:10:44.679Z"
     },
     "SK": {
       "days": {
@@ -37166,7 +37196,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T04:05:03.035Z"
+      "lastCollectedAt": "2026-12-29T04:10:44.679Z"
     },
     "KM": {
       "days": {
@@ -38616,8 +38646,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T04:05:03.035Z"
+      "lastCollectedAt": "2026-12-29T04:10:44.679Z"
     }
   },
-  "updatedAt": "2026-12-29T04:05:03.035Z"
+  "updatedAt": "2026-12-29T04:10:44.679Z"
 }
