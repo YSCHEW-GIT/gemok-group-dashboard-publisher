@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-29T01:45:25.161Z",
+  "updatedAt": "2026-12-29T02:54:12.066Z",
   "stores": [
     {
       "code": "SI",
@@ -28,9 +28,9 @@
     {
       "key": "passanger-tire",
       "name": "Passanger Tire",
-      "sku": 221,
-      "quantity": 1912,
-      "stockValue": 375055.30000000005
+      "sku": 222,
+      "quantity": 1904,
+      "stockValue": 371988.02
     },
     {
       "key": "sport-rim",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 96,
-      "quantity": 2421,
-      "stockValue": 183711.02
+      "quantity": 2416,
+      "stockValue": 183525.62
     },
     {
       "key": "oil-filter",
@@ -99,15 +99,15 @@
       "key": "parts",
       "name": "Parts",
       "sku": 683,
-      "quantity": 3820.5,
-      "stockValue": 122760.24999999997
+      "quantity": 3816.5,
+      "stockValue": 122748.24999999997
     },
     {
       "key": "battery",
       "name": "Battery",
       "sku": 50,
-      "quantity": 84,
-      "stockValue": 18135.530000000002
+      "quantity": 83,
+      "stockValue": 17900.920000000002
     },
     {
       "key": "flap",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 9753,
-      "stockValue": 61163.69
+      "quantity": 9743,
+      "stockValue": 61149.189999999995
     },
     {
       "key": "non-stock-item",
@@ -1107,7 +1107,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 19,
+          "quantity": 15,
           "cost": 244,
           "price": 220
         },
@@ -2427,7 +2427,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 4,
           "cost": 128,
           "price": 128
         },
@@ -2490,6 +2490,25 @@
       ]
     },
     {
+      "code": "TPLS195515RK007",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "LANDSAIL 195/55/15 REX-KING RK007 85V TH (2026)",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 12,
+          "cost": 161,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "TPLS195515RK007-26",
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
@@ -2502,7 +2521,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 76,
+          "quantity": 56,
           "cost": 160,
           "price": 180
         }
@@ -2521,7 +2540,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 31,
+          "quantity": 23,
           "cost": 135,
           "price": 0
         }
@@ -2571,25 +2590,6 @@
           "quantity": 4,
           "cost": 561,
           "price": 528
-        }
-      ]
-    },
-    {
-      "code": "TPPX267016HT2-26",
-      "groupKey": "passanger-tire",
-      "groupName": "Passanger Tire",
-      "brand": "",
-      "name": "PRINX 265/70/16 HICOUNTRY HT2 112T (2026)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SK",
-          "company": "G Tayar",
-          "location": "",
-          "quantity": 2,
-          "cost": 311.64,
-          "price": 0
         }
       ]
     },
@@ -4780,7 +4780,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 1,
           "cost": 236,
           "price": 0
         },
@@ -4942,6 +4942,25 @@
           "quantity": 6,
           "cost": 300,
           "price": 310
+        }
+      ]
+    },
+    {
+      "code": "TPZT165514VR-26",
+      "groupKey": "passanger-tire",
+      "groupName": "Passanger Tire",
+      "brand": "",
+      "name": "ZETA 165/55/14 VERDANT 72H TL TH (2026)",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 20,
+          "cost": 104,
+          "price": 108
         }
       ]
     },
@@ -20753,7 +20772,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 82,
+          "quantity": 81,
           "cost": 99,
           "price": 0
         },
@@ -21668,7 +21687,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 11,
           "cost": 21.6,
           "price": 0
         },
@@ -22771,6 +22790,25 @@
           "location": "",
           "quantity": 2,
           "cost": 25,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "BZ420LV",
+      "groupKey": "parts",
+      "groupName": "Parts",
+      "brand": "",
+      "name": "OXYGEN SENSOR",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 125,
           "price": 0
         }
       ]
@@ -23989,7 +24027,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 13,
           "cost": 18,
           "price": 0
         },
@@ -24630,7 +24668,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 13,
+          "quantity": 12,
           "cost": 5.5,
           "price": 0
         },
@@ -28943,7 +28981,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 45,
           "price": 140
         }
@@ -33107,7 +33145,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 6.5,
           "price": 25
         }
@@ -35042,25 +35080,6 @@
       ]
     },
     {
-      "code": "PTFCMWAXIANEW",
-      "groupKey": "parts",
-      "groupName": "Parts",
-      "brand": "",
-      "name": "AUTO FILTER GASKET ATIVA/AXIA NEW/CVT",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 62,
-          "price": 190
-        }
-      ]
-    },
-    {
       "code": "PTFCMWGMYV",
       "groupKey": "parts",
       "groupName": "Parts",
@@ -36702,7 +36721,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 234.61,
           "price": 0
         }
@@ -59343,7 +59362,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 154,
+          "quantity": 152,
           "cost": 0.65,
           "price": 10
         },
@@ -59389,7 +59408,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 95,
+          "quantity": 87,
           "cost": 1.65,
           "price": 10
         },
