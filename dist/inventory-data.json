@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-29T04:03:02.317Z",
+  "updatedAt": "2026-12-29T05:11:51.018Z",
   "stores": [
     {
       "code": "SI",
@@ -29,22 +29,22 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 223,
-      "quantity": 1893,
-      "stockValue": 370610.02
+      "quantity": 1937,
+      "stockValue": 378686.02
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 417,
-      "quantity": 718,
-      "stockValue": 432609.25999999995
+      "sku": 416,
+      "quantity": 717,
+      "stockValue": 431859.25999999995
     },
     {
       "key": "absorber",
       "name": "Absorber",
-      "sku": 78,
-      "quantity": 123.5,
-      "stockValue": 23807.6
+      "sku": 79,
+      "quantity": 126.5,
+      "stockValue": 24437.6
     },
     {
       "key": "adj-absorber",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 684,
-      "quantity": 3816.5,
-      "stockValue": 122758.24999999997
+      "quantity": 3814.5,
+      "stockValue": 122651.84999999998
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 864,
-      "quantity": 2045,
-      "stockValue": 195121.75
+      "sku": 863,
+      "quantity": 2041,
+      "stockValue": 194971.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 9721,
-      "stockValue": 61064.189999999995
+      "quantity": 9711,
+      "stockValue": 60998.99
     },
     {
       "key": "non-stock-item",
@@ -559,7 +559,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 5,
           "cost": 165,
           "price": 200
         }
@@ -2107,7 +2107,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 16,
           "cost": 162,
           "price": 0
         },
@@ -2173,7 +2173,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 12,
           "cost": 161,
           "price": 0
         },
@@ -2513,9 +2513,18 @@
       "groupKey": "passanger-tire",
       "groupName": "Passanger Tire",
       "brand": "",
-      "name": "LANDSAIL 195/55/15 REX-KING RK007 85V TH (2026)",
+      "name": "LANDSAIL 195/55/15 REX-KING RK007 TH (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 161,
+          "price": 180
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -2535,6 +2544,15 @@
       "name": "LANDSAIL 195/55/15 RS009 85V TH (2026)",
       "spec": "0",
       "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 8,
+          "cost": 136,
+          "price": 0
+        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -4436,7 +4454,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 12,
           "cost": 86,
           "price": 88
         }
@@ -4827,8 +4845,8 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 2,
-          "cost": 236,
+          "quantity": 14,
+          "cost": 246,
           "price": 198
         }
       ]
@@ -10942,25 +10960,6 @@
       ]
     },
     {
-      "code": "SR15741ET35-DHB-TE37",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7 4X100 ET35 DARK HYPER BRONZE (TE37)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 750,
-          "price": 588
-        }
-      ]
-    },
-    {
       "code": "SR15741ET35-GB-TC105X",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -14048,6 +14047,25 @@
       ]
     },
     {
+      "code": "PABSVKAXIARR",
+      "groupKey": "absorber",
+      "groupName": "Absorber",
+      "brand": "",
+      "name": "VERKE ABSORBER P/AXIA VRM 14 RR 341M065 VR01 8013",
+      "spec": "83",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 190,
+          "price": 280
+        }
+      ]
+    },
+    {
       "code": "PABSVKBLMFRT",
       "groupKey": "absorber",
       "groupName": "Absorber",
@@ -14364,7 +14382,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 1,
+          "quantity": 2,
           "cost": 250,
           "price": 500
         }
@@ -30377,7 +30395,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 54.4,
           "price": 68
         },
@@ -30462,7 +30480,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 4,
           "cost": 52,
           "price": 68
         },
@@ -47252,25 +47270,6 @@
       ]
     },
     {
-      "code": "US2618040",
-      "groupKey": "used-sport-rim",
-      "groupName": "Used Sport Rim",
-      "brand": "",
-      "name": "USED SPORT RIM 14X4 4X100",
-      "spec": "",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SI",
-          "company": "Chew Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 37.5,
-          "price": 0
-        }
-      ]
-    },
-    {
       "code": "US2618044",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -56501,7 +56500,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 4,
           "cost": 40,
           "price": 150
         },
@@ -58242,7 +58241,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 17,
+          "quantity": 16,
           "cost": 12,
           "price": 100
         },
@@ -59362,7 +59361,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 178,
+          "quantity": 170,
           "cost": 1.65,
           "price": 10
         },
