@@ -12993,7 +12993,7 @@
           ]
         },
         "2026-12-29": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -13013,11 +13013,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 220,
-              "netSales": 220,
-              "cost": 45,
-              "grossProfit": 175,
-              "quantity": 3
+              "sales": 470,
+              "netSales": 470,
+              "cost": 279.61,
+              "grossProfit": 190.39,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -13098,12 +13098,22 @@
               "netSales": 40,
               "cost": 6.6,
               "grossProfit": 33.4
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "BAMHLMF60B24LS",
+              "itemName": "AMARON FLO-HILIFE 60B24LS (NS60LS)",
+              "quantity": 1,
+              "sales": 250,
+              "netSales": 250,
+              "cost": 234.61,
+              "grossProfit": 15.39
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:11:48.487Z"
+      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
     },
     "SR": {
       "days": {
@@ -23520,7 +23530,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:11:48.487Z"
+      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
     },
     "ST": {
       "days": {
@@ -31183,7 +31193,7 @@
           ]
         },
         "2026-12-29": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -31211,18 +31221,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 30,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:11:48.487Z"
+      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
     },
     "SK": {
       "days": {
@@ -36904,7 +36925,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:11:48.487Z"
+      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
     },
     "KM": {
       "days": {
@@ -38273,8 +38294,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-29T02:11:48.487Z"
+      "lastCollectedAt": "2026-12-29T02:18:30.212Z"
     }
   },
-  "updatedAt": "2026-12-29T02:11:48.487Z"
+  "updatedAt": "2026-12-29T02:18:30.212Z"
 }
