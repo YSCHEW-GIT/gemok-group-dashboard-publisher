@@ -13781,7 +13781,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
+      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
     },
     "SR": {
       "days": {
@@ -24497,15 +24497,15 @@
           ]
         },
         "2026-12-30": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 176,
+              "netSales": 176,
+              "cost": 172,
+              "grossProfit": 4,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -24525,11 +24525,11 @@
             },
             {
               "key": "other",
-              "sales": 40,
-              "netSales": 40,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 40,
-              "quantity": 2
+              "grossProfit": 60,
+              "quantity": 4
             }
           ],
           "items": [
@@ -24552,6 +24552,26 @@
               "netSales": 30,
               "cost": 0,
               "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR195515R330-26",
+              "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
+              "quantity": 2,
+              "sales": 176,
+              "netSales": 176,
+              "cost": 172,
+              "grossProfit": 4
             },
             {
               "category": "foreman_item",
@@ -24617,7 +24637,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
+      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
     },
     "ST": {
       "days": {
@@ -32558,7 +32578,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
+      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
     },
     "SK": {
       "days": {
@@ -38399,7 +38419,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
+      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
     },
     "KM": {
       "days": {
@@ -40128,8 +40148,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
+      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
     }
   },
-  "updatedAt": "2026-12-30T03:06:12.349Z"
+  "updatedAt": "2026-12-30T03:13:22.772Z"
 }
