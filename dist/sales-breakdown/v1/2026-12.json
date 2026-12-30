@@ -13781,7 +13781,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
+      "lastCollectedAt": "2026-12-30T03:20:32.473Z"
     },
     "SR": {
       "days": {
@@ -24637,7 +24637,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
+      "lastCollectedAt": "2026-12-30T03:20:32.473Z"
     },
     "ST": {
       "days": {
@@ -32578,7 +32578,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
+      "lastCollectedAt": "2026-12-30T03:20:32.473Z"
     },
     "SK": {
       "days": {
@@ -38419,7 +38419,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
+      "lastCollectedAt": "2026-12-30T03:20:32.473Z"
     },
     "KM": {
       "days": {
@@ -40072,18 +40072,18 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 85.23,
+              "netSales": 85.23,
+              "cost": 198,
+              "grossProfit": -112.77,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
-              "sales": 88,
-              "netSales": 88,
+              "sales": 37.88,
+              "netSales": 37.88,
               "cost": 301,
-              "grossProfit": -213,
+              "grossProfit": -263.12,
               "quantity": 1
             },
             {
@@ -40096,11 +40096,11 @@
             },
             {
               "key": "other",
-              "sales": 110,
-              "netSales": 110,
-              "cost": 6.6,
-              "grossProfit": 103.4,
-              "quantity": 9
+              "sales": 74.89,
+              "netSales": 74.89,
+              "cost": 7.9,
+              "grossProfit": 66.99,
+              "quantity": 14
             }
           ],
           "items": [
@@ -40109,47 +40109,67 @@
               "itemCode": "US259936",
               "itemName": "USED SPORT RIM 15X6.5 4X100",
               "quantity": 1,
-              "sales": 88,
-              "netSales": 88,
+              "sales": 37.88,
+              "netSales": 37.88,
               "cost": 301,
-              "grossProfit": -213
+              "grossProfit": -263.12
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 25.82,
+              "netSales": 25.82,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 25.82
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 6,
+              "sales": 25.83,
+              "netSales": 25.83,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 25.83
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR196015R330-26",
+              "itemName": "WINRUN 195/60/15 R330 88V TL CN (2026)",
+              "quantity": 2,
+              "sales": 85.23,
+              "netSales": 85.23,
+              "cost": 198,
+              "grossProfit": -112.77
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 17.22,
+              "netSales": 17.22,
               "cost": 6.6,
-              "grossProfit": 33.4
+              "grossProfit": 10.62
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLRUB",
+              "itemName": "Tubeless Valve-Rubber",
+              "quantity": 2,
+              "sales": 6.02,
+              "netSales": 6.02,
+              "cost": 1.3,
+              "grossProfit": 4.72
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T03:13:22.772Z"
+      "lastCollectedAt": "2026-12-30T03:20:32.473Z"
     }
   },
-  "updatedAt": "2026-12-30T03:13:22.772Z"
+  "updatedAt": "2026-12-30T03:20:32.473Z"
 }
