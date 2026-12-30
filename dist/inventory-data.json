@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-30T09:47:38.309Z",
+  "updatedAt": "2026-12-30T10:57:05.323Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 224,
-      "quantity": 1917,
-      "stockValue": 376921.02
+      "quantity": 1913,
+      "stockValue": 376161.02
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 409,
-      "quantity": 702,
-      "stockValue": 421794.25999999995
+      "sku": 408,
+      "quantity": 701,
+      "stockValue": 420674.25999999995
     },
     {
       "key": "absorber",
@@ -56,9 +56,9 @@
     {
       "key": "spring",
       "name": "Spring",
-      "sku": 58,
-      "quantity": 214,
-      "stockValue": 41093.94
+      "sku": 60,
+      "quantity": 217,
+      "stockValue": 41697.94
     },
     {
       "key": "brake-caliper",
@@ -133,23 +133,23 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 879,
-      "quantity": 2056,
-      "stockValue": 198068.75
+      "sku": 880,
+      "quantity": 2057,
+      "stockValue": 198368.75
     },
     {
       "key": "used-tayar",
       "name": "Used Tayar",
-      "sku": 2,
-      "quantity": 3,
-      "stockValue": 2
+      "sku": 3,
+      "quantity": 5,
+      "stockValue": 52
     },
     {
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 11096,
-      "stockValue": 63814.04
+      "quantity": 11093,
+      "stockValue": 63747.04
     },
     {
       "key": "non-stock-item",
@@ -498,7 +498,7 @@
           "location": "",
           "quantity": 4,
           "cost": 165,
-          "price": 0
+          "price": 195
         },
         {
           "rowKey": "default#1",
@@ -638,7 +638,7 @@
           "location": "",
           "quantity": 4,
           "cost": 190,
-          "price": 0
+          "price": 205
         }
       ]
     },
@@ -658,15 +658,6 @@
           "quantity": 4,
           "cost": 190,
           "price": 0
-        },
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 190,
-          "price": 200
         }
       ]
     },
@@ -742,7 +733,7 @@
           "location": "",
           "quantity": 4,
           "cost": 208,
-          "price": 0
+          "price": 235
         }
       ]
     },
@@ -2590,7 +2581,7 @@
           "location": "",
           "quantity": 8,
           "cost": 136,
-          "price": 0
+          "price": 155
         },
         {
           "rowKey": "default#1",
@@ -12462,25 +12453,6 @@
       ]
     },
     {
-      "code": "SR177541ET38-HB-TC105X",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 17X7.5 4X100 ET38 HYPER BLACK 73.1 F/F CWR020 (TC105X)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1120,
-          "price": 788
-        }
-      ]
-    },
-    {
       "code": "SR177541ET40-HBML-RGD2",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -17590,11 +17562,49 @@
       ]
     },
     {
+      "code": "SSHRMYVI18",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HYPER RACING SPORT SPRING MYVI 18",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 179,
+          "price": 240
+        }
+      ]
+    },
+    {
       "code": "SSHRVIOS08",
       "groupKey": "spring",
       "groupName": "Spring",
       "brand": "",
       "name": "HR SPORT SPRING VIOS 08",
+      "spec": "0",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 246,
+          "price": 350
+        }
+      ]
+    },
+    {
+      "code": "SSHRVIOS13",
+      "groupKey": "spring",
+      "groupName": "Spring",
+      "brand": "",
+      "name": "HR SPORT SPRING VIOS 13",
       "spec": "0",
       "stockRows": [
         {
@@ -20502,7 +20512,7 @@
           "location": "",
           "quantity": 12,
           "cost": 79.75,
-          "price": 0
+          "price": 160
         }
       ]
     },
@@ -21062,7 +21072,7 @@
           "location": "",
           "quantity": 58,
           "cost": 21,
-          "price": 0
+          "price": 45
         }
       ]
     },
@@ -21081,7 +21091,7 @@
           "location": "",
           "quantity": 4,
           "cost": 75,
-          "price": 0
+          "price": 120
         }
       ]
     },
@@ -47898,6 +47908,25 @@
       ]
     },
     {
+      "code": "US2618230",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM16X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 300,
+          "price": 300
+        }
+      ]
+    },
+    {
       "code": "US2618232",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -54510,6 +54539,25 @@
       ]
     },
     {
+      "code": "UT2618230",
+      "groupKey": "used-tayar",
+      "groupName": "Used Tayar",
+      "brand": "",
+      "name": "USED TAYAR 195/60/16",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 2,
+          "cost": 25,
+          "price": 25
+        }
+      ]
+    },
+    {
       "code": "FOC5IN1",
       "groupKey": "miscellaneous",
       "groupName": "Miscellaneous",
@@ -57172,7 +57220,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 36,
+          "quantity": 35,
           "cost": 40,
           "price": 100
         }
@@ -58696,7 +58744,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 12,
           "price": 100
         },
@@ -59853,7 +59901,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 35,
+          "quantity": 34,
           "cost": 15,
           "price": 50
         },
