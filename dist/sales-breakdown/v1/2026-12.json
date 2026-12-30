@@ -13781,7 +13781,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:47:51.596Z"
+      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
     },
     "SR": {
       "days": {
@@ -24587,7 +24587,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:47:51.596Z"
+      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
     },
     "ST": {
       "days": {
@@ -32528,7 +32528,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:47:51.596Z"
+      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
     },
     "SK": {
       "days": {
@@ -38369,7 +38369,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:47:51.596Z"
+      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
     },
     "KM": {
       "days": {
@@ -40018,7 +40018,7 @@
           ]
         },
         "2026-12-30": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -40030,11 +40030,11 @@
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 88,
+              "netSales": 88,
+              "cost": 301,
+              "grossProfit": -213,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -40046,19 +40046,60 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 110,
+              "netSales": 110,
+              "cost": 6.6,
+              "grossProfit": 103.4,
+              "quantity": 9
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "US259936",
+              "itemName": "USED SPORT RIM 15X6.5 4X100",
+              "quantity": 1,
+              "sales": 88,
+              "netSales": 88,
+              "cost": 301,
+              "grossProfit": -213
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:47:51.596Z"
+      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
     }
   },
-  "updatedAt": "2026-12-30T02:47:51.596Z"
+  "updatedAt": "2026-12-30T02:59:03.088Z"
 }
