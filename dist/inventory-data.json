@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-30T02:54:58.872Z",
+  "updatedAt": "2026-12-30T04:04:13.849Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 224,
-      "quantity": 1927,
-      "stockValue": 378387.02
+      "quantity": 1920,
+      "stockValue": 377733.02
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 412,
-      "quantity": 705,
-      "stockValue": 424434.25999999995
+      "sku": 411,
+      "quantity": 704,
+      "stockValue": 423664.25999999995
     },
     {
       "key": "absorber",
@@ -85,15 +85,15 @@
       "key": "oil",
       "name": "Oil",
       "sku": 99,
-      "quantity": 2473,
-      "stockValue": 184827.02
+      "quantity": 2471,
+      "stockValue": 184565.02
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 16,
-      "quantity": 229,
-      "stockValue": 2126
+      "quantity": 228,
+      "stockValue": 2118.5
     },
     {
       "key": "parts",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 872,
-      "quantity": 2050,
-      "stockValue": 196768.75
+      "sku": 876,
+      "quantity": 2054,
+      "stockValue": 197668.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 11073,
-      "stockValue": 63717.09
+      "quantity": 11065,
+      "stockValue": 63707.89
     },
     {
       "key": "non-stock-item",
@@ -4520,7 +4520,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 15,
+          "quantity": 14,
           "cost": 86,
           "price": 88
         },
@@ -4640,7 +4640,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 86,
           "price": 88
         }
@@ -4659,7 +4659,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 4,
           "cost": 99,
           "price": 198
         }
@@ -10833,25 +10833,6 @@
       "groupName": "Sport Rim",
       "brand": "",
       "name": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONRZE (CE28)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 770,
-          "price": 588
-        }
-      ]
-    },
-    {
-      "code": "SR15741ET28-DHB-TE37",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONZE (TE37)",
       "spec": "0",
       "stockRows": [
         {
@@ -19786,7 +19767,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 144,
           "price": 230
         },
@@ -20632,7 +20613,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 36,
+          "quantity": 35,
           "cost": 118,
           "price": 240
         },
@@ -22372,7 +22353,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 7.5,
           "price": 30
         },
@@ -38315,6 +38296,63 @@
       ]
     },
     {
+      "code": "US261011",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 16X7 5X114",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 300,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US261014",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US261015",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US261021",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -38383,6 +38421,25 @@
           "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US261027",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
           "location": "",
           "quantity": 1,
           "cost": 200,
@@ -59658,7 +59715,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 198,
+          "quantity": 194,
           "cost": 0.65,
           "price": 7
         },
@@ -59713,7 +59770,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 144,
+          "quantity": 140,
           "cost": 1.65,
           "price": 10
         },
