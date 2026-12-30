@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-30T08:38:55.568Z",
+  "updatedAt": "2026-12-30T09:47:38.309Z",
   "stores": [
     {
       "code": "SI",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 76,
-      "quantity": 259,
-      "stockValue": 12792.349999999999
+      "quantity": 258,
+      "stockValue": 12760.349999999999
     },
     {
       "key": "brake-pump",
@@ -85,15 +85,15 @@
       "key": "oil",
       "name": "Oil",
       "sku": 99,
-      "quantity": 2466,
-      "stockValue": 184272.36
+      "quantity": 2465,
+      "stockValue": 184192.36
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 16,
-      "quantity": 227,
-      "stockValue": 2110
+      "quantity": 226,
+      "stockValue": 2101.5
     },
     {
       "key": "parts",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 878,
-      "quantity": 2055,
-      "stockValue": 197868.75
+      "sku": 879,
+      "quantity": 2056,
+      "stockValue": 198068.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 11100,
-      "stockValue": 63820.64
+      "quantity": 11096,
+      "stockValue": 63814.04
     },
     {
       "key": "non-stock-item",
@@ -17905,7 +17905,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 6,
           "cost": 32,
           "price": 68
         },
@@ -20704,7 +20704,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 2,
+          "quantity": 1,
           "cost": 80,
           "price": 150
         }
@@ -22136,7 +22136,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 8.5,
           "price": 25
         },
@@ -38516,6 +38516,25 @@
           "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US261032",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
           "location": "",
           "quantity": 1,
           "cost": 200,
@@ -59779,7 +59798,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 132,
+          "quantity": 128,
           "cost": 1.65,
           "price": 10
         },
