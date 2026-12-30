@@ -13781,7 +13781,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T05:53:03.992Z"
+      "lastCollectedAt": "2026-12-30T06:00:12.240Z"
     },
     "SR": {
       "days": {
@@ -24717,7 +24717,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T05:53:03.992Z"
+      "lastCollectedAt": "2026-12-30T06:00:12.240Z"
     },
     "ST": {
       "days": {
@@ -32658,7 +32658,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T05:53:03.992Z"
+      "lastCollectedAt": "2026-12-30T06:00:12.240Z"
     },
     "SK": {
       "days": {
@@ -38499,7 +38499,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T05:53:03.992Z"
+      "lastCollectedAt": "2026-12-30T06:00:12.240Z"
     },
     "KM": {
       "days": {
@@ -40148,7 +40148,7 @@
           ]
         },
         "2026-12-30": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
@@ -40176,11 +40176,11 @@
             },
             {
               "key": "other",
-              "sales": 198,
-              "netSales": 198,
+              "sales": 208,
+              "netSales": 208,
               "cost": 57.8,
-              "grossProfit": 140.2,
-              "quantity": 29
+              "grossProfit": 150.2,
+              "quantity": 30
             }
           ],
           "items": [
@@ -40245,6 +40245,16 @@
               "grossProfit": 0
             },
             {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 10,
+              "cost": 0,
+              "grossProfit": 10
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPWR196015R330-26",
               "itemName": "WINRUN 195/60/15 R330 88V TL CN (2026)",
@@ -40288,8 +40298,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T05:53:03.992Z"
+      "lastCollectedAt": "2026-12-30T06:00:12.240Z"
     }
   },
-  "updatedAt": "2026-12-30T05:53:03.992Z"
+  "updatedAt": "2026-12-30T06:00:12.240Z"
 }
