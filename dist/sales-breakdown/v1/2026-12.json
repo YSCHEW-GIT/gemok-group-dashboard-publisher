@@ -13781,7 +13781,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T10:12:58.378Z"
+      "lastCollectedAt": "2026-12-30T10:20:12.288Z"
     },
     "SR": {
       "days": {
@@ -24497,23 +24497,23 @@
           ]
         },
         "2026-12-30": {
-          "documents": 20,
+          "documents": 21,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2216,
-              "netSales": 2216,
-              "cost": 2038,
-              "grossProfit": 178,
-              "quantity": 11
+              "sales": 3016,
+              "netSales": 3016,
+              "cost": 2798,
+              "grossProfit": 218,
+              "quantity": 15
             },
             {
               "key": "sport_rim",
-              "sales": 850,
-              "netSales": 850,
-              "cost": 869,
-              "grossProfit": -19,
-              "quantity": 0
+              "sales": 2130,
+              "netSales": 2130,
+              "cost": 1989,
+              "grossProfit": 141,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -24525,11 +24525,11 @@
             },
             {
               "key": "other",
-              "sales": 348,
-              "netSales": 348,
-              "cost": 46.6,
-              "grossProfit": 301.4,
-              "quantity": 37
+              "sales": 638,
+              "netSales": 638,
+              "cost": 113.6,
+              "grossProfit": 524.4,
+              "quantity": 45
             }
           ],
           "items": [
@@ -24554,6 +24554,16 @@
               "grossProfit": 80
             },
             {
+              "category": "sport_rim",
+              "itemCode": "SR177541ET38-HB-TC105X",
+              "itemName": "SPORT RIM 17X7.5 4X100 ET38 HYPER BLACK 73.1 F/F CWR020 (TC105X)",
+              "quantity": 1,
+              "sales": 1280,
+              "netSales": 1280,
+              "cost": 1120,
+              "grossProfit": 160
+            },
+            {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
@@ -24567,21 +24577,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 8,
-              "sales": 150,
-              "netSales": 150,
+              "quantity": 9,
+              "sales": 180,
+              "netSales": 180,
               "cost": 0,
-              "grossProfit": 150
+              "grossProfit": 180
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 21,
-              "sales": 70,
-              "netSales": 70,
+              "quantity": 25,
+              "sales": 110,
+              "netSales": 110,
               "cost": 0,
-              "grossProfit": 70
+              "grossProfit": 110
             },
             {
               "category": "foreman_item",
@@ -24642,6 +24652,16 @@
               "netSales": 1030,
               "cost": 832,
               "grossProfit": 198
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPAT214517XSPORT",
+              "itemName": "ATLANDER 215/45/17 91W XSPORT-86 BSW (2026)",
+              "quantity": 4,
+              "sales": 800,
+              "netSales": 800,
+              "cost": 760,
+              "grossProfit": 40
             },
             {
               "category": "foreman_item",
@@ -24785,6 +24805,16 @@
             },
             {
               "category": "other",
+              "itemCode": "MNRYSN15S",
+              "itemName": "RAYS RACING STEEL N 103G NUT 1.50 20' SHORT",
+              "quantity": 1,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 40,
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 4,
@@ -24797,11 +24827,21 @@
               "category": "other",
               "itemCode": "MVLSTLC",
               "itemName": "COLOR STEEL VALVE",
+              "quantity": 2,
+              "sales": 78,
+              "netSales": 78,
+              "cost": 30,
+              "grossProfit": 48
+            },
+            {
+              "category": "other",
+              "itemCode": "MRC7354",
+              "itemName": "RINGCONE 7354 (CH2) - ALTIS VIOS MYVI VIVA ALZA KELISA WISH",
               "quantity": 1,
-              "sales": 38,
-              "netSales": 38,
-              "cost": 15,
-              "grossProfit": 23
+              "sales": 80,
+              "netSales": 80,
+              "cost": 12,
+              "grossProfit": 68
             },
             {
               "category": "foreman_item",
@@ -24827,7 +24867,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T10:12:58.378Z"
+      "lastCollectedAt": "2026-12-30T10:20:12.288Z"
     },
     "ST": {
       "days": {
@@ -32768,7 +32808,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T10:12:58.378Z"
+      "lastCollectedAt": "2026-12-30T10:20:12.288Z"
     },
     "SK": {
       "days": {
@@ -38609,7 +38649,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T10:12:58.378Z"
+      "lastCollectedAt": "2026-12-30T10:20:12.288Z"
     },
     "KM": {
       "days": {
@@ -40468,8 +40508,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T10:12:58.378Z"
+      "lastCollectedAt": "2026-12-30T10:20:12.288Z"
     }
   },
-  "updatedAt": "2026-12-30T10:12:58.378Z"
+  "updatedAt": "2026-12-30T10:20:12.288Z"
 }
