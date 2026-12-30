@@ -13781,7 +13781,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T06:24:40.985Z"
+      "lastCollectedAt": "2026-12-30T06:31:51.882Z"
     },
     "SR": {
       "days": {
@@ -24497,15 +24497,15 @@
           ]
         },
         "2026-12-30": {
-          "documents": 12,
+          "documents": 14,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 284,
-              "netSales": 284,
-              "cost": 258,
-              "grossProfit": 26,
-              "quantity": 3
+              "sales": 1116,
+              "netSales": 1116,
+              "cost": 1206,
+              "grossProfit": -90,
+              "quantity": 7
             },
             {
               "key": "sport_rim",
@@ -24525,11 +24525,11 @@
             },
             {
               "key": "other",
-              "sales": 320,
-              "netSales": 320,
-              "cost": 31.6,
-              "grossProfit": 288.4,
-              "quantity": 24
+              "sales": 458,
+              "netSales": 458,
+              "cost": 46.6,
+              "grossProfit": 411.4,
+              "quantity": 31
             }
           ],
           "items": [
@@ -24567,21 +24567,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 6,
+              "sales": 180,
+              "netSales": 180,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 180
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 13,
-              "sales": 110,
-              "netSales": 110,
+              "quantity": 17,
+              "sales": 150,
+              "netSales": 150,
               "cost": 0,
-              "grossProfit": 110
+              "grossProfit": 150
             },
             {
               "category": "foreman_item",
@@ -24602,6 +24602,16 @@
               "netSales": 30,
               "cost": 25,
               "grossProfit": 5
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195515V701",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
+              "quantity": 4,
+              "sales": 832,
+              "netSales": 832,
+              "cost": 948,
+              "grossProfit": -116
             },
             {
               "category": "passenger_tire",
@@ -24712,12 +24722,22 @@
               "netSales": 40,
               "cost": 6.6,
               "grossProfit": 33.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTLC",
+              "itemName": "COLOR STEEL VALVE",
+              "quantity": 1,
+              "sales": 38,
+              "netSales": 38,
+              "cost": 15,
+              "grossProfit": 23
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T06:24:40.985Z"
+      "lastCollectedAt": "2026-12-30T06:31:51.882Z"
     },
     "ST": {
       "days": {
@@ -32658,7 +32678,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T06:24:40.985Z"
+      "lastCollectedAt": "2026-12-30T06:31:51.882Z"
     },
     "SK": {
       "days": {
@@ -38499,7 +38519,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T06:24:40.985Z"
+      "lastCollectedAt": "2026-12-30T06:31:51.882Z"
     },
     "KM": {
       "days": {
@@ -40298,8 +40318,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T06:24:40.985Z"
+      "lastCollectedAt": "2026-12-30T06:31:51.882Z"
     }
   },
-  "updatedAt": "2026-12-30T06:24:40.985Z"
+  "updatedAt": "2026-12-30T06:31:51.882Z"
 }
