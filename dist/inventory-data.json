@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-30T04:04:13.849Z",
+  "updatedAt": "2026-12-30T05:13:38.495Z",
   "stores": [
     {
       "code": "SI",
@@ -35,9 +35,9 @@
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 411,
-      "quantity": 704,
-      "stockValue": 423664.25999999995
+      "sku": 410,
+      "quantity": 703,
+      "stockValue": 422544.25999999995
     },
     {
       "key": "absorber",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 99,
-      "quantity": 2471,
-      "stockValue": 184565.02
+      "quantity": 2470,
+      "stockValue": 184509.02
     },
     {
       "key": "oil-filter",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 876,
-      "quantity": 2054,
-      "stockValue": 197668.75
+      "sku": 877,
+      "quantity": 2055,
+      "stockValue": 197919.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 11065,
-      "stockValue": 63707.89
+      "quantity": 11061,
+      "stockValue": 63701.29
     },
     {
       "key": "non-stock-item",
@@ -12519,25 +12519,6 @@
       ]
     },
     {
-      "code": "SR177543ET38-HB-TC105X",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 17X7.5 4X114.3 ET38 HYPER BLACK 73.1 F/F CWR020 (TC105X)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 1120,
-          "price": 788
-        }
-      ]
-    },
-    {
       "code": "SR177551ET35-HB-RAYS",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -21154,7 +21135,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 56,
           "price": 120
         },
@@ -47888,6 +47869,25 @@
       ]
     },
     {
+      "code": "US2618219",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 17X7 4HX114.3",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SR",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 251,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US2618232",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -59797,7 +59797,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 315,
+          "quantity": 311,
           "cost": 1.65,
           "price": 10
         },
