@@ -13781,7 +13781,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
+      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
     },
     "SR": {
       "days": {
@@ -24497,7 +24497,7 @@
           ]
         },
         "2026-12-30": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -24517,19 +24517,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 305,
-              "netSales": 305,
-              "cost": 158,
-              "grossProfit": 147,
-              "quantity": 4
+              "sales": 745,
+              "netSales": 745,
+              "cost": 427.5,
+              "grossProfit": 317.5,
+              "quantity": 7
             },
             {
               "key": "other",
-              "sales": 10,
-              "netSales": 10,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 10,
-              "quantity": 1
+              "grossProfit": 40,
+              "quantity": 2
             }
           ],
           "items": [
@@ -24542,6 +24542,16 @@
               "netSales": 10,
               "cost": 0,
               "grossProfit": 10
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
             },
             {
               "category": "foreman_item",
@@ -24575,19 +24585,39 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "POFTYTE1",
+              "itemName": "TOYOTA OIL FILTER YZZE1 COROLA,VIOS",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 7.5,
+              "grossProfit": -7.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OAT-CVTF-FE",
+              "itemName": "OIL ATF TOYOTA CVT FE 4L",
+              "quantity": 1,
+              "sales": 200,
+              "netSales": 200,
+              "cost": 144,
+              "grossProfit": 56
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OETL0W20Q9000",
               "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
-              "quantity": 1,
-              "sales": 240,
-              "netSales": 240,
-              "cost": 118,
-              "grossProfit": 122
+              "quantity": 2,
+              "sales": 480,
+              "netSales": 480,
+              "cost": 236,
+              "grossProfit": 244
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
+      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
     },
     "ST": {
       "days": {
@@ -32528,7 +32558,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
+      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
     },
     "SK": {
       "days": {
@@ -38369,7 +38399,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
+      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
     },
     "KM": {
       "days": {
@@ -40098,8 +40128,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-30T02:59:03.088Z"
+      "lastCollectedAt": "2026-12-30T03:06:12.349Z"
     }
   },
-  "updatedAt": "2026-12-30T02:59:03.088Z"
+  "updatedAt": "2026-12-30T03:06:12.349Z"
 }
