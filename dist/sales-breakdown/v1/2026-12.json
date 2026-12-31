@@ -14030,7 +14030,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:38:22.322Z"
+      "lastCollectedAt": "2026-12-31T04:44:04.619Z"
     },
     "SR": {
       "days": {
@@ -25135,7 +25135,7 @@
           ]
         },
         "2026-12-31": {
-          "documents": 12,
+          "documents": 13,
           "categories": [
             {
               "key": "passenger_tire",
@@ -25147,10 +25147,10 @@
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 88,
+              "netSales": 88,
               "cost": 0,
-              "grossProfit": 0,
+              "grossProfit": 88,
               "quantity": 0
             },
             {
@@ -25163,14 +25163,34 @@
             },
             {
               "key": "other",
-              "sales": 1840,
-              "netSales": 1840,
-              "cost": 1274.12,
-              "grossProfit": 565.88,
-              "quantity": 39
+              "sales": 1950,
+              "netSales": 1950,
+              "cost": 1280.72,
+              "grossProfit": 669.28,
+              "quantity": 48
             }
           ],
           "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "US2616260",
+              "itemName": "USED SPORT RIM 15X6.5 4X100 (US2616260)",
+              "quantity": 1,
+              "sales": 288,
+              "netSales": 288,
+              "cost": 200,
+              "grossProfit": 88
+            },
+            {
+              "category": "sport_rim",
+              "itemCode": "US2618243",
+              "itemName": "USED SPORT RIM 15X7 4X100",
+              "quantity": -1,
+              "sales": -200,
+              "netSales": -200,
+              "cost": -200,
+              "grossProfit": 0
+            },
             {
               "category": "other",
               "itemCode": "SSD2TYTVS08",
@@ -25185,21 +25205,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 8,
-              "sales": 180,
-              "netSales": 180,
+              "quantity": 9,
+              "sales": 210,
+              "netSales": 210,
               "cost": 0,
-              "grossProfit": 180
+              "grossProfit": 210
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 16,
-              "sales": 100,
-              "netSales": 100,
+              "quantity": 20,
+              "sales": 140,
+              "netSales": 140,
               "cost": 0,
-              "grossProfit": 100
+              "grossProfit": 140
             },
             {
               "category": "other",
@@ -25315,11 +25335,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 13.2,
+              "grossProfit": 66.8
             },
             {
               "category": "other",
@@ -25345,7 +25365,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:38:22.322Z"
+      "lastCollectedAt": "2026-12-31T04:44:04.619Z"
     },
     "ST": {
       "days": {
@@ -33435,7 +33455,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:38:22.322Z"
+      "lastCollectedAt": "2026-12-31T04:44:04.619Z"
     },
     "SK": {
       "days": {
@@ -39375,7 +39395,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:38:22.322Z"
+      "lastCollectedAt": "2026-12-31T04:44:04.619Z"
     },
     "KM": {
       "days": {
@@ -41243,7 +41263,7 @@
           ]
         },
         "2026-12-31": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
@@ -41263,11 +41283,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 280,
+              "netSales": 280,
+              "cost": 120,
+              "grossProfit": 160,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -41288,13 +41308,23 @@
               "netSales": 30,
               "cost": 0,
               "grossProfit": 30
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKBRAKEPADRR",
+              "itemName": "DP BRAKE PAD RR S70",
+              "quantity": 1,
+              "sales": 280,
+              "netSales": 280,
+              "cost": 120,
+              "grossProfit": 160
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:38:22.322Z"
+      "lastCollectedAt": "2026-12-31T04:44:04.619Z"
     }
   },
-  "updatedAt": "2026-12-31T04:38:22.322Z"
+  "updatedAt": "2026-12-31T04:44:04.619Z"
 }
