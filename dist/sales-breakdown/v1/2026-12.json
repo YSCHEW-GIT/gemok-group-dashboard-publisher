@@ -13784,47 +13784,57 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 7683.34,
-              "netSales": 7683.34,
+              "sales": 7763.37,
+              "netSales": 7763.37,
               "cost": 6860,
-              "grossProfit": 823.34,
+              "grossProfit": 903.37,
               "quantity": 37
             },
             {
               "key": "sport_rim",
-              "sales": 879.93,
-              "netSales": 879.93,
-              "cost": 1170,
-              "grossProfit": -290.07,
-              "quantity": 4
+              "sales": 879.88,
+              "netSales": 879.88,
+              "cost": 870,
+              "grossProfit": 9.88,
+              "quantity": 3
             },
             {
               "key": "foreman_item",
-              "sales": 2119.75,
-              "netSales": 2119.75,
+              "sales": 2119.77,
+              "netSales": 2119.77,
               "cost": 1102.75,
-              "grossProfit": 1017,
+              "grossProfit": 1017.02,
               "quantity": 16
             },
             {
               "key": "other",
-              "sales": 1172.98,
-              "netSales": 1130.06,
+              "sales": 1092.98,
+              "netSales": 1055.98,
               "cost": 112.55,
-              "grossProfit": 1017.51,
+              "grossProfit": 943.43,
               "quantity": 139
             }
           ],
           "items": [
             {
               "category": "sport_rim",
+              "itemCode": "US2622089",
+              "itemName": "USED SPORT RIM 17X7.5 5X114",
+              "quantity": -1,
+              "sales": -300.02,
+              "netSales": -300.02,
+              "cost": -300,
+              "grossProfit": -0.02
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SIMPDB1741TE37",
               "itemName": "SPORT RIM 17X7.5 5X114 ET40 DARK HYPER BRONZE TE37",
               "quantity": 4,
-              "sales": 879.93,
-              "netSales": 879.93,
+              "sales": 1179.9,
+              "netSales": 1179.9,
               "cost": 1170,
-              "grossProfit": -290.07
+              "grossProfit": 9.9
             },
             {
               "category": "other",
@@ -13841,20 +13851,20 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 58,
-              "sales": 280,
-              "netSales": 259.28,
+              "sales": 240,
+              "netSales": 222.24,
               "cost": 0,
-              "grossProfit": 259.28
+              "grossProfit": 222.24
             },
             {
               "category": "other",
               "itemCode": "ALGNFB",
               "itemName": "Alignment (Front & Back)",
               "quantity": 3,
-              "sales": 120,
-              "netSales": 111.12,
+              "sales": 80,
+              "netSales": 74.08,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 74.08
             },
             {
               "category": "other",
@@ -13881,20 +13891,20 @@
               "itemCode": "TPTY196016CR1-26",
               "itemName": "TOYO 195/60/16 PROXES CR1 89H MY (2026)",
               "quantity": 4,
-              "sales": 1149.9,
-              "netSales": 1149.9,
+              "sales": 1149.91,
+              "netSales": 1149.91,
               "cost": 1036,
-              "grossProfit": 113.9
+              "grossProfit": 113.91
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY185515CR1-26",
               "itemName": "TOYO 185/55/15 82V PXCR1 82V (2026)",
               "quantity": 4,
-              "sales": 781.93,
-              "netSales": 781.93,
+              "sales": 781.94,
+              "netSales": 781.94,
               "cost": 716,
-              "grossProfit": 65.93
+              "grossProfit": 65.94
             },
             {
               "category": "passenger_tire",
@@ -13941,20 +13951,20 @@
               "itemCode": "TPCT205516UC7",
               "itemName": "CONTINENTAL 205/55/16 UC7 91V FR (2026)",
               "quantity": 4,
-              "sales": 1479.87,
-              "netSales": 1479.87,
+              "sales": 1479.88,
+              "netSales": 1479.88,
               "cost": 1564,
-              "grossProfit": -84.13
+              "grossProfit": -84.12
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPAT224517XSPT",
               "itemName": "ATLANDER 225/45/17 XSPORT-86 BSW 94W XL TH (2026)",
               "quantity": 3,
-              "sales": 749.94,
-              "netSales": 749.94,
+              "sales": 829.94,
+              "netSales": 829.94,
               "cost": 600,
-              "grossProfit": 149.94
+              "grossProfit": 229.94
             },
             {
               "category": "passenger_tire",
@@ -14031,10 +14041,10 @@
               "itemCode": "OETL5W40Q9000",
               "itemName": "TOTAL 5W40 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
               "quantity": 3,
-              "sales": 874.92,
-              "netSales": 874.92,
+              "sales": 874.94,
+              "netSales": 874.94,
               "cost": 498,
-              "grossProfit": 376.92
+              "grossProfit": 376.94
             },
             {
               "category": "foreman_item",
@@ -14150,7 +14160,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T07:58:17.494Z"
+      "lastCollectedAt": "2026-12-31T08:03:58.994Z"
     },
     "SR": {
       "days": {
@@ -25255,7 +25265,7 @@
           ]
         },
         "2026-12-31": {
-          "documents": 20,
+          "documents": 21,
           "categories": [
             {
               "key": "passenger_tire",
@@ -25283,11 +25293,11 @@
             },
             {
               "key": "other",
-              "sales": 2100,
-              "netSales": 2100,
+              "sales": 2180,
+              "netSales": 2180,
               "cost": 1315.82,
-              "grossProfit": 784.18,
-              "quantity": 73
+              "grossProfit": 864.18,
+              "quantity": 78
             }
           ],
           "items": [
@@ -25345,21 +25355,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 13,
-              "sales": 180,
-              "netSales": 180,
+              "quantity": 14,
+              "sales": 220,
+              "netSales": 220,
               "cost": 0,
-              "grossProfit": 180
+              "grossProfit": 220
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 34,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 38,
+              "sales": 160,
+              "netSales": 160,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 160
             },
             {
               "category": "other",
@@ -25595,7 +25605,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T07:58:17.494Z"
+      "lastCollectedAt": "2026-12-31T08:03:58.994Z"
     },
     "ST": {
       "days": {
@@ -33745,7 +33755,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T07:58:17.494Z"
+      "lastCollectedAt": "2026-12-31T08:03:58.994Z"
     },
     "SK": {
       "days": {
@@ -39725,7 +39735,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T07:58:17.494Z"
+      "lastCollectedAt": "2026-12-31T08:03:58.994Z"
     },
     "KM": {
       "days": {
@@ -41733,8 +41743,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T07:58:17.494Z"
+      "lastCollectedAt": "2026-12-31T08:03:58.994Z"
     }
   },
-  "updatedAt": "2026-12-31T07:58:17.494Z"
+  "updatedAt": "2026-12-31T08:03:58.994Z"
 }
