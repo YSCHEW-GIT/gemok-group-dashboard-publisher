@@ -14100,7 +14100,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T06:36:53.282Z"
+      "lastCollectedAt": "2026-12-31T06:42:36.955Z"
     },
     "SR": {
       "days": {
@@ -25465,7 +25465,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T06:36:53.282Z"
+      "lastCollectedAt": "2026-12-31T06:42:36.955Z"
     },
     "ST": {
       "days": {
@@ -33405,15 +33405,15 @@
           "items": []
         },
         "2026-12-31": {
-          "documents": 6,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 710,
-              "netSales": 710,
-              "cost": 556,
-              "grossProfit": 154,
-              "quantity": 4
+              "sales": 1106,
+              "netSales": 1106,
+              "cost": 992,
+              "grossProfit": 114,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -33433,11 +33433,11 @@
             },
             {
               "key": "other",
-              "sales": 233,
-              "netSales": 233,
-              "cost": 6.1,
-              "grossProfit": 226.9,
-              "quantity": 20
+              "sales": 388,
+              "netSales": 388,
+              "cost": 84.4,
+              "grossProfit": 303.6,
+              "quantity": 28
             }
           ],
           "items": [
@@ -33455,11 +33455,11 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 10,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 12,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 80
             },
             {
               "category": "other",
@@ -33470,6 +33470,36 @@
               "netSales": 10,
               "cost": 0,
               "grossProfit": 10
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNFB",
+              "itemName": "Alignment (Front & Back)",
+              "quantity": 1,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 3,
+              "sales": 75,
+              "netSales": 75,
+              "cost": 75,
+              "grossProfit": 0
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195515V701",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
+              "quantity": 2,
+              "sales": 396,
+              "netSales": 396,
+              "cost": 436,
+              "grossProfit": -40
             },
             {
               "category": "passenger_tire",
@@ -33550,12 +33580,22 @@
               "netSales": 28,
               "cost": 2.6,
               "grossProfit": 25.4
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T06:36:53.282Z"
+      "lastCollectedAt": "2026-12-31T06:42:36.955Z"
     },
     "SK": {
       "days": {
@@ -39505,7 +39545,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T06:36:53.282Z"
+      "lastCollectedAt": "2026-12-31T06:42:36.955Z"
     },
     "KM": {
       "days": {
@@ -41493,8 +41533,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T06:36:53.282Z"
+      "lastCollectedAt": "2026-12-31T06:42:36.955Z"
     }
   },
-  "updatedAt": "2026-12-31T06:36:53.282Z"
+  "updatedAt": "2026-12-31T06:42:36.955Z"
 }
