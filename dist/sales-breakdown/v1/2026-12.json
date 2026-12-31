@@ -14010,7 +14010,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:35:10.318Z"
+      "lastCollectedAt": "2026-12-31T03:41:22.255Z"
     },
     "SR": {
       "days": {
@@ -25115,7 +25115,7 @@
           ]
         },
         "2026-12-31": {
-          "documents": 6,
+          "documents": 9,
           "categories": [
             {
               "key": "passenger_tire",
@@ -25143,11 +25143,11 @@
             },
             {
               "key": "other",
-              "sales": 640,
-              "netSales": 640,
+              "sales": 720,
+              "netSales": 720,
               "cost": 340.12,
-              "grossProfit": 299.88,
-              "quantity": 22
+              "grossProfit": 379.88,
+              "quantity": 28
             }
           ],
           "items": [
@@ -25165,21 +25165,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 5,
-              "sales": 120,
-              "netSales": 120,
+              "quantity": 6,
+              "sales": 150,
+              "netSales": 150,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 150
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 10,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 12,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 80
             },
             {
               "category": "other",
@@ -25190,6 +25190,16 @@
               "netSales": 60,
               "cost": 50,
               "grossProfit": 10
+            },
+            {
+              "category": "other",
+              "itemCode": "SRVCHG",
+              "itemName": "SERVICE CHARGE",
+              "quantity": 3,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
             },
             {
               "category": "passenger_tire",
@@ -25245,7 +25255,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:35:10.318Z"
+      "lastCollectedAt": "2026-12-31T03:41:22.255Z"
     },
     "ST": {
       "days": {
@@ -33213,11 +33223,11 @@
             },
             {
               "key": "other",
-              "sales": 90,
-              "netSales": 90,
-              "cost": 0,
-              "grossProfit": 90,
-              "quantity": 5
+              "sales": 135,
+              "netSales": 135,
+              "cost": 3.5,
+              "grossProfit": 131.5,
+              "quantity": 6
             }
           ],
           "items": [
@@ -33250,12 +33260,22 @@
               "netSales": 10,
               "cost": 0,
               "grossProfit": 10
+            },
+            {
+              "category": "other",
+              "itemCode": "MNCPRKNCL",
+              "itemName": "CAMBER NUT PERODUA",
+              "quantity": 1,
+              "sales": 45,
+              "netSales": 45,
+              "cost": 3.5,
+              "grossProfit": 41.5
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:35:10.318Z"
+      "lastCollectedAt": "2026-12-31T03:41:22.255Z"
     },
     "SK": {
       "days": {
@@ -39195,7 +39215,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:35:10.318Z"
+      "lastCollectedAt": "2026-12-31T03:41:22.255Z"
     },
     "KM": {
       "days": {
@@ -41102,8 +41122,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:35:10.318Z"
+      "lastCollectedAt": "2026-12-31T03:41:22.255Z"
     }
   },
-  "updatedAt": "2026-12-31T03:35:10.318Z"
+  "updatedAt": "2026-12-31T03:41:22.255Z"
 }
