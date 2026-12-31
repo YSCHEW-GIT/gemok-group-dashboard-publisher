@@ -13780,15 +13780,15 @@
           "items": []
         },
         "2026-12-31": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1942,
-              "netSales": 1942,
-              "cost": 1668,
-              "grossProfit": 274,
-              "quantity": 9
+              "sales": 2098,
+              "netSales": 2098,
+              "cost": 1820,
+              "grossProfit": 278,
+              "quantity": 11
             },
             {
               "key": "sport_rim",
@@ -13808,11 +13808,11 @@
             },
             {
               "key": "other",
-              "sales": 290,
-              "netSales": 274.46,
-              "cost": 14.85,
-              "grossProfit": 259.61,
-              "quantity": 30
+              "sales": 360,
+              "netSales": 340.76,
+              "cost": 18.15,
+              "grossProfit": 322.61,
+              "quantity": 35
             }
           ],
           "items": [
@@ -13820,21 +13820,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 60,
-              "netSales": 55.56,
+              "quantity": 5,
+              "sales": 90,
+              "netSales": 83.34,
               "cost": 0,
-              "grossProfit": 55.56
+              "grossProfit": 83.34
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 14,
-              "sales": 80,
-              "netSales": 74.08,
+              "quantity": 16,
+              "sales": 100,
+              "netSales": 92.6,
               "cost": 0,
-              "grossProfit": 74.08
+              "grossProfit": 92.6
             },
             {
               "category": "other",
@@ -13860,11 +13860,11 @@
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
-              "quantity": 2,
-              "sales": 206,
-              "netSales": 206,
-              "cost": 152,
-              "grossProfit": 54
+              "quantity": 4,
+              "sales": 362,
+              "netSales": 362,
+              "cost": 304,
+              "grossProfit": 58
             },
             {
               "category": "passenger_tire",
@@ -14000,11 +14000,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 9,
-              "sales": 80,
-              "netSales": 80,
-              "cost": 14.85,
-              "grossProfit": 65.15
+              "quantity": 11,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 18.15,
+              "grossProfit": 81.85
             },
             {
               "category": "foreman_item",
@@ -14020,7 +14020,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:14:07.235Z"
+      "lastCollectedAt": "2026-12-31T04:20:18.170Z"
     },
     "SR": {
       "days": {
@@ -25335,7 +25335,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:14:07.235Z"
+      "lastCollectedAt": "2026-12-31T04:20:18.170Z"
     },
     "ST": {
       "days": {
@@ -33275,7 +33275,7 @@
           "items": []
         },
         "2026-12-31": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
@@ -33295,11 +33295,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 370,
+              "netSales": 370,
+              "cost": 182,
+              "grossProfit": 188,
+              "quantity": 4
             },
             {
               "key": "other",
@@ -33342,6 +33342,46 @@
               "grossProfit": 10
             },
             {
+              "category": "foreman_item",
+              "itemCode": "PAFCVELLFIREHILUX",
+              "itemName": "CABIN FILTER VELLFIRE HILUX GUN125/GUN126 AGH30",
+              "quantity": 1,
+              "sales": 45,
+              "netSales": 45,
+              "cost": 28,
+              "grossProfit": 17
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL10W40Q7000",
+              "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 100,
+              "grossProfit": 80
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OBFSRD4",
+              "itemName": "SARAMOLY BRAKE FLUID DOT-4 1LT",
+              "quantity": 1,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 29,
+              "grossProfit": 61
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSK34326",
+              "itemName": "AIR FILTER NCP150 MYVI ICON D20N SIENTA",
+              "quantity": 1,
+              "sales": 55,
+              "netSales": 55,
+              "cost": 25,
+              "grossProfit": 30
+            },
+            {
               "category": "other",
               "itemCode": "MNCPRKNCL",
               "itemName": "CAMBER NUT PERODUA",
@@ -33355,7 +33395,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:14:07.235Z"
+      "lastCollectedAt": "2026-12-31T04:20:18.170Z"
     },
     "SK": {
       "days": {
@@ -39295,7 +39335,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:14:07.235Z"
+      "lastCollectedAt": "2026-12-31T04:20:18.170Z"
     },
     "KM": {
       "days": {
@@ -41202,8 +41242,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T04:14:07.235Z"
+      "lastCollectedAt": "2026-12-31T04:20:18.170Z"
     }
   },
-  "updatedAt": "2026-12-31T04:14:07.235Z"
+  "updatedAt": "2026-12-31T04:20:18.170Z"
 }
