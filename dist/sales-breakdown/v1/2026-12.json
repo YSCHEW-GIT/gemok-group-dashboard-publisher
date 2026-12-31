@@ -13784,11 +13784,11 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 156,
-              "netSales": 156,
-              "cost": 152,
-              "grossProfit": 4,
-              "quantity": 2
+              "sales": 193.53,
+              "netSales": 193.53,
+              "cost": 352,
+              "grossProfit": -158.47,
+              "quantity": 3
             },
             {
               "key": "sport_rim",
@@ -13808,11 +13808,11 @@
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 66.3,
-              "cost": 3.3,
-              "grossProfit": 63,
-              "quantity": 5
+              "sales": 32.47,
+              "netSales": 28.77,
+              "cost": 4.95,
+              "grossProfit": 23.82,
+              "quantity": 6
             }
           ],
           "items": [
@@ -13821,46 +13821,56 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 1,
-              "sales": 30,
-              "netSales": 27.78,
+              "sales": 14.27,
+              "netSales": 12.05,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 12.05
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 18.52,
+              "sales": 9.52,
+              "netSales": 8.04,
               "cost": 0,
-              "grossProfit": 18.52
+              "grossProfit": 8.04
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 2,
-              "sales": 156,
-              "netSales": 156,
+              "sales": 67.69,
+              "netSales": 67.69,
               "cost": 152,
-              "grossProfit": 4
+              "grossProfit": -84.31
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPAT224517XSPT",
+              "itemName": "ATLANDER 225/45/17 XSPORT-86 BSW 94W XL TH (2026)",
+              "quantity": 1,
+              "sales": 125.84,
+              "netSales": 125.84,
+              "cost": 200,
+              "grossProfit": -74.16
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "Tubeless Valve-Steel",
-              "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 3.3,
-              "grossProfit": 16.7
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 3,
+              "sales": 8.68,
+              "netSales": 8.68,
+              "cost": 4.95,
+              "grossProfit": 3.73
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
+      "lastCollectedAt": "2026-12-31T02:20:09.404Z"
     },
     "SR": {
       "days": {
@@ -24965,15 +24975,15 @@
           ]
         },
         "2026-12-31": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 312,
+              "netSales": 312,
+              "cost": 308,
+              "grossProfit": 4,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -24993,18 +25003,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 110,
+              "netSales": 110,
+              "cost": 6.6,
+              "grossProfit": 103.4,
+              "quantity": 9
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 4,
+              "sales": 312,
+              "netSales": 312,
+              "cost": 308,
+              "grossProfit": 4
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
+      "lastCollectedAt": "2026-12-31T02:20:09.404Z"
     },
     "ST": {
       "days": {
@@ -32983,7 +33034,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
+      "lastCollectedAt": "2026-12-31T02:20:09.404Z"
     },
     "SK": {
       "days": {
@@ -38823,15 +38874,15 @@
           "items": []
         },
         "2026-12-31": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 176,
+              "netSales": 176,
+              "cost": 170,
+              "grossProfit": 6,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -38851,11 +38902,11 @@
             },
             {
               "key": "other",
-              "sales": 30,
-              "netSales": 30,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 30,
-              "quantity": 1
+              "grossProfit": 80,
+              "quantity": 4
             }
           ],
           "items": [
@@ -38863,17 +38914,37 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 0,
+              "grossProfit": 20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR185515R330-26",
+              "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
+              "quantity": 2,
+              "sales": 176,
+              "netSales": 176,
+              "cost": 170,
+              "grossProfit": 6
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
+      "lastCollectedAt": "2026-12-31T02:20:09.404Z"
     },
     "KM": {
       "days": {
@@ -40780,8 +40851,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
+      "lastCollectedAt": "2026-12-31T02:20:09.404Z"
     }
   },
-  "updatedAt": "2026-12-31T02:13:27.586Z"
+  "updatedAt": "2026-12-31T02:20:09.404Z"
 }
