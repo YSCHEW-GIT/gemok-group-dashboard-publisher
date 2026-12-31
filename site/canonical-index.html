@@ -40,8 +40,8 @@
     .data-note strong { display:block; margin-top:3px; color:var(--text); font-size:13px; }
     .sales-head-actions { display:flex; align-items:stretch; justify-content:flex-end; gap:10px; }
     .sales-month-picker { display:flex; min-width:154px; flex-direction:column; justify-content:center; gap:5px; padding:8px 10px; border:1px solid rgba(159,192,238,.15); border-radius:9px; color:var(--muted); background:var(--panel); font-size:10px; font-weight:800; }
-    .sales-month-picker input { min-width:132px; padding:5px 7px; border:1px solid #3d5575; border-radius:6px; color:var(--text); background:#102038; font:inherit; font-size:12px; color-scheme:dark; }
-    .sales-month-picker input:disabled { opacity:.65; cursor:wait; }
+    .sales-month-picker :is(input, select, button) { min-width:132px; padding:5px 7px; border:1px solid #3d5575; border-radius:6px; color:var(--text); background:#102038; font:inherit; font-size:12px; color-scheme:dark; }
+    .sales-month-picker :disabled { opacity:.65; cursor:wait; }
     .dashboard-fetch-timestamp { display:none; }
     .daily { padding:17px; border:1px solid rgba(159,192,238,.14); border-radius:15px; background:rgba(25,40,61,.92); }
     .section-head { display:flex; align-items:end; justify-content:space-between; gap:15px; margin-bottom:14px; }
@@ -1345,6 +1345,20 @@
       history.pushState({},'',location.pathname);
       renderSalesDashboard(); renderActivePage(); window.scrollTo({top:0,behavior:'smooth'});
     }
+    function renderSalesMonthPicker() {
+      const label = salesMonthCopy[language].picker;
+      const disabled = salesMonthLoading ? 'disabled' : '';
+      if (localSettingsMode) {
+        const apply = { en:'Show', ms:'Papar', ja:'表示', zh:'显示' }[language];
+        return `<form class="sales-month-picker" id="sales-month-form"><label for="sales-month">${label}</label><input id="sales-month" type="month" required value="${selectedSalesMonth}" max="${currentBusinessMonth()}" ${disabled}><button type="submit" ${disabled}>${apply}</button></form>`;
+      }
+      const months = [...new Set([...availableSalesMonths, selectedSalesMonth])]
+        .filter((month) => typeof month === 'string' && /^\d{4}-(0[1-9]|1[0-2])$/.test(month))
+        .sort().reverse();
+      const formatter = new Intl.DateTimeFormat(localeByLanguage[language], { year:'numeric', month:'long', timeZone:'UTC' });
+      const options = months.map((month) => `<option value="${month}" ${month === selectedSalesMonth ? 'selected' : ''}>${escapeHtml(formatter.format(new Date(`${month}-01T00:00:00Z`)))}</option>`).join('');
+      return `<label class="sales-month-picker"><span>${label}</span><select id="sales-month" ${disabled}>${options}</select></label>`;
+    }
     function renderSalesDashboard() {
       const labels = { ...actualLabels[language], snapshot: dashboardSnapshot() };
       const monthCopy = salesMonthCopy[language];
@@ -1373,13 +1387,21 @@
         return `<span><i class="dot" style="background:var(--${code.toLowerCase()})"></i>${code}${available ? '' : ` · ${labels.pending}`}</span>`;
       }).join('');
       salesDashboard.innerHTML = `
-        <header class="page-head"><div><h1 id="page-title">${salesProgressTitle()}</h1><p>${translations[language].pageSubtitle}</p></div><div class="sales-head-actions"><label class="sales-month-picker"><span>${monthCopy.picker}</span><input id="sales-month" type="month" value="${selectedSalesMonth}" max="${currentBusinessMonth()}" ${salesMonthLoading ? 'disabled' : ''}></label><div class="data-note"><span>${translations[language].displayData} · ${salesSourceLabel()}</span><strong>${labels.snapshot}</strong><small class="dashboard-fetch-timestamp" id="dashboard-fetch-timestamp">${latestFetchText()}</small></div></div></header>
+        <header class="page-head"><div><h1 id="page-title">${salesProgressTitle()}</h1><p>${translations[language].pageSubtitle}</p></div><div class="sales-head-actions">${renderSalesMonthPicker()}<div class="data-note"><span>${translations[language].displayData} · ${salesSourceLabel()}</span><strong>${labels.snapshot}</strong><small class="dashboard-fetch-timestamp" id="dashboard-fetch-timestamp">${latestFetchText()}</small></div></div></header>
         <section class="daily" aria-labelledby="daily-title"><div class="section-head"><div><h2 id="daily-title">${salesPeriodTitle(translations[language].dailySalesTitle,monthCopy.lastDay)}</h2><p>Cash Sales / RM</p></div><div class="group-total"><small>${translations[language].groupTotal}</small>${formatRM(todayTotal)}</div></div><div class="daily-row">${dailyCards}</div></section>
         <section class="month-row" aria-labelledby="month-title"><div class="month-label"><h2 id="month-title">${salesPeriodTitle(translations[language].monthlyProgress,monthCopy.progress)}</h2><p>${translations[language].monthlyCaption}</p></div>${monthCards}</section>
         <section class="chart-panel" aria-labelledby="sales-chart-title"><div class="section-head"><div><h2 id="sales-chart-title">${translations[language].salesChartTitle}</h2><p>${translations[language].salesChartSubtitle}</p></div><div class="chart-meta"><span><small>${labels.actualTotal}</small>${formatRM(monthTotal)}</span><span><small>${labels.targetTotal}</small>${formatRM(monthTargetTotal, true)}</span><span><small>${labels.progressRate}</small>${(monthProgress * 100).toFixed(1)}%</span></div></div><div class="legend" aria-label="${translations[language].legend}">${legend}</div>${chartSvg('sales')}</section>
         <section class="chart-panel" aria-labelledby="documents-chart-title"><div class="section-head"><div><h2 id="documents-chart-title">${translations[language].documentsChartTitle}</h2><p>${translations[language].documentsChartSubtitle}</p></div><div class="chart-meta"><span><small>${labels.documentTotal}</small>${documentTotal} ${labels.documents}</span></div></div><div class="legend" aria-label="${translations[language].legend}">${legend}</div>${chartSvg('documents')}</section>`;
       title = document.getElementById('page-title');
-      document.getElementById('sales-month')?.addEventListener('change',(event) => loadSalesMonth(event.target.value));
+      const monthPicker = document.getElementById('sales-month');
+      if (localSettingsMode) {
+        document.getElementById('sales-month-form').addEventListener('submit', (event) => {
+          event.preventDefault();
+          loadSalesMonth(monthPicker.value);
+        });
+      } else {
+        monthPicker.addEventListener('change', () => loadSalesMonth(monthPicker.value));
+      }
       salesDashboard.querySelectorAll('[data-store-focus]').forEach((button) => button.addEventListener('click',() => openStoreFocus(button.dataset.storeFocus,button.dataset.focusPeriod)));
       bindChartExpansion();
     }
@@ -2001,16 +2023,19 @@
       dashboardDataMeta = { month: payload.month, latestDate: payload.latestDate };
       selectedSalesMonth = payload.month;
       salesDataSource = payload.source || 'published-cache';
-      availableSalesMonths = Array.isArray(payload.availableMonths) ? payload.availableMonths : [payload.month];
+      availableSalesMonths = [...new Set([...availableSalesMonths, ...(Array.isArray(payload.availableMonths) ? payload.availableMonths : []), payload.month])];
       activeMonthlyTargets = payload.monthlyTargets?.targets ? payload.monthlyTargets : null;
       latestSuccessfulAt = payload.lastSuccessfulAt || latestSuccessfulAt || excelSnapshotFetchedAt;
       return true;
     }
     async function loadCollectorDashboardData() {
+      const requestedMonth = selectedSalesMonth;
+      if (salesMonthLoading) return;
       try {
-        const response = await fetch(`${collectorUrl}/dashboard-data?month=${encodeURIComponent(selectedSalesMonth)}`);
+        const response = await fetch(`${collectorUrl}/dashboard-data?month=${encodeURIComponent(requestedMonth)}`);
         if (!response.ok) throw new Error();
         const payload = await response.json();
+        if (salesMonthLoading || selectedSalesMonth !== requestedMonth || payload?.month !== requestedMonth) return;
         if (mergeCollectorDashboardData(payload)) {
           renderSalesDashboard();
           renderLatestFetch();
@@ -2018,7 +2043,7 @@
       } catch { /* Keep the packaged Excel snapshot when this PC's service is unavailable. */ }
     }
     async function loadSalesMonth(month) {
-      if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(month) || month === dashboardDataMeta.month) return;
+      if (salesMonthLoading || !/^\d{4}-(0[1-9]|1[0-2])$/.test(month) || month === dashboardDataMeta.month) return;
       const previousMonth = dashboardDataMeta.month;
       selectedSalesMonth = month;
       salesMonthLoading = true;
@@ -2035,7 +2060,7 @@
         } else {
           payload = await fetchPublishedDashboardSnapshot(month);
         }
-        if (!mergeCollectorDashboardData(payload)) throw new Error('month-unavailable');
+        if (payload?.month !== month || !mergeCollectorDashboardData(payload)) throw new Error('month-unavailable');
         notice.classList.remove('show');
         notice.textContent = '';
       } catch {
@@ -2215,8 +2240,10 @@
       return targets;
     }
     async function loadPublishedDashboardData() {
+      const initialMonth = selectedSalesMonth;
       try {
         const payload = await fetchPublishedDashboardSnapshot();
+        if (salesMonthLoading || selectedSalesMonth !== initialMonth) return;
         if (mergeCollectorDashboardData(payload)) {
           renderSalesDashboard();
           renderLatestFetch();
