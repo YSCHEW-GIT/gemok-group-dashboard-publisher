@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2026-12-31T09:54:59.525Z",
+  "updatedAt": "2026-12-31T11:03:34.375Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 222,
-      "quantity": 2162,
-      "stockValue": 407406.82000000007
+      "quantity": 2154,
+      "stockValue": 406316.82000000007
     },
     {
       "key": "sport-rim",
@@ -85,22 +85,22 @@
       "key": "oil",
       "name": "Oil",
       "sku": 100,
-      "quantity": 2470,
-      "stockValue": 184860.55999999997
+      "quantity": 2463,
+      "stockValue": 184423.15999999995
     },
     {
       "key": "oil-filter",
       "name": "Oil Filter",
       "sku": 16,
-      "quantity": 222,
-      "stockValue": 2069.5
+      "quantity": 220,
+      "stockValue": 2054.5
     },
     {
       "key": "parts",
       "name": "Parts",
       "sku": 684,
-      "quantity": 3800.5,
-      "stockValue": 122251.44999999995
+      "quantity": 3796.5,
+      "stockValue": 122181.04999999994
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 884,
-      "quantity": 2061,
-      "stockValue": 199370.75
+      "sku": 886,
+      "quantity": 2063,
+      "stockValue": 199770.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 11365,
-      "stockValue": 64081.04
+      "quantity": 11355,
+      "stockValue": 64070.54
     },
     {
       "key": "non-stock-item",
@@ -2344,7 +2344,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 10,
           "cost": 140,
           "price": 0
         }
@@ -2888,7 +2888,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 1,
           "cost": 180,
           "price": 220
         }
@@ -4501,7 +4501,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 22,
+          "quantity": 20,
           "cost": 85,
           "price": 88
         }
@@ -20691,7 +20691,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 11,
           "cost": 100,
           "price": 180
         },
@@ -20731,15 +20731,6 @@
           "quantity": 7,
           "cost": 79,
           "price": 138
-        },
-        {
-          "rowKey": "default#1",
-          "store": "SR",
-          "company": "Gemok Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 80,
-          "price": 150
         }
       ]
     },
@@ -20803,7 +20794,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 7,
           "cost": 171,
           "price": 260
         },
@@ -21850,7 +21841,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 8,
           "cost": 21.6,
           "price": 60
         },
@@ -22093,7 +22084,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 8,
           "cost": 7.5,
           "price": 25
         }
@@ -22376,7 +22367,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 11,
+          "quantity": 10,
           "cost": 7.5,
           "price": 25
         },
@@ -24775,7 +24766,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 17,
           "price": 55
         },
@@ -25529,7 +25520,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 3,
           "cost": 25,
           "price": 50
         }
@@ -33308,7 +33299,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 7,
+          "quantity": 6,
           "cost": 7.5,
           "price": 0
         }
@@ -34710,7 +34701,7 @@
           "store": "SR",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 20.9,
           "price": 80
         }
@@ -38672,6 +38663,25 @@
           "rowKey": "default#1",
           "store": "ST",
           "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "code": "US261041",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6.5 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "KM",
+          "company": "Bagus Tayar",
           "location": "",
           "quantity": 1,
           "cost": 200,
@@ -54077,6 +54087,25 @@
       ]
     },
     {
+      "code": "US2622102",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X7 4X100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "SI",
+          "company": "Chew Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US263771",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -56896,7 +56925,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 8,
+          "quantity": 9,
           "cost": 40,
           "price": 150
         },
@@ -57205,7 +57234,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 9,
           "cost": 40,
           "price": 150
         },
@@ -59926,7 +59955,7 @@
           "store": "SK",
           "company": "G Tayar",
           "location": "",
-          "quantity": 343,
+          "quantity": 339,
           "cost": 0.65,
           "price": 10
         },
@@ -59944,7 +59973,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 681,
+          "quantity": 679,
           "cost": 0.65,
           "price": 7
         }
@@ -59999,7 +60028,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 597,
+          "quantity": 593,
           "cost": 1.65,
           "price": 10
         }
