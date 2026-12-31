@@ -13780,15 +13780,15 @@
           "items": []
         },
         "2026-12-31": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 156,
+              "netSales": 156,
+              "cost": 152,
+              "grossProfit": 4,
+              "quantity": 2
             },
             {
               "key": "sport_rim",
@@ -13808,18 +13808,59 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 70,
+              "netSales": 66.3,
+              "cost": 3.3,
+              "grossProfit": 63,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 27.78,
+              "cost": 0,
+              "grossProfit": 27.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 18.52,
+              "cost": 0,
+              "grossProfit": 18.52
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 2,
+              "sales": 156,
+              "netSales": 156,
+              "cost": 152,
+              "grossProfit": 4
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
+              "cost": 3.3,
+              "grossProfit": 16.7
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:06:17.888Z"
+      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
     },
     "SR": {
       "days": {
@@ -24963,7 +25004,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:06:17.888Z"
+      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
     },
     "ST": {
       "days": {
@@ -32942,7 +32983,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:06:17.888Z"
+      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
     },
     "SK": {
       "days": {
@@ -38782,7 +38823,7 @@
           "items": []
         },
         "2026-12-31": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -38810,18 +38851,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 30,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:06:17.888Z"
+      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
     },
     "KM": {
       "days": {
@@ -40728,8 +40780,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:06:17.888Z"
+      "lastCollectedAt": "2026-12-31T02:13:27.586Z"
     }
   },
-  "updatedAt": "2026-12-31T02:06:17.888Z"
+  "updatedAt": "2026-12-31T02:13:27.586Z"
 }
