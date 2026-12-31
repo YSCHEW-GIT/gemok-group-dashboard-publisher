@@ -13780,15 +13780,15 @@
           "items": []
         },
         "2026-12-31": {
-          "documents": 6,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 496,
-              "netSales": 496,
-              "cost": 352,
-              "grossProfit": 144,
-              "quantity": 3
+              "sales": 1576,
+              "netSales": 1576,
+              "cost": 1388,
+              "grossProfit": 188,
+              "quantity": 7
             },
             {
               "key": "sport_rim",
@@ -13808,11 +13808,11 @@
             },
             {
               "key": "other",
-              "sales": 120,
-              "netSales": 112.6,
-              "cost": 4.95,
-              "grossProfit": 107.65,
-              "quantity": 11
+              "sales": 230,
+              "netSales": 217.42,
+              "cost": 11.55,
+              "grossProfit": 205.87,
+              "quantity": 20
             }
           ],
           "items": [
@@ -13820,21 +13820,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 2,
+              "sales": 30,
+              "netSales": 27.78,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 27.78
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
-              "sales": 30,
-              "netSales": 27.78,
+              "quantity": 8,
+              "sales": 70,
+              "netSales": 64.82,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 64.82
             },
             {
               "category": "other",
@@ -13865,6 +13865,16 @@
               "netSales": 206,
               "cost": 152,
               "grossProfit": 54
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY196016CR1-26",
+              "itemName": "TOYO 195/60/16 PROXES CR1 89H MY (2026)",
+              "quantity": 4,
+              "sales": 1080,
+              "netSales": 1080,
+              "cost": 1036,
+              "grossProfit": 44
             },
             {
               "category": "passenger_tire",
@@ -13980,11 +13990,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 3,
-              "sales": 20,
-              "netSales": 20,
-              "cost": 4.95,
-              "grossProfit": 15.05
+              "quantity": 7,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 11.55,
+              "grossProfit": 48.45
             },
             {
               "category": "foreman_item",
@@ -14000,7 +14010,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:22:49.388Z"
+      "lastCollectedAt": "2026-12-31T03:29:00.301Z"
     },
     "SR": {
       "days": {
@@ -25235,7 +25245,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:22:49.388Z"
+      "lastCollectedAt": "2026-12-31T03:29:00.301Z"
     },
     "ST": {
       "days": {
@@ -33245,7 +33255,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:22:49.388Z"
+      "lastCollectedAt": "2026-12-31T03:29:00.301Z"
     },
     "SK": {
       "days": {
@@ -39185,7 +39195,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:22:49.388Z"
+      "lastCollectedAt": "2026-12-31T03:29:00.301Z"
     },
     "KM": {
       "days": {
@@ -41092,8 +41102,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T03:16:36.904Z"
+      "lastCollectedAt": "2026-12-31T03:29:00.301Z"
     }
   },
-  "updatedAt": "2026-12-31T03:22:49.388Z"
+  "updatedAt": "2026-12-31T03:29:00.301Z"
 }
