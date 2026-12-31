@@ -13800,11 +13800,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 655,
-              "netSales": 655,
-              "cost": 373.5,
-              "grossProfit": 281.5,
-              "quantity": 4
+              "sales": 775,
+              "netSales": 775,
+              "cost": 415.5,
+              "grossProfit": 359.5,
+              "quantity": 6
             },
             {
               "key": "other",
@@ -13858,6 +13858,26 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "PAFTYTEST31120",
+              "itemName": "TOYOTA AIR FILTER ESTIMA/ACR50 (17801-31120)",
+              "quantity": 1,
+              "sales": 65,
+              "netSales": 65,
+              "cost": 25,
+              "grossProfit": 40
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAFCTYTNCP93",
+              "itemName": "CABIN AIRCOND FILTER TYT VIOS NCP93 / CAMRY (87139-30040)",
+              "quantity": 1,
+              "sales": 55,
+              "netSales": 55,
+              "cost": 17,
+              "grossProfit": 38
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "POFTYTE2",
               "itemName": "TOYOTA OIL FILTER YZZE2",
               "quantity": 1,
@@ -13900,7 +13920,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:40:14.227Z"
+      "lastCollectedAt": "2026-12-31T02:53:06.984Z"
     },
     "SR": {
       "days": {
@@ -25005,14 +25025,14 @@
           ]
         },
         "2026-12-31": {
-          "documents": 1,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 312,
-              "netSales": 312,
+              "sales": 382,
+              "netSales": 382,
               "cost": 308,
-              "grossProfit": 4,
+              "grossProfit": 74,
               "quantity": 4
             },
             {
@@ -25033,43 +25053,63 @@
             },
             {
               "key": "other",
-              "sales": 110,
-              "netSales": 110,
-              "cost": 6.6,
-              "grossProfit": 103.4,
-              "quantity": 9
+              "sales": 560,
+              "netSales": 560,
+              "cost": 340.12,
+              "grossProfit": 219.88,
+              "quantity": 18
             }
           ],
           "items": [
             {
               "category": "other",
+              "itemCode": "SSD2TYTVS08",
+              "itemName": "D2 SPORT SPRING TYT VIOS 08",
+              "quantity": 1,
+              "sales": 360,
+              "netSales": 360,
+              "cost": 283.52,
+              "grossProfit": 76.48
+            },
+            {
+              "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 3,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 4,
+              "quantity": 8,
               "sales": 40,
               "netSales": 40,
               "cost": 0,
               "grossProfit": 40
             },
             {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "ADJUST CAMBER",
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 50,
+              "grossProfit": 10
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 4,
-              "sales": 312,
-              "netSales": 312,
+              "sales": 382,
+              "netSales": 382,
               "cost": 308,
-              "grossProfit": 4
+              "grossProfit": 74
             },
             {
               "category": "other",
@@ -25085,7 +25125,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:46:55.268Z"
+      "lastCollectedAt": "2026-12-31T02:53:06.984Z"
     },
     "ST": {
       "days": {
@@ -33025,7 +33065,7 @@
           "items": []
         },
         "2026-12-31": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -33053,18 +33093,29 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 30,
+              "quantity": 1
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:46:55.268Z"
+      "lastCollectedAt": "2026-12-31T02:53:06.984Z"
     },
     "SK": {
       "days": {
@@ -38974,7 +39025,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:46:55.268Z"
+      "lastCollectedAt": "2026-12-31T02:53:06.984Z"
     },
     "KM": {
       "days": {
@@ -40881,8 +40932,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T02:46:55.268Z"
+      "lastCollectedAt": "2026-12-31T02:53:06.984Z"
     }
   },
-  "updatedAt": "2026-12-31T02:46:55.268Z"
+  "updatedAt": "2026-12-31T02:53:06.984Z"
 }
