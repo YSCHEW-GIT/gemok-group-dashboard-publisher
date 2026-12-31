@@ -14180,7 +14180,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T08:09:38.737Z"
+      "lastCollectedAt": "2026-12-31T08:15:27.514Z"
     },
     "SR": {
       "days": {
@@ -25625,7 +25625,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T08:09:38.737Z"
+      "lastCollectedAt": "2026-12-31T08:15:27.514Z"
     },
     "ST": {
       "days": {
@@ -33785,7 +33785,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T08:09:38.737Z"
+      "lastCollectedAt": "2026-12-31T08:15:27.514Z"
     },
     "SK": {
       "days": {
@@ -39765,7 +39765,7 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T08:09:38.737Z"
+      "lastCollectedAt": "2026-12-31T08:15:27.514Z"
     },
     "KM": {
       "days": {
@@ -41633,15 +41633,15 @@
           ]
         },
         "2026-12-31": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2274,
-              "netSales": 2274,
-              "cost": 2274,
-              "grossProfit": 0,
-              "quantity": 12
+              "sales": 2410,
+              "netSales": 2410,
+              "cost": 2426,
+              "grossProfit": -16,
+              "quantity": 14
             },
             {
               "key": "sport_rim",
@@ -41653,19 +41653,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 320,
-              "netSales": 320,
-              "cost": 120,
-              "grossProfit": 200,
-              "quantity": 2
+              "sales": 430,
+              "netSales": 430,
+              "cost": 165,
+              "grossProfit": 265,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 945,
-              "netSales": 945,
-              "cost": 249.4,
-              "grossProfit": 695.6,
-              "quantity": 46
+              "sales": 1015,
+              "netSales": 1015,
+              "cost": 252.7,
+              "grossProfit": 762.3,
+              "quantity": 51
             }
           ],
           "items": [
@@ -41703,21 +41703,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 6,
-              "sales": 90,
-              "netSales": 90,
+              "quantity": 7,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 120
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 16,
-              "sales": 80,
-              "netSales": 80,
+              "quantity": 18,
+              "sales": 100,
+              "netSales": 100,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 100
             },
             {
               "category": "foreman_item",
@@ -41738,6 +41738,16 @@
               "netSales": 206,
               "cost": 170,
               "grossProfit": 36
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 2,
+              "sales": 136,
+              "netSales": 136,
+              "cost": 152,
+              "grossProfit": -16
             },
             {
               "category": "passenger_tire",
@@ -41771,6 +41781,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "PABMTYT08",
+              "itemName": "ABSORBER MOUNTING FRT TYT VIOS 08",
+              "quantity": 1,
+              "sales": 110,
+              "netSales": 110,
+              "cost": 45,
+              "grossProfit": 65
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "NSKBRAKEPADRR",
               "itemName": "DP BRAKE PAD RR S70",
               "quantity": 1,
@@ -41793,11 +41813,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 16,
-              "sales": 160,
-              "netSales": 160,
-              "cost": 26.4,
-              "grossProfit": 133.6
+              "quantity": 18,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 29.7,
+              "grossProfit": 150.3
             },
             {
               "category": "other",
@@ -41823,8 +41843,8 @@
         }
       },
       "backfillCompletedAt": "2026-11-30T16:06:03.093Z",
-      "lastCollectedAt": "2026-12-31T08:09:38.737Z"
+      "lastCollectedAt": "2026-12-31T08:15:27.514Z"
     }
   },
-  "updatedAt": "2026-12-31T08:09:38.737Z"
+  "updatedAt": "2026-12-31T08:15:27.514Z"
 }
