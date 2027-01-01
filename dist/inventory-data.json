@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2027-01-01T05:18:06.750Z",
+  "updatedAt": "2027-01-01T06:28:08.420Z",
   "stores": [
     {
       "code": "SI",
@@ -29,15 +29,15 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 224,
-      "quantity": 2256,
-      "stockValue": 411890.8600000001
+      "quantity": 2254,
+      "stockValue": 412762.8600000001
     },
     {
       "key": "sport-rim",
       "name": "Sport Rim",
-      "sku": 414,
-      "quantity": 704,
-      "stockValue": 425751.25999999995
+      "sku": 413,
+      "quantity": 703,
+      "stockValue": 425001.25999999995
     },
     {
       "key": "absorber",
@@ -71,8 +71,8 @@
       "key": "brake-pad",
       "name": "Brake pad",
       "sku": 76,
-      "quantity": 258,
-      "stockValue": 12760.349999999999
+      "quantity": 257,
+      "stockValue": 12705.949999999997
     },
     {
       "key": "brake-pump",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 100,
-      "quantity": 2452,
-      "stockValue": 183376.15999999995
+      "quantity": 2450,
+      "stockValue": 183200.15999999995
     },
     {
       "key": "oil-filter",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 681,
-      "quantity": 3788.5,
-      "stockValue": 121850.54999999993
+      "quantity": 3786.5,
+      "stockValue": 121807.54999999993
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 888,
-      "quantity": 2065,
-      "stockValue": 200270.75
+      "sku": 889,
+      "quantity": 2066,
+      "stockValue": 200470.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 11260,
-      "stockValue": 63766.74
+      "quantity": 11249,
+      "stockValue": 63651.340000000004
     },
     {
       "key": "non-stock-item",
@@ -1667,6 +1667,15 @@
           "quantity": 4,
           "cost": 451,
           "price": 0
+        },
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 4,
+          "cost": 424,
+          "price": 474
         }
       ]
     },
@@ -2344,7 +2353,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 10,
+          "quantity": 8,
           "cost": 140,
           "price": 0
         }
@@ -2555,15 +2564,6 @@
       "name": "LANDSAIL 195/55/15 RS009 85V TH (2026)",
       "spec": "0",
       "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 4,
-          "cost": 136,
-          "price": 155
-        },
         {
           "rowKey": "default#1",
           "store": "SI",
@@ -11127,25 +11127,6 @@
       ]
     },
     {
-      "code": "SR15741ET35-HBML-RGD2",
-      "groupKey": "sport-rim",
-      "groupName": "Sport Rim",
-      "brand": "",
-      "name": "SPORT RIM 15X7 4X100 ET35 HYPER BLACK MACHINE LIP (RGD2)",
-      "spec": "0",
-      "stockRows": [
-        {
-          "rowKey": "default#1",
-          "store": "KM",
-          "company": "Bagus Tayar",
-          "location": "",
-          "quantity": 1,
-          "cost": 750,
-          "price": 588
-        }
-      ]
-    },
-    {
       "code": "SR15741ET35-LG-SSR",
       "groupKey": "sport-rim",
       "groupName": "Sport Rim",
@@ -18459,7 +18440,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 4,
           "cost": 54.4,
           "price": 140
         }
@@ -21321,7 +21302,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 56,
           "price": 120
         }
@@ -22162,7 +22143,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 120,
           "price": 220
         }
@@ -24223,7 +24204,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 3,
+          "quantity": 2,
           "cost": 15,
           "price": 45
         }
@@ -25296,7 +25277,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 6,
+          "quantity": 5,
           "cost": 28,
           "price": 40
         }
@@ -54668,6 +54649,25 @@
       ]
     },
     {
+      "code": "US2712674",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6JJ PCD 100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US2722114",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -56200,7 +56200,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 75,
+          "quantity": 74,
           "cost": 3.5,
           "price": 35
         }
@@ -57087,7 +57087,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 18,
+          "quantity": 17,
           "cost": 40,
           "price": 130
         }
@@ -57378,7 +57378,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 8,
           "cost": 40,
           "price": 150
         },
@@ -59007,7 +59007,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 14,
+          "quantity": 13,
           "cost": 12,
           "price": 100
         },
@@ -59043,7 +59043,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 9,
+          "quantity": 8,
           "cost": 12,
           "price": 100
         }
@@ -60117,7 +60117,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 677,
+          "quantity": 675,
           "cost": 0.65,
           "price": 7
         }
@@ -60136,7 +60136,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 88,
+          "quantity": 84,
           "cost": 1.65,
           "price": 10
         },
