@@ -9,10 +9,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 6927.98,
-              "netSales": 6927.98,
+              "sales": 7047.69,
+              "netSales": 7047.69,
               "cost": 6469,
-              "grossProfit": 458.98,
+              "grossProfit": 578.69,
               "quantity": 34
             },
             {
@@ -33,10 +33,10 @@
             },
             {
               "key": "other",
-              "sales": 1082.29,
-              "netSales": 1044.92,
+              "sales": 962.58,
+              "netSales": 934.09,
               "cost": 124.8,
-              "grossProfit": 920.12,
+              "grossProfit": 809.29,
               "quantity": 118
             }
           ],
@@ -106,20 +106,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 12,
-              "sales": 209.51,
-              "netSales": 193.97,
+              "sales": 149.65,
+              "netSales": 138.55,
               "cost": 0,
-              "grossProfit": 193.97
+              "grossProfit": 138.55
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 44,
-              "sales": 219.45,
-              "netSales": 203.17,
+              "sales": 159.6,
+              "netSales": 147.76,
               "cost": 0,
-              "grossProfit": 203.17
+              "grossProfit": 147.76
             },
             {
               "category": "other",
@@ -176,20 +176,20 @@
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 2,
-              "sales": 155.6,
-              "netSales": 155.6,
+              "sales": 205.47,
+              "netSales": 205.47,
               "cost": 152,
-              "grossProfit": 3.6
+              "grossProfit": 53.47
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPLS195515RS009-26",
               "itemName": "LANDSAIL 195/55/15 RS009 85V TH (2026)",
               "quantity": 4,
-              "sales": 618.39,
-              "netSales": 618.39,
+              "sales": 688.21,
+              "netSales": 688.21,
               "cost": 540,
-              "grossProfit": 78.39
+              "grossProfit": 148.21
             },
             {
               "category": "passenger_tire",
@@ -216,20 +216,20 @@
               "itemCode": "TPCT195515CC7",
               "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V CN (2026)",
               "quantity": 4,
-              "sales": 859.76,
-              "netSales": 859.76,
+              "sales": 859.77,
+              "netSales": 859.77,
               "cost": 876,
-              "grossProfit": -16.24
+              "grossProfit": -16.23
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT216017UX7-26",
               "itemName": "CONTINENTAL 215/60/17 ULTRA CONTACT UX7 96H FR CN (2026)",
               "quantity": 4,
-              "sales": 1944.94,
-              "netSales": 1944.94,
+              "sales": 1944.95,
+              "netSales": 1944.95,
               "cost": 1808,
-              "grossProfit": 136.94
+              "grossProfit": 136.95
             },
             {
               "category": "foreman_item",
@@ -445,7 +445,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T05:09:33.699Z"
+      "lastCollectedAt": "2027-01-01T05:21:09.205Z"
     },
     "SK": {
       "days": {
@@ -489,7 +489,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T05:09:33.699Z"
+      "lastCollectedAt": "2027-01-01T05:21:09.205Z"
     },
     "KM": {
       "days": {
@@ -514,19 +514,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 180,
-              "netSales": 180,
-              "cost": 0,
-              "grossProfit": 180,
-              "quantity": 1
+              "sales": 360,
+              "netSales": 360,
+              "cost": 77,
+              "grossProfit": 283,
+              "quantity": 3
             },
             {
               "key": "other",
-              "sales": 540,
-              "netSales": 540,
-              "cost": 124.2,
-              "grossProfit": 415.8,
-              "quantity": 44
+              "sales": 630,
+              "netSales": 630,
+              "cost": 131.2,
+              "grossProfit": 498.8,
+              "quantity": 46
             }
           ],
           "items": [
@@ -661,6 +661,16 @@
               "grossProfit": 76
             },
             {
+              "category": "foreman_item",
+              "itemCode": "PABMTGMYVI",
+              "itemName": "DHS ABSORBER MOUNTING ALZA/MYVI FRT",
+              "quantity": 2,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 77,
+              "grossProfit": 103
+            },
+            {
               "category": "other",
               "itemCode": "XFLHUB",
               "itemName": "FLANGE HUB 54 RED",
@@ -699,12 +709,22 @@
               "netSales": 80,
               "cost": 16.5,
               "grossProfit": 63.5
+            },
+            {
+              "category": "other",
+              "itemCode": "MNC019",
+              "itemName": "CAMBER NUT PERODUA/PROTON",
+              "quantity": 2,
+              "sales": 90,
+              "netSales": 90,
+              "cost": 7,
+              "grossProfit": 83
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T05:09:33.699Z"
+      "lastCollectedAt": "2027-01-01T05:21:09.205Z"
     },
     "SR": {
       "days": {
@@ -748,12 +768,12 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T05:09:33.699Z"
+      "lastCollectedAt": "2027-01-01T05:21:09.205Z"
     },
     "ST": {
       "days": {
         "2027-01-01": {
-          "documents": 9,
+          "documents": 11,
           "categories": [
             {
               "key": "passenger_tire",
@@ -765,30 +785,40 @@
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 588,
+              "netSales": 588,
+              "cost": 751,
+              "grossProfit": -163,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
-              "sales": 2110,
-              "netSales": 2110,
-              "cost": 802.5,
-              "grossProfit": 1307.5,
-              "quantity": 17
+              "sales": 2350,
+              "netSales": 2350,
+              "cost": 929,
+              "grossProfit": 1421,
+              "quantity": 19
             },
             {
               "key": "other",
-              "sales": 1772,
-              "netSales": 1772,
-              "cost": 1381.2,
-              "grossProfit": 390.8,
-              "quantity": 36
+              "sales": 1882,
+              "netSales": 1882,
+              "cost": 1387.8,
+              "grossProfit": 494.2,
+              "quantity": 45
             }
           ],
           "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "SR157041ET35-WT-CE28",
+              "itemName": "SPORT RIM 15X7.0 4X100 ET35 WHITE PROCE570A05 (CE28)",
+              "quantity": 1,
+              "sales": 588,
+              "netSales": 588,
+              "cost": 751,
+              "grossProfit": -163
+            },
             {
               "category": "other",
               "itemCode": "PATCH",
@@ -803,21 +833,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 5,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 16,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 20,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 80
             },
             {
               "category": "passenger_tire",
@@ -921,6 +951,16 @@
             },
             {
               "category": "foreman_item",
+              "itemCode": "POFCMHD",
+              "itemName": "OIL FILTER HONDA 15400-RAF-003",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 8.5,
+              "grossProfit": -8.5
+            },
+            {
+              "category": "foreman_item",
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
@@ -928,6 +968,16 @@
               "netSales": 180,
               "cost": 100,
               "grossProfit": 80
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL0W20Q9000",
+              "itemName": "TOTAL 0W20 QUART 9000 FULLY SYNTHETIC 4LT ENG OIL",
+              "quantity": 1,
+              "sales": 240,
+              "netSales": 240,
+              "cost": 118,
+              "grossProfit": 122
             },
             {
               "category": "foreman_item",
@@ -1003,11 +1053,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
-              "cost": 9.9,
-              "grossProfit": 50.1
+              "quantity": 10,
+              "sales": 100,
+              "netSales": 100,
+              "cost": 16.5,
+              "grossProfit": 83.5
             },
             {
               "category": "other",
@@ -1043,8 +1093,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T05:09:33.699Z"
+      "lastCollectedAt": "2027-01-01T05:21:09.205Z"
     }
   },
-  "updatedAt": "2027-01-01T05:09:33.699Z"
+  "updatedAt": "2027-01-01T05:21:09.205Z"
 }
