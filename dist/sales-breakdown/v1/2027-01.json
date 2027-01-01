@@ -445,7 +445,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T04:56:21.357Z"
+      "lastCollectedAt": "2027-01-01T05:02:57.031Z"
     },
     "SK": {
       "days": {
@@ -489,44 +489,44 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T04:56:21.357Z"
+      "lastCollectedAt": "2027-01-01T05:02:57.031Z"
     },
     "KM": {
       "days": {
         "2027-01-01": {
-          "documents": 4,
+          "documents": 5,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1642,
-              "netSales": 1642,
-              "cost": 1566,
-              "grossProfit": 76,
-              "quantity": 14
+              "sales": 2262,
+              "netSales": 2262,
+              "cost": 2110,
+              "grossProfit": 152,
+              "quantity": 18
             },
             {
               "key": "sport_rim",
-              "sales": 826,
-              "netSales": 826,
-              "cost": 1200,
-              "grossProfit": -374,
-              "quantity": 2
+              "sales": 1414,
+              "netSales": 1414,
+              "cost": 2030,
+              "grossProfit": -616,
+              "quantity": 3
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 180,
+              "netSales": 180,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 180,
+              "quantity": 1
             },
             {
               "key": "other",
-              "sales": 570,
-              "netSales": 570,
-              "cost": 117.6,
-              "grossProfit": 452.4,
-              "quantity": 35
+              "sales": 680,
+              "netSales": 680,
+              "cost": 124.2,
+              "grossProfit": 555.8,
+              "quantity": 44
             }
           ],
           "items": [
@@ -551,24 +551,44 @@
               "grossProfit": -312
             },
             {
+              "category": "sport_rim",
+              "itemCode": "SR15741ET28-DB-TE37",
+              "itemName": "SPORT RIM 15X7 4X100 ET28 DARK BROWN (TE37)",
+              "quantity": 1,
+              "sales": 588,
+              "netSales": 588,
+              "cost": 830,
+              "grossProfit": -242
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 5,
+              "sales": 90,
+              "netSales": 90,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 90
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 14,
-              "sales": 80,
-              "netSales": 80,
+              "quantity": 18,
+              "sales": 120,
+              "netSales": 120,
               "cost": 0,
-              "grossProfit": 80
+              "grossProfit": 120
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 0,
+              "grossProfit": 180
             },
             {
               "category": "passenger_tire",
@@ -611,6 +631,16 @@
               "grossProfit": 36
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPLS195515RS009-26",
+              "itemName": "LANDSAIL 195/55/15 RS009 85V TH (2026)",
+              "quantity": 4,
+              "sales": 620,
+              "netSales": 620,
+              "cost": 544,
+              "grossProfit": 76
+            },
+            {
               "category": "other",
               "itemCode": "XFLHUB",
               "itemName": "FLANGE HUB 54 RED",
@@ -634,11 +664,11 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 14,
-              "sales": 140,
-              "netSales": 140,
-              "cost": 23.1,
-              "grossProfit": 116.9
+              "quantity": 18,
+              "sales": 180,
+              "netSales": 180,
+              "cost": 29.7,
+              "grossProfit": 150.3
             },
             {
               "category": "other",
@@ -654,7 +684,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T04:56:21.357Z"
+      "lastCollectedAt": "2027-01-01T05:02:57.031Z"
     },
     "SR": {
       "days": {
@@ -698,20 +728,20 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T04:56:21.357Z"
+      "lastCollectedAt": "2027-01-01T05:02:57.031Z"
     },
     "ST": {
       "days": {
         "2027-01-01": {
-          "documents": 8,
+          "documents": 9,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2516,
-              "netSales": 2516,
-              "cost": 2556,
-              "grossProfit": -40,
-              "quantity": 12
+              "sales": 3518,
+              "netSales": 3518,
+              "cost": 3280,
+              "grossProfit": 238,
+              "quantity": 16
             },
             {
               "key": "sport_rim",
@@ -731,11 +761,11 @@
             },
             {
               "key": "other",
-              "sales": 1822,
-              "netSales": 1822,
+              "sales": 1772,
+              "netSales": 1772,
               "cost": 1381.2,
-              "grossProfit": 440.8,
-              "quantity": 31
+              "grossProfit": 390.8,
+              "quantity": 36
             }
           ],
           "items": [
@@ -753,21 +783,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 5,
+              "sales": 30,
+              "netSales": 30,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 30
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 12,
-              "sales": 60,
-              "netSales": 60,
+              "quantity": 16,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 40
             },
             {
               "category": "passenger_tire",
@@ -784,10 +814,20 @@
               "itemCode": "TPYH195016V701-26",
               "itemName": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 JP (2026)",
               "quantity": 2,
-              "sales": 536,
-              "netSales": 536,
+              "sales": 586,
+              "netSales": 586,
               "cost": 526,
-              "grossProfit": 10
+              "grossProfit": 60
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPGT204516V1-2026",
+              "itemName": "GITI 205/45/16 COMFORT 228V1 87H XL",
+              "quantity": 4,
+              "sales": 952,
+              "netSales": 952,
+              "cost": 724,
+              "grossProfit": 228
             },
             {
               "category": "passenger_tire",
@@ -983,8 +1023,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T04:56:21.357Z"
+      "lastCollectedAt": "2027-01-01T05:02:57.031Z"
     }
   },
-  "updatedAt": "2027-01-01T04:56:21.357Z"
+  "updatedAt": "2027-01-01T05:02:57.031Z"
 }
