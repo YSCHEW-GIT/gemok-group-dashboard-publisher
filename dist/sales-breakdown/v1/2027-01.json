@@ -445,7 +445,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T06:44:24.627Z"
+      "lastCollectedAt": "2027-01-01T06:51:00.711Z"
     },
     "SK": {
       "days": {
@@ -489,7 +489,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T06:44:24.627Z"
+      "lastCollectedAt": "2027-01-01T06:51:00.711Z"
     },
     "KM": {
       "days": {
@@ -774,7 +774,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T06:44:24.627Z"
+      "lastCollectedAt": "2027-01-01T06:51:00.711Z"
     },
     "SR": {
       "days": {
@@ -818,20 +818,20 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T06:44:24.627Z"
+      "lastCollectedAt": "2027-01-01T06:51:00.711Z"
     },
     "ST": {
       "days": {
         "2027-01-01": {
-          "documents": 12,
+          "documents": 13,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4380,
-              "netSales": 4380,
-              "cost": 4026,
-              "grossProfit": 354,
-              "quantity": 20
+              "sales": 5020,
+              "netSales": 5020,
+              "cost": 4582,
+              "grossProfit": 438,
+              "quantity": 24
             },
             {
               "key": "sport_rim",
@@ -851,11 +851,11 @@
             },
             {
               "key": "other",
-              "sales": 2115,
-              "netSales": 2115,
-              "cost": 1447.2,
-              "grossProfit": 667.8,
-              "quantity": 60
+              "sales": 2213,
+              "netSales": 2213,
+              "cost": 1449.8,
+              "grossProfit": 763.2,
+              "quantity": 69
             }
           ],
           "items": [
@@ -893,21 +893,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 8,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 9,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 24,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 28,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 80
             },
             {
               "category": "passenger_tire",
@@ -928,6 +928,16 @@
               "netSales": 586,
               "cost": 526,
               "grossProfit": 60
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPTY176514CR1",
+              "itemName": "TOYO 175/65/14 PXCR1 MSIA 82H (2026)",
+              "quantity": 4,
+              "sales": 640,
+              "netSales": 640,
+              "cost": 556,
+              "grossProfit": 84
             },
             {
               "category": "passenger_tire",
@@ -1183,11 +1193,11 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "TUBELESS VALVE RUBBER",
-              "quantity": 8,
-              "sales": 42,
-              "netSales": 42,
-              "cost": 5.2,
-              "grossProfit": 36.8
+              "quantity": 12,
+              "sales": 70,
+              "netSales": 70,
+              "cost": 7.8,
+              "grossProfit": 62.2
             },
             {
               "category": "other",
@@ -1243,8 +1253,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T06:44:24.627Z"
+      "lastCollectedAt": "2027-01-01T06:51:00.711Z"
     }
   },
-  "updatedAt": "2027-01-01T06:44:24.627Z"
+  "updatedAt": "2027-01-01T06:51:00.711Z"
 }
