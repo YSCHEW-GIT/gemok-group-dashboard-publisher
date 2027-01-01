@@ -445,7 +445,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T07:04:22.214Z"
+      "lastCollectedAt": "2027-01-01T07:10:58.810Z"
     },
     "SK": {
       "days": {
@@ -489,7 +489,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T07:04:22.214Z"
+      "lastCollectedAt": "2027-01-01T07:10:58.810Z"
     },
     "KM": {
       "days": {
@@ -774,7 +774,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T07:04:22.214Z"
+      "lastCollectedAt": "2027-01-01T07:10:58.810Z"
     },
     "SR": {
       "days": {
@@ -818,20 +818,20 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T07:04:22.214Z"
+      "lastCollectedAt": "2027-01-01T07:10:58.810Z"
     },
     "ST": {
       "days": {
         "2027-01-01": {
-          "documents": 14,
+          "documents": 15,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 5020,
-              "netSales": 5020,
-              "cost": 4582,
-              "grossProfit": 438,
-              "quantity": 24
+              "sales": 6916,
+              "netSales": 6916,
+              "cost": 6278,
+              "grossProfit": 638,
+              "quantity": 28
             },
             {
               "key": "sport_rim",
@@ -855,7 +855,7 @@
               "netSales": 2243,
               "cost": 1449.8,
               "grossProfit": 793.2,
-              "quantity": 70
+              "quantity": 75
             }
           ],
           "items": [
@@ -893,7 +893,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 10,
+              "quantity": 11,
               "sales": 90,
               "netSales": 90,
               "cost": 0,
@@ -903,7 +903,7 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 28,
+              "quantity": 32,
               "sales": 80,
               "netSales": 80,
               "cost": 0,
@@ -968,6 +968,16 @@
               "netSales": 446,
               "cost": 466,
               "grossProfit": -20
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT215518UX7-26",
+              "itemName": "CONTINENTAL 215/55/18 ULTRACONTACT UX7 XL FR 99V (2026)",
+              "quantity": 4,
+              "sales": 1896,
+              "netSales": 1896,
+              "cost": 1696,
+              "grossProfit": 200
             },
             {
               "category": "passenger_tire",
@@ -1253,8 +1263,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T07:04:22.214Z"
+      "lastCollectedAt": "2027-01-01T07:10:58.810Z"
     }
   },
-  "updatedAt": "2027-01-01T07:04:22.214Z"
+  "updatedAt": "2027-01-01T07:10:58.810Z"
 }
