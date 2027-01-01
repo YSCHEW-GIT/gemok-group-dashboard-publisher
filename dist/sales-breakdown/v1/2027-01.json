@@ -5,7 +5,7 @@
     "SI": {
       "days": {
         "2027-01-01": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
@@ -25,26 +25,67 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 300,
+              "netSales": 300,
+              "cost": 172.5,
+              "grossProfit": 127.5,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 70,
+              "netSales": 64.82,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 64.82,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 27.78,
+              "cost": 0,
+              "grossProfit": 27.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "POFTYTE2",
+              "itemName": "TOYOTA OIL FILTER YZZE2",
+              "quantity": 1,
+              "sales": 0,
+              "netSales": 0,
+              "cost": 6.5,
+              "grossProfit": -6.5
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "OETL5W40Q9000",
+              "itemName": "TOTAL 5W40 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
+              "quantity": 1,
+              "sales": 300,
+              "netSales": 300,
+              "cost": 166,
+              "grossProfit": 134
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T01:43:33.843Z"
+      "lastCollectedAt": "2027-01-01T01:55:08.996Z"
     },
     "SK": {
       "days": {
@@ -88,7 +129,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T01:43:33.843Z"
+      "lastCollectedAt": "2027-01-01T01:55:08.996Z"
     },
     "KM": {
       "days": {
@@ -132,7 +173,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T01:43:33.843Z"
+      "lastCollectedAt": "2027-01-01T01:55:08.996Z"
     },
     "SR": {
       "days": {
@@ -176,7 +217,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T01:43:33.843Z"
+      "lastCollectedAt": "2027-01-01T01:55:08.996Z"
     },
     "ST": {
       "days": {
@@ -220,8 +261,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T01:43:33.843Z"
+      "lastCollectedAt": "2027-01-01T01:55:08.996Z"
     }
   },
-  "updatedAt": "2027-01-01T01:43:33.843Z"
+  "updatedAt": "2027-01-01T01:55:08.996Z"
 }
