@@ -5,15 +5,15 @@
     "SI": {
       "days": {
         "2027-01-01": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2458.22,
-              "netSales": 2458.22,
-              "cost": 2532,
-              "grossProfit": -73.78,
-              "quantity": 15
+              "sales": 2530.69,
+              "netSales": 2530.69,
+              "cost": 2582,
+              "grossProfit": -51.31,
+              "quantity": 16
             },
             {
               "key": "sport_rim",
@@ -25,19 +25,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 858.21,
-              "netSales": 858.21,
+              "sales": 869.55,
+              "netSales": 869.55,
               "cost": 464.5,
-              "grossProfit": 393.71,
+              "grossProfit": 405.05,
               "quantity": 8
             },
             {
               "key": "other",
-              "sales": 493.57,
-              "netSales": 466.93,
+              "sales": 509.76,
+              "netSales": 482.38,
               "cost": 23.1,
-              "grossProfit": 443.83,
-              "quantity": 38
+              "grossProfit": 459.28,
+              "quantity": 39
             }
           ],
           "items": [
@@ -46,60 +46,80 @@
               "itemCode": "UT185516",
               "itemName": "USED TIRE 185/55/16",
               "quantity": 1,
-              "sales": 59.19,
-              "netSales": 59.19,
+              "sales": 59.97,
+              "netSales": 59.97,
               "cost": 0,
-              "grossProfit": 59.19
+              "grossProfit": 59.97
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "UT176514",
+              "itemName": "USED TIRE 175/65/14",
+              "quantity": 1,
+              "sales": 39.98,
+              "netSales": 39.98,
+              "cost": 50,
+              "grossProfit": -10.02
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 6,
-              "sales": 177.72,
-              "netSales": 164.4,
+              "sales": 179.94,
+              "netSales": 166.62,
               "cost": 0,
-              "grossProfit": 164.4
+              "grossProfit": 166.62
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 18,
-              "sales": 177.75,
-              "netSales": 164.43,
+              "sales": 179.91,
+              "netSales": 166.59,
               "cost": 0,
-              "grossProfit": 164.43
+              "grossProfit": 166.59
+            },
+            {
+              "category": "other",
+              "itemCode": "PATCH",
+              "itemName": "Patching",
+              "quantity": 1,
+              "sales": 10,
+              "netSales": 9.26,
+              "cost": 0,
+              "grossProfit": 9.26
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPHX165015CL01-26",
               "itemName": "HANMIX 165/50/15 CLASSIC CL01 72H CN (2026)",
               "quantity": 2,
-              "sales": 213.07,
-              "netSales": 213.07,
+              "sales": 215.89,
+              "netSales": 215.89,
               "cost": 192,
-              "grossProfit": 21.07
+              "grossProfit": 23.89
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT176514CC7-26",
               "itemName": "CONTINENTAL 175/65/14 COMFORT CONTACT CC7 82H CN (2026)",
               "quantity": 8,
-              "sales": 1404.7,
-              "netSales": 1404.7,
+              "sales": 1423.26,
+              "netSales": 1423.26,
               "cost": 1464,
-              "grossProfit": -59.3
+              "grossProfit": -40.74
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT195515CC7",
               "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V CN (2026)",
               "quantity": 4,
-              "sales": 781.26,
-              "netSales": 781.26,
+              "sales": 791.59,
+              "netSales": 791.59,
               "cost": 876,
-              "grossProfit": -94.74
+              "grossProfit": -84.41
             },
             {
               "category": "foreman_item",
@@ -116,76 +136,76 @@
               "itemCode": "PABLMVF",
               "itemName": "ABS LINK PERODUA MYVI FRONT LH",
               "quantity": 1,
-              "sales": 49.32,
-              "netSales": 49.32,
+              "sales": 49.97,
+              "netSales": 49.97,
               "cost": 20,
-              "grossProfit": 29.32
+              "grossProfit": 29.97
             },
             {
               "category": "foreman_item",
               "itemCode": "PABLMYFRH",
               "itemName": "ABS LINK PERODUA MYVI FRONT RH",
               "quantity": 1,
-              "sales": 49.32,
-              "netSales": 49.32,
+              "sales": 49.97,
+              "netSales": 49.97,
               "cost": 20,
-              "grossProfit": 29.32
+              "grossProfit": 29.97
             },
             {
               "category": "foreman_item",
               "itemCode": "PASCLAMYVILH",
               "itemName": "ASIMCO LOWER ARM PRD MYVI LH KT8022",
               "quantity": 1,
-              "sales": 192.36,
-              "netSales": 192.36,
+              "sales": 194.9,
+              "netSales": 194.9,
               "cost": 110,
-              "grossProfit": 82.36
+              "grossProfit": 84.9
             },
             {
               "category": "foreman_item",
               "itemCode": "PASCLAMYVIRH",
               "itemName": "ASIMCO LOWER ARM PRD MYVI RH KT8021",
               "quantity": 1,
-              "sales": 192.36,
-              "netSales": 192.36,
+              "sales": 194.9,
+              "netSales": 194.9,
               "cost": 110,
-              "grossProfit": 82.36
+              "grossProfit": 84.9
             },
             {
               "category": "foreman_item",
               "itemCode": "PSBMYVI",
               "itemName": "STABILIZER BUSH SILICONE MYVI",
               "quantity": 2,
-              "sales": 78.92,
-              "netSales": 78.92,
+              "sales": 79.96,
+              "netSales": 79.96,
               "cost": 32,
-              "grossProfit": 46.92
+              "grossProfit": 47.96
             },
             {
               "category": "foreman_item",
               "itemCode": "OETL5W40Q9000",
               "itemName": "TOTAL 5W40 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 295.93,
-              "netSales": 295.93,
+              "sales": 299.85,
+              "netSales": 299.85,
               "cost": 166,
-              "grossProfit": 129.93
+              "grossProfit": 133.85
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
-              "itemName": "Tubeless Valve-Steel",
+              "itemName": "TUBELESS VALVE-STEEL",
               "quantity": 14,
-              "sales": 138.1,
-              "netSales": 138.1,
+              "sales": 139.91,
+              "netSales": 139.91,
               "cost": 23.1,
-              "grossProfit": 115
+              "grossProfit": 116.81
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
+      "lastCollectedAt": "2027-01-01T02:31:31.589Z"
     },
     "SK": {
       "days": {
@@ -229,7 +249,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
+      "lastCollectedAt": "2027-01-01T02:31:31.589Z"
     },
     "KM": {
       "days": {
@@ -273,7 +293,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
+      "lastCollectedAt": "2027-01-01T02:31:31.589Z"
     },
     "SR": {
       "days": {
@@ -317,20 +337,20 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
+      "lastCollectedAt": "2027-01-01T02:31:31.589Z"
     },
     "ST": {
       "days": {
         "2027-01-01": {
-          "documents": 1,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 792,
+              "netSales": 792,
+              "cost": 872,
+              "grossProfit": -80,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -350,11 +370,11 @@
             },
             {
               "key": "other",
-              "sales": 10,
-              "netSales": 10,
-              "cost": 0,
-              "grossProfit": 10,
-              "quantity": 1
+              "sales": 120,
+              "netSales": 120,
+              "cost": 6.6,
+              "grossProfit": 113.4,
+              "quantity": 10
             }
           ],
           "items": [
@@ -367,13 +387,53 @@
               "netSales": 10,
               "cost": 0,
               "grossProfit": 10
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195515V701",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
+              "quantity": 4,
+              "sales": 792,
+              "netSales": 792,
+              "cost": 872,
+              "grossProfit": -80
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "TUBELESS VALVE-STEEL",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
+      "lastCollectedAt": "2027-01-01T02:31:31.589Z"
     }
   },
-  "updatedAt": "2027-01-01T02:24:22.987Z"
+  "updatedAt": "2027-01-01T02:31:31.589Z"
 }
