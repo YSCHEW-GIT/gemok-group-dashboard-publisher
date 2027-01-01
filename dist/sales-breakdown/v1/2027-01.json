@@ -5,15 +5,15 @@
     "SI": {
       "days": {
         "2027-01-01": {
-          "documents": 3,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1484.73,
-              "netSales": 1484.73,
-              "cost": 1656,
-              "grossProfit": -171.27,
-              "quantity": 10
+              "sales": 2458.22,
+              "netSales": 2458.22,
+              "cost": 2532,
+              "grossProfit": -73.78,
+              "quantity": 15
             },
             {
               "key": "sport_rim",
@@ -25,61 +25,81 @@
             },
             {
               "key": "foreman_item",
-              "sales": 787.65,
-              "netSales": 787.65,
+              "sales": 858.21,
+              "netSales": 858.21,
               "cost": 464.5,
-              "grossProfit": 323.15,
+              "grossProfit": 393.71,
               "quantity": 8
             },
             {
               "key": "other",
-              "sales": 309.62,
-              "netSales": 290.38,
-              "cost": 13.2,
-              "grossProfit": 277.18,
-              "quantity": 26
+              "sales": 493.57,
+              "netSales": 466.93,
+              "cost": 23.1,
+              "grossProfit": 443.83,
+              "quantity": 38
             }
           ],
           "items": [
             {
+              "category": "passenger_tire",
+              "itemCode": "UT185516",
+              "itemName": "USED TIRE 185/55/16",
+              "quantity": 1,
+              "sales": 59.19,
+              "netSales": 59.19,
+              "cost": 0,
+              "grossProfit": 59.19
+            },
+            {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 4,
-              "sales": 109.48,
-              "netSales": 100.6,
+              "quantity": 6,
+              "sales": 177.72,
+              "netSales": 164.4,
               "cost": 0,
-              "grossProfit": 100.6
+              "grossProfit": 164.4
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 14,
-              "sales": 127.72,
-              "netSales": 117.36,
+              "quantity": 18,
+              "sales": 177.75,
+              "netSales": 164.43,
               "cost": 0,
-              "grossProfit": 117.36
+              "grossProfit": 164.43
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPHX165015CL01-26",
               "itemName": "HANMIX 165/50/15 CLASSIC CL01 72H CN (2026)",
               "quantity": 2,
-              "sales": 195.55,
-              "netSales": 195.55,
+              "sales": 213.07,
+              "netSales": 213.07,
               "cost": 192,
-              "grossProfit": 3.55
+              "grossProfit": 21.07
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT176514CC7-26",
               "itemName": "CONTINENTAL 175/65/14 COMFORT CONTACT CC7 82H CN (2026)",
               "quantity": 8,
-              "sales": 1289.18,
-              "netSales": 1289.18,
+              "sales": 1404.7,
+              "netSales": 1404.7,
               "cost": 1464,
-              "grossProfit": -174.82
+              "grossProfit": -59.3
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPCT195515CC7",
+              "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V CN (2026)",
+              "quantity": 4,
+              "sales": 781.26,
+              "netSales": 781.26,
+              "cost": 876,
+              "grossProfit": -94.74
             },
             {
               "category": "foreman_item",
@@ -96,76 +116,76 @@
               "itemCode": "PABLMVF",
               "itemName": "ABS LINK PERODUA MYVI FRONT LH",
               "quantity": 1,
-              "sales": 45.27,
-              "netSales": 45.27,
+              "sales": 49.32,
+              "netSales": 49.32,
               "cost": 20,
-              "grossProfit": 25.27
+              "grossProfit": 29.32
             },
             {
               "category": "foreman_item",
               "itemCode": "PABLMYFRH",
               "itemName": "ABS LINK PERODUA MYVI FRONT RH",
               "quantity": 1,
-              "sales": 45.27,
-              "netSales": 45.27,
+              "sales": 49.32,
+              "netSales": 49.32,
               "cost": 20,
-              "grossProfit": 25.27
+              "grossProfit": 29.32
             },
             {
               "category": "foreman_item",
               "itemCode": "PASCLAMYVILH",
               "itemName": "ASIMCO LOWER ARM PRD MYVI LH KT8022",
               "quantity": 1,
-              "sales": 176.54,
-              "netSales": 176.54,
+              "sales": 192.36,
+              "netSales": 192.36,
               "cost": 110,
-              "grossProfit": 66.54
+              "grossProfit": 82.36
             },
             {
               "category": "foreman_item",
               "itemCode": "PASCLAMYVIRH",
               "itemName": "ASIMCO LOWER ARM PRD MYVI RH KT8021",
               "quantity": 1,
-              "sales": 176.54,
-              "netSales": 176.54,
+              "sales": 192.36,
+              "netSales": 192.36,
               "cost": 110,
-              "grossProfit": 66.54
+              "grossProfit": 82.36
             },
             {
               "category": "foreman_item",
               "itemCode": "PSBMYVI",
               "itemName": "STABILIZER BUSH SILICONE MYVI",
               "quantity": 2,
-              "sales": 72.43,
-              "netSales": 72.43,
+              "sales": 78.92,
+              "netSales": 78.92,
               "cost": 32,
-              "grossProfit": 40.43
+              "grossProfit": 46.92
             },
             {
               "category": "foreman_item",
               "itemCode": "OETL5W40Q9000",
               "itemName": "TOTAL 5W40 QUARTZ 9000 FULLY SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 271.6,
-              "netSales": 271.6,
+              "sales": 295.93,
+              "netSales": 295.93,
               "cost": 166,
-              "grossProfit": 105.6
+              "grossProfit": 129.93
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 8,
-              "sales": 72.42,
-              "netSales": 72.42,
-              "cost": 13.2,
-              "grossProfit": 59.22
+              "quantity": 14,
+              "sales": 138.1,
+              "netSales": 138.1,
+              "cost": 23.1,
+              "grossProfit": 115
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T02:17:06.091Z"
+      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
     },
     "SK": {
       "days": {
@@ -209,7 +229,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T02:17:06.091Z"
+      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
     },
     "KM": {
       "days": {
@@ -253,7 +273,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T02:17:06.091Z"
+      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
     },
     "SR": {
       "days": {
@@ -297,7 +317,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T02:17:06.091Z"
+      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
     },
     "ST": {
       "days": {
@@ -352,8 +372,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T02:17:06.091Z"
+      "lastCollectedAt": "2027-01-01T02:24:22.987Z"
     }
   },
-  "updatedAt": "2027-01-01T02:17:06.091Z"
+  "updatedAt": "2027-01-01T02:24:22.987Z"
 }
