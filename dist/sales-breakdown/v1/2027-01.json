@@ -305,7 +305,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T04:23:22.603Z"
+      "lastCollectedAt": "2027-01-01T04:29:58.834Z"
     },
     "SK": {
       "days": {
@@ -349,7 +349,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T04:23:22.603Z"
+      "lastCollectedAt": "2027-01-01T04:29:58.834Z"
     },
     "KM": {
       "days": {
@@ -514,7 +514,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-01T04:23:22.603Z"
+      "lastCollectedAt": "2027-01-01T04:29:58.834Z"
     },
     "SR": {
       "days": {
@@ -558,20 +558,20 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T04:23:22.603Z"
+      "lastCollectedAt": "2027-01-01T04:29:58.834Z"
     },
     "ST": {
       "days": {
         "2027-01-01": {
-          "documents": 6,
+          "documents": 7,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1460.68,
-              "netSales": 1460.68,
-              "cost": 2030,
-              "grossProfit": -569.32,
-              "quantity": 10
+              "sales": 2516,
+              "netSales": 2516,
+              "cost": 2556,
+              "grossProfit": -40,
+              "quantity": 12
             },
             {
               "key": "sport_rim",
@@ -583,19 +583,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1158.23,
-              "netSales": 1158.23,
+              "sales": 1570,
+              "netSales": 1570,
               "cost": 571.5,
-              "grossProfit": 586.73,
+              "grossProfit": 998.5,
               "quantity": 12
             },
             {
               "key": "other",
-              "sales": 1285.09,
-              "netSales": 1285.09,
-              "cost": 1377.9,
-              "grossProfit": -92.81,
-              "quantity": 25
+              "sales": 1812,
+              "netSales": 1812,
+              "cost": 1381.2,
+              "grossProfit": 430.8,
+              "quantity": 30
             }
           ],
           "items": [
@@ -604,70 +604,80 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 2,
-              "sales": 14.76,
-              "netSales": 14.76,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 14.76
+              "grossProfit": 20
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 22.13,
-              "netSales": 22.13,
+              "quantity": 4,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 22.13
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 10,
-              "sales": 29.51,
-              "netSales": 29.51,
+              "quantity": 12,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 29.51
+              "grossProfit": 60
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 8,
-              "sales": 1220.18,
-              "netSales": 1220.18,
+              "sales": 1654,
+              "netSales": 1654,
               "cost": 1744,
-              "grossProfit": -523.82
+              "grossProfit": -90
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195016V701-26",
+              "itemName": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 JP (2026)",
+              "quantity": 2,
+              "sales": 536,
+              "netSales": 536,
+              "cost": 526,
+              "grossProfit": 10
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN176514GC5-26",
               "itemName": "GENERAL 175/65/14 ALTIMAX GC5 82H (2026)",
               "quantity": 2,
-              "sales": 240.5,
-              "netSales": 240.5,
+              "sales": 326,
+              "netSales": 326,
               "cost": 286,
-              "grossProfit": -45.5
+              "grossProfit": 40
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK821024",
               "itemName": "OIL PUMP O RING (B & S) P/KENARI",
               "quantity": 2,
-              "sales": 132.78,
-              "netSales": 132.78,
+              "sales": 180,
+              "netSales": 180,
               "cost": 16,
-              "grossProfit": 116.78
+              "grossProfit": 164
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKFANBELT",
               "itemName": "FAN BELT",
               "quantity": 1,
-              "sales": 88.53,
-              "netSales": 88.53,
+              "sales": 120,
+              "netSales": 120,
               "cost": 40,
-              "grossProfit": 48.53
+              "grossProfit": 80
             },
             {
               "category": "foreman_item",
@@ -684,127 +694,127 @@
               "itemCode": "OETL10W40Q7000",
               "itemName": "TOTAL 10W40 QUARTZ 7000 SEMI SYNTHETIC ENG OIL",
               "quantity": 1,
-              "sales": 132.79,
-              "netSales": 132.79,
+              "sales": 180,
+              "netSales": 180,
               "cost": 100,
-              "grossProfit": 32.79
+              "grossProfit": 80
             },
             {
               "category": "foreman_item",
               "itemCode": "OMFSRHM",
               "itemName": "SARAMOLY HIGH MILEAGE MOTOR FLUSH",
               "quantity": 1,
-              "sales": 88.53,
-              "netSales": 88.53,
+              "sales": 120,
+              "netSales": 120,
               "cost": 56,
-              "grossProfit": 32.53
+              "grossProfit": 64
             },
             {
               "category": "foreman_item",
               "itemCode": "OPRCLRSR",
               "itemName": "SARAMOLY PRE-MIXED COOLANT RED-4L",
               "quantity": 1,
-              "sales": 88.53,
-              "netSales": 88.53,
+              "sales": 120,
+              "netSales": 120,
               "cost": 56,
-              "grossProfit": 32.53
+              "grossProfit": 64
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK101224",
               "itemName": "CRK OIL SEAL (TIMING)",
               "quantity": 1,
-              "sales": 36.89,
-              "netSales": 36.89,
+              "sales": 50,
+              "netSales": 50,
               "cost": 16,
-              "grossProfit": 20.89
+              "grossProfit": 34
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK011225",
               "itemName": "CAM COVER O RING 2*46.8*G HD (SYKA)",
               "quantity": 2,
-              "sales": 29.51,
-              "netSales": 29.51,
+              "sales": 40,
+              "netSales": 40,
               "cost": 30,
-              "grossProfit": -0.49
+              "grossProfit": 10
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK1825",
               "itemName": "TIMING BELT KIT VIVA 1.0,KENARI,KELISAM,MYVI-OPTIBELT",
               "quantity": 1,
-              "sales": 450.01,
-              "netSales": 450.01,
+              "sales": 610,
+              "netSales": 610,
               "cost": 220,
-              "grossProfit": 230.01
+              "grossProfit": 390
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR26080061",
               "itemName": "VC GASKET",
               "quantity": 1,
-              "sales": 110.66,
-              "netSales": 110.66,
+              "sales": 150,
+              "netSales": 150,
               "cost": 30,
-              "grossProfit": 80.66
+              "grossProfit": 120
             },
             {
               "category": "other",
               "itemCode": "MNRWRY150RBW",
               "itemName": "RAYS RACING WHEEL NUTS 1.50 - RAINBOW (20 per box)",
               "quantity": 1,
-              "sales": 88.53,
-              "netSales": 88.53,
+              "sales": 120,
+              "netSales": 120,
               "cost": 48,
-              "grossProfit": 40.53
+              "grossProfit": 72
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 4,
-              "sales": 29.51,
-              "netSales": 29.51,
-              "cost": 6.6,
-              "grossProfit": 22.91
+              "quantity": 6,
+              "sales": 60,
+              "netSales": 60,
+              "cost": 9.9,
+              "grossProfit": 50.1
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "TUBELESS VALVE RUBBER",
               "quantity": 2,
-              "sales": 10.33,
-              "netSales": 10.33,
+              "sales": 14,
+              "netSales": 14,
               "cost": 1.3,
-              "grossProfit": 9.03
+              "grossProfit": 12.7
             },
             {
               "category": "other",
               "itemCode": "MNCTYTVSOLD",
               "itemName": "CAMBER NUT TYT VIOS OLD",
               "quantity": 2,
-              "sales": 66.39,
-              "netSales": 66.39,
+              "sales": 90,
+              "netSales": 90,
               "cost": 20,
-              "grossProfit": 46.39
+              "grossProfit": 70
             },
             {
               "category": "other",
               "itemCode": "PADJD2VS03",
               "itemName": "D2 ADJUSTABLE TYT VIOS 03 HI-LOW BODY SHIFT F/R",
               "quantity": 1,
-              "sales": 1023.93,
-              "netSales": 1023.93,
+              "sales": 1388,
+              "netSales": 1388,
               "cost": 1302,
-              "grossProfit": -278.07
+              "grossProfit": 86
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-01T04:23:22.603Z"
+      "lastCollectedAt": "2027-01-01T04:29:58.834Z"
     }
   },
-  "updatedAt": "2027-01-01T04:23:22.603Z"
+  "updatedAt": "2027-01-01T04:29:58.834Z"
 }
