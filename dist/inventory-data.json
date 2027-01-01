@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "WEBMAX Stock Master + Stock Balance Rpt",
-  "updatedAt": "2027-01-01T08:45:25.947Z",
+  "updatedAt": "2027-01-01T09:53:40.486Z",
   "stores": [
     {
       "code": "SI",
@@ -29,8 +29,8 @@
       "key": "passanger-tire",
       "name": "Passanger Tire",
       "sku": 224,
-      "quantity": 2214,
-      "stockValue": 404210.8600000001
+      "quantity": 2198,
+      "stockValue": 401734.8600000001
     },
     {
       "key": "sport-rim",
@@ -85,8 +85,8 @@
       "key": "oil",
       "name": "Oil",
       "sku": 100,
-      "quantity": 2448,
-      "stockValue": 182916.15999999995
+      "quantity": 2445,
+      "stockValue": 182570.15999999995
     },
     {
       "key": "oil-filter",
@@ -99,8 +99,8 @@
       "key": "parts",
       "name": "Parts",
       "sku": 681,
-      "quantity": 3783.5,
-      "stockValue": 121723.04999999993
+      "quantity": 3780.5,
+      "stockValue": 121675.04999999993
     },
     {
       "key": "battery",
@@ -133,9 +133,9 @@
     {
       "key": "used-sport-rim",
       "name": "Used Sport Rim",
-      "sku": 892,
-      "quantity": 2069,
-      "stockValue": 201170.75
+      "sku": 893,
+      "quantity": 2070,
+      "stockValue": 201370.75
     },
     {
       "key": "used-tayar",
@@ -148,8 +148,8 @@
       "key": "miscellaneous",
       "name": "Miscellaneous",
       "sku": 255,
-      "quantity": 11208,
-      "stockValue": 63576.24
+      "quantity": 11186,
+      "stockValue": 63536.54
     },
     {
       "key": "non-stock-item",
@@ -2833,7 +2833,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 179,
           "price": 0
         }
@@ -3161,7 +3161,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 4,
+          "quantity": 2,
           "cost": 283,
           "price": 295
         }
@@ -4632,7 +4632,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 26,
+          "quantity": 18,
           "cost": 85,
           "price": 0
         },
@@ -4947,7 +4947,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 12,
+          "quantity": 8,
           "cost": 218,
           "price": 208
         }
@@ -20611,7 +20611,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 40,
+          "quantity": 38,
           "cost": 90,
           "price": 180
         }
@@ -21003,7 +21003,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 13,
+          "quantity": 12,
           "cost": 166,
           "price": 0
         },
@@ -32891,7 +32891,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 5,
+          "quantity": 4,
           "cost": 35,
           "price": 0
         }
@@ -33116,7 +33116,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 19,
+          "quantity": 18,
           "cost": 6.5,
           "price": 25
         },
@@ -33331,7 +33331,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 20,
+          "quantity": 19,
           "cost": 6.5,
           "price": 25
         },
@@ -54669,6 +54669,25 @@
       ]
     },
     {
+      "code": "US2712681",
+      "groupKey": "used-sport-rim",
+      "groupName": "Used Sport Rim",
+      "brand": "",
+      "name": "USED SPORT RIM 15X6JJ PCD 100",
+      "spec": "",
+      "stockRows": [
+        {
+          "rowKey": "default#1",
+          "store": "ST",
+          "company": "Gemok Tayar",
+          "location": "",
+          "quantity": 1,
+          "cost": 200,
+          "price": 0
+        }
+      ]
+    },
+    {
       "code": "US2722114",
       "groupKey": "used-sport-rim",
       "groupName": "Used Sport Rim",
@@ -59036,7 +59055,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 78,
+          "quantity": 74,
           "cost": 3,
           "price": 100
         },
@@ -60110,7 +60129,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 526,
+          "quantity": 524,
           "cost": 0.65,
           "price": 7
         },
@@ -60156,7 +60175,7 @@
           "store": "KM",
           "company": "Bagus Tayar",
           "location": "",
-          "quantity": 78,
+          "quantity": 76,
           "cost": 1.65,
           "price": 10
         },
@@ -60165,7 +60184,7 @@
           "store": "SI",
           "company": "Chew Tayar",
           "location": "",
-          "quantity": 407,
+          "quantity": 397,
           "cost": 1.65,
           "price": 10
         },
@@ -60192,7 +60211,7 @@
           "store": "ST",
           "company": "Gemok Tayar",
           "location": "",
-          "quantity": 579,
+          "quantity": 575,
           "cost": 1.65,
           "price": 10
         }
