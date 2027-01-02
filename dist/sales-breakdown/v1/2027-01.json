@@ -693,7 +693,7 @@
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
-              "itemName": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V (2026)",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 4,
               "sales": 792,
               "netSales": 792,
@@ -714,7 +714,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T02:16:23.852Z"
+      "lastCollectedAt": "2027-01-02T02:22:29.634Z"
     },
     "SK": {
       "days": {
@@ -847,7 +847,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T02:16:23.852Z"
+      "lastCollectedAt": "2027-01-02T02:22:29.634Z"
     },
     "KM": {
       "days": {
@@ -1270,7 +1270,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T02:16:23.852Z"
+      "lastCollectedAt": "2027-01-02T02:22:29.634Z"
     },
     "SR": {
       "days": {
@@ -1313,15 +1313,15 @@
           "items": []
         },
         "2027-01-02": {
-          "documents": 0,
+          "documents": 2,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 832,
+              "netSales": 832,
+              "cost": 872,
+              "grossProfit": -40,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
@@ -1333,26 +1333,67 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 280,
+              "netSales": 280,
+              "cost": 152,
+              "grossProfit": 128,
+              "quantity": 4
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 70,
+              "quantity": 5
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 30,
+              "cost": 0,
+              "grossProfit": 30
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 0,
+              "grossProfit": 40
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195515V701",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
+              "quantity": 4,
+              "sales": 832,
+              "netSales": 832,
+              "cost": 872,
+              "grossProfit": -40
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PAOCVTFEP2",
+              "itemName": "PERODUA CVT FE 1L",
+              "quantity": 4,
+              "sales": 280,
+              "netSales": 280,
+              "cost": 152,
+              "grossProfit": 128
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T02:16:23.852Z"
+      "lastCollectedAt": "2027-01-02T02:22:29.634Z"
     },
     "ST": {
       "days": {
@@ -1956,8 +1997,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T02:16:23.852Z"
+      "lastCollectedAt": "2027-01-02T02:22:29.634Z"
     }
   },
-  "updatedAt": "2027-01-02T02:16:23.852Z"
+  "updatedAt": "2027-01-02T02:22:29.634Z"
 }
