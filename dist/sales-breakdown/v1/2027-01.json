@@ -814,7 +814,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:25:53.281Z"
+      "lastCollectedAt": "2027-01-02T04:31:31.039Z"
     },
     "SK": {
       "days": {
@@ -1037,7 +1037,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:25:53.281Z"
+      "lastCollectedAt": "2027-01-02T04:31:31.039Z"
     },
     "KM": {
       "days": {
@@ -1531,7 +1531,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:25:53.281Z"
+      "lastCollectedAt": "2027-01-02T04:31:31.039Z"
     },
     "SR": {
       "days": {
@@ -1574,14 +1574,14 @@
           "items": []
         },
         "2027-01-02": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1158,
-              "netSales": 1158,
+              "sales": 1103.53,
+              "netSales": 1103.53,
               "cost": 1029,
-              "grossProfit": 129,
+              "grossProfit": 74.53,
               "quantity": 7
             },
             {
@@ -1594,18 +1594,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 778,
-              "netSales": 778,
-              "cost": 364,
-              "grossProfit": 414,
-              "quantity": 7
+              "sales": 855.76,
+              "netSales": 855.76,
+              "cost": 400,
+              "grossProfit": 455.76,
+              "quantity": 9
             },
             {
               "key": "other",
-              "sales": 70,
-              "netSales": 70,
+              "sales": 66.71,
+              "netSales": 66.71,
               "cost": 0,
-              "grossProfit": 70,
+              "grossProfit": 66.71,
               "quantity": 16
             }
           ],
@@ -1625,106 +1625,126 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 11,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 38.12,
+              "netSales": 38.12,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 38.12
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 9.53,
+              "netSales": 9.53,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 9.53
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 19.06,
+              "netSales": 19.06,
+              "cost": 0,
+              "grossProfit": 19.06
             },
             {
               "category": "other",
               "itemCode": "SRVCHG",
               "itemName": "SERVICE CHARGE",
               "quantity": 2,
-              "sales": 20,
-              "netSales": 20,
+              "sales": 19.06,
+              "netSales": 19.06,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 19.06
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPZT176514VD-26",
               "itemName": "ZETA 175/65/14 VERDANT 84T THAI (2026)",
               "quantity": 4,
-              "sales": 502,
-              "netSales": 502,
+              "sales": 478.39,
+              "netSales": 478.39,
               "cost": 420,
-              "grossProfit": 82
+              "grossProfit": 58.39
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 2,
-              "sales": 466,
-              "netSales": 466,
+              "sales": 444.08,
+              "netSales": 444.08,
               "cost": 436,
-              "grossProfit": 30
+              "grossProfit": 8.08
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWL204517Z108",
               "itemName": "WEST LAKE 205/45/17 88W Z108 (2026)",
               "quantity": 1,
-              "sales": 190,
-              "netSales": 190,
+              "sales": 181.06,
+              "netSales": 181.06,
               "cost": 173,
-              "grossProfit": 17
+              "grossProfit": 8.06
             },
             {
               "category": "foreman_item",
               "itemCode": "PAOCVTFEP2",
               "itemName": "PERODUA CVT FE 1L",
               "quantity": 4,
-              "sales": 280,
-              "netSales": 280,
+              "sales": 266.83,
+              "netSales": 266.83,
               "cost": 152,
-              "grossProfit": 128
+              "grossProfit": 114.83
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR27010001",
               "itemName": "AUTO FILTER CVT GEARBOX P/ATIVA 1.0 TURBO, MYV 22Y (SUSA)",
               "quantity": 1,
-              "sales": 150,
-              "netSales": 150,
+              "sales": 142.94,
+              "netSales": 142.94,
               "cost": 60,
-              "grossProfit": 90
+              "grossProfit": 82.94
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR270100002",
               "itemName": "DISC ROTOR TRW FRT MYV (LAGI BEST) AXIA BEZZA (SUSA)",
               "quantity": 1,
-              "sales": 280,
-              "netSales": 280,
+              "sales": 266.83,
+              "netSales": 266.83,
               "cost": 120,
-              "grossProfit": 160
+              "grossProfit": 146.83
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNC0046FPLT",
               "itemName": "BRAKE PAD BNC MYVI LG BEST 1.3/1.5,AXIA 1.0,BEZZA CD0046 FR-PLT",
               "quantity": 1,
-              "sales": 68,
-              "netSales": 68,
+              "sales": 64.8,
+              "netSales": 64.8,
               "cost": 32,
-              "grossProfit": 36
+              "grossProfit": 32.8
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPBNC3510PLT",
+              "itemName": "BNC BRAKE PAD GEN2 PERSONA,SATRIA NEO CD3510 FRT-PLT",
+              "quantity": 1,
+              "sales": 95.3,
+              "netSales": 95.3,
+              "cost": 36,
+              "grossProfit": 59.3
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T04:25:53.281Z"
+      "lastCollectedAt": "2027-01-02T04:31:31.039Z"
     },
     "ST": {
       "days": {
@@ -2451,5 +2471,5 @@
       "lastCollectedAt": "2027-01-02T04:25:53.281Z"
     }
   },
-  "updatedAt": "2027-01-02T04:25:53.281Z"
+  "updatedAt": "2027-01-02T04:31:31.039Z"
 }
