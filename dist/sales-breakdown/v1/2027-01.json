@@ -624,23 +624,23 @@
           ]
         },
         "2027-01-02": {
-          "documents": 0,
+          "documents": 1,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 792,
+              "netSales": 792,
+              "cost": 868,
+              "grossProfit": -76,
+              "quantity": 4
             },
             {
               "key": "sport_rim",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 488,
+              "netSales": 488,
+              "cost": 146.66,
+              "grossProfit": 341.34,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -652,18 +652,69 @@
             },
             {
               "key": "other",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 110,
+              "netSales": 104.82,
+              "cost": 6.6,
+              "grossProfit": 98.22,
+              "quantity": 9
             }
           ],
-          "items": []
+          "items": [
+            {
+              "category": "sport_rim",
+              "itemCode": "SIMPSVR1541TE37",
+              "itemName": "SPORT RIM 15X7 4X100 ET38 SILVER TE37",
+              "quantity": 1,
+              "sales": 488,
+              "netSales": 488,
+              "cost": 146.66,
+              "grossProfit": 341.34
+            },
+            {
+              "category": "other",
+              "itemCode": "ALGNF",
+              "itemName": "Alignment (Front)",
+              "quantity": 1,
+              "sales": 30,
+              "netSales": 27.78,
+              "cost": 0,
+              "grossProfit": 27.78
+            },
+            {
+              "category": "other",
+              "itemCode": "BLCOFF",
+              "itemName": "Balancing (Off Wheel)",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 37.04,
+              "cost": 0,
+              "grossProfit": 37.04
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195515V701",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V (2026)",
+              "quantity": 4,
+              "sales": 792,
+              "netSales": 792,
+              "cost": 868,
+              "grossProfit": -76
+            },
+            {
+              "category": "other",
+              "itemCode": "MVLSTL",
+              "itemName": "Tubeless Valve-Steel",
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 40,
+              "cost": 6.6,
+              "grossProfit": 33.4
+            }
+          ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T02:03:03.239Z"
+      "lastCollectedAt": "2027-01-02T02:09:39.125Z"
     },
     "SK": {
       "days": {
@@ -726,11 +777,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
+              "sales": 45,
+              "netSales": 45,
               "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "grossProfit": 45,
+              "quantity": 1
             },
             {
               "key": "other",
@@ -763,6 +814,16 @@
               "grossProfit": 20
             },
             {
+              "category": "foreman_item",
+              "itemCode": "PWMSHP",
+              "itemName": "WORKMANSHIP",
+              "quantity": 1,
+              "sales": 45,
+              "netSales": 45,
+              "cost": 0,
+              "grossProfit": 45
+            },
+            {
               "category": "passenger_tire",
               "itemCode": "TPBS195515RE005-26",
               "itemName": "BRIDGESTONE 195/55/15 RE005 (2026)",
@@ -786,7 +847,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T02:03:03.239Z"
+      "lastCollectedAt": "2027-01-02T02:09:39.125Z"
     },
     "KM": {
       "days": {
@@ -1209,7 +1270,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T02:03:03.239Z"
+      "lastCollectedAt": "2027-01-02T02:09:39.125Z"
     },
     "SR": {
       "days": {
@@ -1291,7 +1352,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T02:03:03.239Z"
+      "lastCollectedAt": "2027-01-02T02:09:39.125Z"
     },
     "ST": {
       "days": {
@@ -1895,8 +1956,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T02:03:03.239Z"
+      "lastCollectedAt": "2027-01-02T02:09:39.125Z"
     }
   },
-  "updatedAt": "2027-01-02T02:03:03.239Z"
+  "updatedAt": "2027-01-02T02:09:39.125Z"
 }
