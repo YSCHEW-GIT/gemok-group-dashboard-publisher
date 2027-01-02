@@ -1154,7 +1154,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T10:03:53.262Z"
+      "lastCollectedAt": "2027-01-02T10:09:31.963Z"
     },
     "SK": {
       "days": {
@@ -1447,7 +1447,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T10:03:53.262Z"
+      "lastCollectedAt": "2027-01-02T10:09:31.963Z"
     },
     "KM": {
       "days": {
@@ -1831,22 +1831,22 @@
           ]
         },
         "2027-01-02": {
-          "documents": 12,
+          "documents": 14,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 4303.48,
-              "netSales": 4303.48,
+              "sales": 4371.3,
+              "netSales": 4371.3,
               "cost": 4112,
-              "grossProfit": 191.48,
+              "grossProfit": 259.3,
               "quantity": 28
             },
             {
               "key": "sport_rim",
-              "sales": 641.43,
-              "netSales": 641.43,
+              "sales": 657.83,
+              "netSales": 657.83,
               "cost": 570,
-              "grossProfit": 71.43,
+              "grossProfit": 87.83,
               "quantity": 0
             },
             {
@@ -1859,11 +1859,11 @@
             },
             {
               "key": "other",
-              "sales": 372.09,
-              "netSales": 372.09,
-              "cost": 42.6,
-              "grossProfit": 329.49,
-              "quantity": 72
+              "sales": 707.87,
+              "netSales": 707.87,
+              "cost": 228.6,
+              "grossProfit": 479.27,
+              "quantity": 75
             }
           ],
           "items": [
@@ -1872,30 +1872,40 @@
               "itemCode": "US271061",
               "itemName": "USED SPORT RIM 15X7 4X100",
               "quantity": -1,
-              "sales": -203.13,
-              "netSales": -203.13,
+              "sales": -200.03,
+              "netSales": -200.03,
               "cost": -200,
-              "grossProfit": -3.13
+              "grossProfit": -0.03
+            },
+            {
+              "category": "other",
+              "itemCode": "SSHRMYVI18",
+              "itemName": "HYPER RACING SPORT SPRING MYVI 18",
+              "quantity": 1,
+              "sales": 239.96,
+              "netSales": 239.96,
+              "cost": 179,
+              "grossProfit": 60.96
             },
             {
               "category": "sport_rim",
               "itemCode": "SR15741ET28-DHB-CE28",
               "itemName": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONRZE (CE28)",
               "quantity": 1,
-              "sales": 844.56,
-              "netSales": 844.56,
+              "sales": 857.86,
+              "netSales": 857.86,
               "cost": 770,
-              "grossProfit": 74.56
+              "grossProfit": 87.86
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 9.84,
-              "netSales": 9.84,
+              "sales": 10,
+              "netSales": 10,
               "cost": 0,
-              "grossProfit": 9.84
+              "grossProfit": 10
             },
             {
               "category": "other",
@@ -1922,116 +1932,116 @@
               "itemCode": "ADJCHM",
               "itemName": "ADJUST CAMBER",
               "quantity": 2,
-              "sales": 49.22,
-              "netSales": 49.22,
+              "sales": 50,
+              "netSales": 50,
               "cost": 0,
-              "grossProfit": 49.22
+              "grossProfit": 50
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195016V701-26",
               "itemName": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 84V JP (2026)",
               "quantity": 4,
-              "sales": 1084.73,
-              "netSales": 1084.73,
+              "sales": 1101.82,
+              "netSales": 1101.82,
               "cost": 1148,
-              "grossProfit": -63.27
+              "grossProfit": -46.18
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701-26",
               "itemName": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V JP (2026)",
               "quantity": 4,
-              "sales": 848.49,
-              "netSales": 848.49,
+              "sales": 861.86,
+              "netSales": 861.86,
               "cost": 944,
-              "grossProfit": -95.51
+              "grossProfit": -82.14
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR185515R330-26",
               "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
               "quantity": 8,
-              "sales": 811.08,
-              "netSales": 811.08,
+              "sales": 823.88,
+              "netSales": 823.88,
               "cost": 680,
-              "grossProfit": 131.08
+              "grossProfit": 143.88
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 4,
-              "sales": 336.64,
-              "netSales": 336.64,
+              "sales": 341.94,
+              "netSales": 341.94,
               "cost": 304,
-              "grossProfit": 32.64
+              "grossProfit": 37.94
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR195515R330-26",
               "itemName": "WINRUN 195/55/15 R330 82V TL (2026)",
               "quantity": 2,
-              "sales": 202.77,
-              "netSales": 202.77,
+              "sales": 205.97,
+              "netSales": 205.97,
               "cost": 170,
-              "grossProfit": 32.77
+              "grossProfit": 35.97
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPLS195515RS009-26",
               "itemName": "LANDSAIL 195/55/15 RS009 85V TH (2026)",
               "quantity": 4,
-              "sales": 679.19,
-              "netSales": 679.19,
+              "sales": 689.89,
+              "netSales": 689.89,
               "cost": 544,
-              "grossProfit": 135.19
+              "grossProfit": 145.89
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPGN195515GS5-26",
               "itemName": "GENERAL 195/55/15 ALTIMAX GS5 85V CN (2026)",
               "quantity": 2,
-              "sales": 340.58,
-              "netSales": 340.58,
+              "sales": 345.94,
+              "netSales": 345.94,
               "cost": 322,
-              "grossProfit": 18.58
+              "grossProfit": 23.94
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 4,
-              "sales": 27.56,
-              "netSales": 27.56,
+              "sales": 28,
+              "netSales": 28,
               "cost": 2.6,
-              "grossProfit": 24.96
+              "grossProfit": 25.4
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 20,
-              "sales": 196.86,
-              "netSales": 196.86,
+              "sales": 199.96,
+              "netSales": 199.96,
               "cost": 33,
-              "grossProfit": 163.86
+              "grossProfit": 166.96
             },
             {
               "category": "other",
               "itemCode": "MNC019",
               "itemName": "CAMBER NUT PERODUA/PROTON",
-              "quantity": 2,
-              "sales": 88.61,
-              "netSales": 88.61,
-              "cost": 7,
-              "grossProfit": 81.61
+              "quantity": 4,
+              "sales": 179.95,
+              "netSales": 179.95,
+              "cost": 14,
+              "grossProfit": 165.95
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T10:03:53.262Z"
+      "lastCollectedAt": "2027-01-02T10:09:31.963Z"
     },
     "SR": {
       "days": {
@@ -2086,11 +2096,11 @@
             },
             {
               "key": "sport_rim",
-              "sales": 1076,
-              "netSales": 1076,
-              "cost": 1310,
-              "grossProfit": -234,
-              "quantity": 1
+              "sales": 1138,
+              "netSales": 1138,
+              "cost": 1059,
+              "grossProfit": 79,
+              "quantity": 0
             },
             {
               "key": "foreman_item",
@@ -2102,10 +2112,10 @@
             },
             {
               "key": "other",
-              "sales": 806,
-              "netSales": 806,
+              "sales": 736,
+              "netSales": 736,
               "cost": 111.9,
-              "grossProfit": 694.1,
+              "grossProfit": 624.1,
               "quantity": 75
             }
           ],
@@ -2132,6 +2142,16 @@
             },
             {
               "category": "sport_rim",
+              "itemCode": "US2718280",
+              "itemName": "USED SPORT RIM 15X7 4X100",
+              "quantity": -1,
+              "sales": -251,
+              "netSales": -251,
+              "cost": -251,
+              "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SR1565ET38-GB-RFT6082",
               "itemName": "SPORT RIM 15X6.5 ET38 4X100 GLOSS BLACK (TE37)",
               "quantity": 1,
@@ -2145,30 +2165,30 @@
               "itemCode": "SR157041ET28-HBZ-CE28",
               "itemName": "SPORT RIM 15X7.0 4X100 ET28 HYPER BRONZE PROCE570A42 (CE28)",
               "quantity": 1,
-              "sales": 488,
-              "netSales": 488,
+              "sales": 801,
+              "netSales": 801,
               "cost": 770,
-              "grossProfit": -282
+              "grossProfit": 31
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 8,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 34,
-              "sales": 210,
-              "netSales": 210,
+              "sales": 170,
+              "netSales": 170,
               "cost": 0,
-              "grossProfit": 210
+              "grossProfit": 170
             },
             {
               "category": "other",
@@ -2464,7 +2484,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T10:03:53.262Z"
+      "lastCollectedAt": "2027-01-02T10:09:31.963Z"
     },
     "ST": {
       "days": {
@@ -3378,8 +3398,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T10:03:53.262Z"
+      "lastCollectedAt": "2027-01-02T10:09:31.963Z"
     }
   },
-  "updatedAt": "2027-01-02T10:03:53.262Z"
+  "updatedAt": "2027-01-02T10:09:31.963Z"
 }
