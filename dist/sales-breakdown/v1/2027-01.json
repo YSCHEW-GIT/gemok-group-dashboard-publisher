@@ -628,10 +628,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2256,
-              "netSales": 2256,
+              "sales": 2306,
+              "netSales": 2306,
               "cost": 2460,
-              "grossProfit": -204,
+              "grossProfit": -154,
               "quantity": 12
             },
             {
@@ -652,10 +652,10 @@
             },
             {
               "key": "other",
-              "sales": 785,
-              "netSales": 760.95,
+              "sales": 735,
+              "netSales": 714.65,
               "cost": 85.4,
-              "grossProfit": 675.55,
+              "grossProfit": 629.25,
               "quantity": 68
             }
           ],
@@ -705,20 +705,20 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 6,
-              "sales": 150,
-              "netSales": 138.9,
+              "sales": 120,
+              "netSales": 111.12,
               "cost": 0,
-              "grossProfit": 138.9
+              "grossProfit": 111.12
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 16,
-              "sales": 120,
-              "netSales": 111.12,
+              "sales": 100,
+              "netSales": 92.6,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 92.6
             },
             {
               "category": "other",
@@ -745,10 +745,10 @@
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 6,
-              "sales": 1188,
-              "netSales": 1188,
+              "sales": 1238,
+              "netSales": 1238,
               "cost": 1302,
-              "grossProfit": -114
+              "grossProfit": -64
             },
             {
               "category": "passenger_tire",
@@ -814,7 +814,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:31:31.039Z"
+      "lastCollectedAt": "2027-01-02T04:37:14.506Z"
     },
     "SK": {
       "days": {
@@ -877,18 +877,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 45,
-              "netSales": 45,
+              "sales": 165,
+              "netSales": 165,
               "cost": 0,
-              "grossProfit": 45,
+              "grossProfit": 165,
               "quantity": 2
             },
             {
               "key": "other",
-              "sales": 273,
-              "netSales": 273,
+              "sales": 283,
+              "netSales": 283,
               "cost": 12.45,
-              "grossProfit": 260.55,
+              "grossProfit": 270.55,
               "quantity": 35
             }
           ],
@@ -908,10 +908,10 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 6,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 70
             },
             {
               "category": "other",
@@ -928,10 +928,10 @@
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 2,
-              "sales": 45,
-              "netSales": 45,
+              "sales": 165,
+              "netSales": 165,
               "cost": 0,
-              "grossProfit": 45
+              "grossProfit": 165
             },
             {
               "category": "other",
@@ -1037,7 +1037,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:31:31.039Z"
+      "lastCollectedAt": "2027-01-02T04:37:14.506Z"
     },
     "KM": {
       "days": {
@@ -1421,15 +1421,15 @@
           ]
         },
         "2027-01-02": {
-          "documents": 3,
+          "documents": 4,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 206,
-              "netSales": 206,
-              "cost": 170,
-              "grossProfit": 36,
-              "quantity": 2
+              "sales": 548,
+              "netSales": 548,
+              "cost": 474,
+              "grossProfit": 74,
+              "quantity": 6
             },
             {
               "key": "sport_rim",
@@ -1449,11 +1449,11 @@
             },
             {
               "key": "other",
-              "sales": 134,
-              "netSales": 134,
-              "cost": 7.9,
-              "grossProfit": 126.1,
-              "quantity": 15
+              "sales": 174,
+              "netSales": 174,
+              "cost": 14.5,
+              "grossProfit": 159.5,
+              "quantity": 24
             }
           ],
           "items": [
@@ -1481,7 +1481,7 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 2,
+              "quantity": 3,
               "sales": 30,
               "netSales": 30,
               "cost": 0,
@@ -1491,7 +1491,7 @@
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 6,
+              "quantity": 10,
               "sales": 40,
               "netSales": 40,
               "cost": 0,
@@ -1508,6 +1508,16 @@
               "grossProfit": 36
             },
             {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 4,
+              "sales": 342,
+              "netSales": 342,
+              "cost": 304,
+              "grossProfit": 38
+            },
+            {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
@@ -1521,17 +1531,17 @@
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
-              "cost": 6.6,
-              "grossProfit": 33.4
+              "quantity": 8,
+              "sales": 80,
+              "netSales": 80,
+              "cost": 13.2,
+              "grossProfit": 66.8
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:31:31.039Z"
+      "lastCollectedAt": "2027-01-02T04:37:14.506Z"
     },
     "SR": {
       "days": {
@@ -1574,14 +1584,14 @@
           "items": []
         },
         "2027-01-02": {
-          "documents": 8,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1103.53,
-              "netSales": 1103.53,
+              "sales": 1158,
+              "netSales": 1158,
               "cost": 1029,
-              "grossProfit": 74.53,
+              "grossProfit": 129,
               "quantity": 7
             },
             {
@@ -1594,19 +1604,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 855.76,
-              "netSales": 855.76,
+              "sales": 898,
+              "netSales": 898,
               "cost": 400,
-              "grossProfit": 455.76,
+              "grossProfit": 498,
               "quantity": 9
             },
             {
               "key": "other",
-              "sales": 66.71,
-              "netSales": 66.71,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 66.71,
-              "quantity": 16
+              "grossProfit": 80,
+              "quantity": 17
             }
           ],
           "items": [
@@ -1625,126 +1635,126 @@
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 11,
-              "sales": 38.12,
-              "netSales": 38.12,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 38.12
+              "grossProfit": 40
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
-              "quantity": 1,
-              "sales": 9.53,
-              "netSales": 9.53,
+              "quantity": 2,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 9.53
+              "grossProfit": 20
             },
             {
               "category": "foreman_item",
               "itemCode": "PWMSHP",
               "itemName": "WORKMANSHIP",
               "quantity": 1,
-              "sales": 19.06,
-              "netSales": 19.06,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 19.06
+              "grossProfit": 20
             },
             {
               "category": "other",
               "itemCode": "SRVCHG",
               "itemName": "SERVICE CHARGE",
               "quantity": 2,
-              "sales": 19.06,
-              "netSales": 19.06,
+              "sales": 20,
+              "netSales": 20,
               "cost": 0,
-              "grossProfit": 19.06
+              "grossProfit": 20
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPZT176514VD-26",
               "itemName": "ZETA 175/65/14 VERDANT 84T THAI (2026)",
               "quantity": 4,
-              "sales": 478.39,
-              "netSales": 478.39,
+              "sales": 502,
+              "netSales": 502,
               "cost": 420,
-              "grossProfit": 58.39
+              "grossProfit": 82
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
               "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 2,
-              "sales": 444.08,
-              "netSales": 444.08,
+              "sales": 466,
+              "netSales": 466,
               "cost": 436,
-              "grossProfit": 8.08
+              "grossProfit": 30
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWL204517Z108",
               "itemName": "WEST LAKE 205/45/17 88W Z108 (2026)",
               "quantity": 1,
-              "sales": 181.06,
-              "netSales": 181.06,
+              "sales": 190,
+              "netSales": 190,
               "cost": 173,
-              "grossProfit": 8.06
+              "grossProfit": 17
             },
             {
               "category": "foreman_item",
               "itemCode": "PAOCVTFEP2",
               "itemName": "PERODUA CVT FE 1L",
               "quantity": 4,
-              "sales": 266.83,
-              "netSales": 266.83,
+              "sales": 280,
+              "netSales": 280,
               "cost": 152,
-              "grossProfit": 114.83
+              "grossProfit": 128
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR27010001",
               "itemName": "AUTO FILTER CVT GEARBOX P/ATIVA 1.0 TURBO, MYV 22Y (SUSA)",
               "quantity": 1,
-              "sales": 142.94,
-              "netSales": 142.94,
+              "sales": 150,
+              "netSales": 150,
               "cost": 60,
-              "grossProfit": 82.94
+              "grossProfit": 90
             },
             {
               "category": "foreman_item",
               "itemCode": "NSR270100002",
               "itemName": "DISC ROTOR TRW FRT MYV (LAGI BEST) AXIA BEZZA (SUSA)",
               "quantity": 1,
-              "sales": 266.83,
-              "netSales": 266.83,
+              "sales": 280,
+              "netSales": 280,
               "cost": 120,
-              "grossProfit": 146.83
+              "grossProfit": 160
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNC0046FPLT",
               "itemName": "BRAKE PAD BNC MYVI LG BEST 1.3/1.5,AXIA 1.0,BEZZA CD0046 FR-PLT",
               "quantity": 1,
-              "sales": 64.8,
-              "netSales": 64.8,
+              "sales": 68,
+              "netSales": 68,
               "cost": 32,
-              "grossProfit": 32.8
+              "grossProfit": 36
             },
             {
               "category": "foreman_item",
               "itemCode": "PBPBNC3510PLT",
               "itemName": "BNC BRAKE PAD GEN2 PERSONA,SATRIA NEO CD3510 FRT-PLT",
               "quantity": 1,
-              "sales": 95.3,
-              "netSales": 95.3,
+              "sales": 100,
+              "netSales": 100,
               "cost": 36,
-              "grossProfit": 59.3
+              "grossProfit": 64
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T04:31:31.039Z"
+      "lastCollectedAt": "2027-01-02T04:37:14.506Z"
     },
     "ST": {
       "days": {
@@ -2468,8 +2478,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T04:25:53.281Z"
+      "lastCollectedAt": "2027-01-02T04:37:14.506Z"
     }
   },
-  "updatedAt": "2027-01-02T04:31:31.039Z"
+  "updatedAt": "2027-01-02T04:37:14.506Z"
 }
