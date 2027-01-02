@@ -624,7 +624,7 @@
           ]
         },
         "2027-01-02": {
-          "documents": 10,
+          "documents": 12,
           "categories": [
             {
               "key": "passenger_tire",
@@ -652,11 +652,11 @@
             },
             {
               "key": "other",
-              "sales": 775,
-              "netSales": 751.69,
+              "sales": 915,
+              "netSales": 881.33,
               "cost": 85.4,
-              "grossProfit": 666.29,
-              "quantity": 75
+              "grossProfit": 795.93,
+              "quantity": 85
             }
           ],
           "items": [
@@ -704,21 +704,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 7,
-              "sales": 120,
-              "netSales": 111.12,
+              "quantity": 9,
+              "sales": 180,
+              "netSales": 166.68,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 166.68
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 20,
-              "sales": 120,
-              "netSales": 111.12,
+              "quantity": 28,
+              "sales": 200,
+              "netSales": 185.2,
               "cost": 0,
-              "grossProfit": 111.12
+              "grossProfit": 185.2
             },
             {
               "category": "other",
@@ -814,7 +814,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
+      "lastCollectedAt": "2027-01-02T06:03:11.120Z"
     },
     "SK": {
       "days": {
@@ -1047,7 +1047,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
+      "lastCollectedAt": "2027-01-02T06:03:11.120Z"
     },
     "KM": {
       "days": {
@@ -1571,7 +1571,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
+      "lastCollectedAt": "2027-01-02T06:03:11.120Z"
     },
     "SR": {
       "days": {
@@ -1824,7 +1824,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
+      "lastCollectedAt": "2027-01-02T06:03:11.120Z"
     },
     "ST": {
       "days": {
@@ -2392,9 +2392,9 @@
               "key": "sport_rim",
               "sales": 1176,
               "netSales": 1176,
-              "cost": 1340,
-              "grossProfit": -164,
-              "quantity": 2
+              "cost": 1140,
+              "grossProfit": 36,
+              "quantity": 1
             },
             {
               "key": "foreman_item",
@@ -2416,6 +2416,16 @@
           "items": [
             {
               "category": "sport_rim",
+              "itemCode": "US2712693",
+              "itemName": "USED SPORT RIM 15X6.5JJ PCD 100",
+              "quantity": -1,
+              "sales": -200,
+              "netSales": -200,
+              "cost": -200,
+              "grossProfit": 0
+            },
+            {
+              "category": "sport_rim",
               "itemCode": "SR156541-SILL-TE37",
               "itemName": "SPORT RIM 15X6.5 4X100 ET40 SILLP JW-SL37 (TE37)",
               "quantity": 1,
@@ -2429,10 +2439,10 @@
               "itemCode": "SR15658H-BMC-CE28",
               "itemName": "SPORT RIM 15X6.5 8X100/114.3 ET40 73.1 BLK+BMCPLP TYR-C28-8-LIP (CE28)",
               "quantity": 1,
-              "sales": 588,
-              "netSales": 588,
+              "sales": 788,
+              "netSales": 788,
               "cost": 670,
-              "grossProfit": -82
+              "grossProfit": 118
             },
             {
               "category": "other",
@@ -2628,8 +2638,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
+      "lastCollectedAt": "2027-01-02T06:03:11.120Z"
     }
   },
-  "updatedAt": "2027-01-02T05:57:33.527Z"
+  "updatedAt": "2027-01-02T06:03:11.120Z"
 }
