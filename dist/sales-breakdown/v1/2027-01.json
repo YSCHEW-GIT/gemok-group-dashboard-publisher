@@ -814,7 +814,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:29:21.855Z"
+      "lastCollectedAt": "2027-01-02T05:35:01.527Z"
     },
     "SK": {
       "days": {
@@ -1047,7 +1047,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:29:21.855Z"
+      "lastCollectedAt": "2027-01-02T05:35:01.527Z"
     },
     "KM": {
       "days": {
@@ -1571,7 +1571,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:29:21.855Z"
+      "lastCollectedAt": "2027-01-02T05:35:01.527Z"
     },
     "SR": {
       "days": {
@@ -1804,7 +1804,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T05:29:21.855Z"
+      "lastCollectedAt": "2027-01-02T05:35:01.527Z"
     },
     "ST": {
       "days": {
@@ -2358,15 +2358,15 @@
           ]
         },
         "2027-01-02": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1902,
-              "netSales": 1902,
-              "cost": 1740,
-              "grossProfit": 162,
-              "quantity": 12
+              "sales": 2214,
+              "netSales": 2214,
+              "cost": 2048,
+              "grossProfit": 166,
+              "quantity": 16
             },
             {
               "key": "sport_rim",
@@ -2386,11 +2386,11 @@
             },
             {
               "key": "other",
-              "sales": 888,
-              "netSales": 888,
-              "cost": 129.4,
-              "grossProfit": 758.6,
-              "quantity": 46
+              "sales": 986,
+              "netSales": 986,
+              "cost": 132,
+              "grossProfit": 854,
+              "quantity": 55
             }
           ],
           "items": [
@@ -2428,21 +2428,31 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 8,
-              "sales": 180,
-              "netSales": 180,
+              "quantity": 9,
+              "sales": 210,
+              "netSales": 210,
               "cost": 0,
-              "grossProfit": 180
+              "grossProfit": 210
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 16,
-              "sales": 100,
-              "netSales": 100,
+              "quantity": 20,
+              "sales": 140,
+              "netSales": 140,
               "cost": 0,
-              "grossProfit": 100
+              "grossProfit": 140
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPWR176514R330-26",
+              "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
+              "quantity": 4,
+              "sales": 312,
+              "netSales": 312,
+              "cost": 308,
+              "grossProfit": 4
             },
             {
               "category": "passenger_tire",
@@ -2558,11 +2568,11 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 4,
-              "sales": 28,
-              "netSales": 28,
-              "cost": 2.6,
-              "grossProfit": 25.4
+              "quantity": 8,
+              "sales": 56,
+              "netSales": 56,
+              "cost": 5.2,
+              "grossProfit": 50.8
             },
             {
               "category": "other",
@@ -2578,8 +2588,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T05:29:21.855Z"
+      "lastCollectedAt": "2027-01-02T05:35:01.527Z"
     }
   },
-  "updatedAt": "2027-01-02T05:29:21.855Z"
+  "updatedAt": "2027-01-02T05:35:01.527Z"
 }
