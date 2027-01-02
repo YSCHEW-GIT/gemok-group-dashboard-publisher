@@ -744,7 +744,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T03:08:37.195Z"
+      "lastCollectedAt": "2027-01-02T03:14:15.036Z"
     },
     "SK": {
       "days": {
@@ -815,11 +815,11 @@
             },
             {
               "key": "other",
-              "sales": 200,
-              "netSales": 200,
+              "sales": 250,
+              "netSales": 250,
               "cost": 8.5,
-              "grossProfit": 191.5,
-              "quantity": 24
+              "grossProfit": 241.5,
+              "quantity": 26
             }
           ],
           "items": [
@@ -852,6 +852,16 @@
               "netSales": 45,
               "cost": 0,
               "grossProfit": 45
+            },
+            {
+              "category": "other",
+              "itemCode": "ADJCHM",
+              "itemName": "Adjust Camber",
+              "quantity": 2,
+              "sales": 50,
+              "netSales": 50,
+              "cost": 0,
+              "grossProfit": 50
             },
             {
               "category": "passenger_tire",
@@ -917,7 +927,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T03:08:37.195Z"
+      "lastCollectedAt": "2027-01-02T03:14:15.036Z"
     },
     "KM": {
       "days": {
@@ -1351,7 +1361,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T03:08:37.195Z"
+      "lastCollectedAt": "2027-01-02T03:14:15.036Z"
     },
     "SR": {
       "days": {
@@ -1514,7 +1524,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T03:08:37.195Z"
+      "lastCollectedAt": "2027-01-02T03:14:15.036Z"
     },
     "ST": {
       "days": {
@@ -2068,7 +2078,7 @@
           ]
         },
         "2027-01-02": {
-          "documents": 2,
+          "documents": 3,
           "categories": [
             {
               "key": "passenger_tire",
@@ -2088,19 +2098,19 @@
             },
             {
               "key": "foreman_item",
-              "sales": 0,
-              "netSales": 0,
-              "cost": 0,
-              "grossProfit": 0,
-              "quantity": 0
+              "sales": 1960,
+              "netSales": 1960,
+              "cost": 910,
+              "grossProfit": 1050,
+              "quantity": 2
             },
             {
               "key": "other",
-              "sales": 40,
-              "netSales": 40,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 40,
-              "quantity": 2
+              "grossProfit": 70,
+              "quantity": 3
             }
           ],
           "items": [
@@ -2118,18 +2128,38 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 1,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 2,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 60
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSKTRED",
+              "itemName": "TIE ROD END SET",
+              "quantity": 1,
+              "sales": 160,
+              "netSales": 160,
+              "cost": 60,
+              "grossProfit": 100
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSK4326",
+              "itemName": "S.RACK (NEW)",
+              "quantity": 1,
+              "sales": 1800,
+              "netSales": 1800,
+              "cost": 850,
+              "grossProfit": 950
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T03:08:37.195Z"
+      "lastCollectedAt": "2027-01-02T03:14:15.036Z"
     }
   },
-  "updatedAt": "2027-01-02T03:08:37.195Z"
+  "updatedAt": "2027-01-02T03:14:15.036Z"
 }
