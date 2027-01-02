@@ -624,7 +624,7 @@
           ]
         },
         "2027-01-02": {
-          "documents": 7,
+          "documents": 8,
           "categories": [
             {
               "key": "passenger_tire",
@@ -652,11 +652,11 @@
             },
             {
               "key": "other",
-              "sales": 685,
-              "netSales": 668.35,
+              "sales": 695,
+              "netSales": 677.61,
               "cost": 85.4,
-              "grossProfit": 582.95,
-              "quantity": 68
+              "grossProfit": 592.21,
+              "quantity": 69
             }
           ],
           "items": [
@@ -734,11 +734,11 @@
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
-              "quantity": 3,
-              "sales": 30,
-              "netSales": 27.78,
+              "quantity": 4,
+              "sales": 40,
+              "netSales": 37.04,
               "cost": 0,
-              "grossProfit": 27.78
+              "grossProfit": 37.04
             },
             {
               "category": "passenger_tire",
@@ -814,7 +814,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:42:52.323Z"
+      "lastCollectedAt": "2027-01-02T04:48:30.556Z"
     },
     "SK": {
       "days": {
@@ -857,15 +857,15 @@
           "items": []
         },
         "2027-01-02": {
-          "documents": 9,
+          "documents": 10,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2130,
-              "netSales": 2130,
-              "cost": 1846.24,
-              "grossProfit": 283.76,
-              "quantity": 13
+              "sales": 2546,
+              "netSales": 2546,
+              "cost": 2310.24,
+              "grossProfit": 235.76,
+              "quantity": 15
             },
             {
               "key": "sport_rim",
@@ -885,11 +885,11 @@
             },
             {
               "key": "other",
-              "sales": 283,
-              "netSales": 283,
-              "cost": 12.45,
-              "grossProfit": 270.55,
-              "quantity": 35
+              "sales": 353,
+              "netSales": 353,
+              "cost": 13.75,
+              "grossProfit": 339.25,
+              "quantity": 40
             }
           ],
           "items": [
@@ -907,21 +907,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 6,
-              "sales": 70,
-              "netSales": 70,
+              "quantity": 7,
+              "sales": 100,
+              "netSales": 100,
               "cost": 0,
-              "grossProfit": 70
+              "grossProfit": 100
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 12,
-              "sales": 20,
-              "netSales": 20,
+              "quantity": 14,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 20
+              "grossProfit": 40
             },
             {
               "category": "foreman_item",
@@ -995,6 +995,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPCT195515CC7-26",
+              "itemName": "CONTINENTAL 195/55/15 COMFORT CONTACT CC7 85V (2026)",
+              "quantity": 2,
+              "sales": 416,
+              "netSales": 416,
+              "cost": 464,
+              "grossProfit": -48
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPBS195515RE005-26",
               "itemName": "BRIDGESTONE 195/55/15 RE005 (2026)",
               "quantity": 2,
@@ -1027,17 +1037,17 @@
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
-              "quantity": 9,
-              "sales": 90,
-              "netSales": 90,
-              "cost": 5.85,
-              "grossProfit": 84.15
+              "quantity": 11,
+              "sales": 110,
+              "netSales": 110,
+              "cost": 7.15,
+              "grossProfit": 102.85
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:42:52.323Z"
+      "lastCollectedAt": "2027-01-02T04:48:30.556Z"
     },
     "KM": {
       "days": {
@@ -1425,18 +1435,18 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 548,
-              "netSales": 548,
-              "cost": 474,
-              "grossProfit": 74,
-              "quantity": 6
+              "sales": 844.13,
+              "netSales": 844.13,
+              "cost": 1622,
+              "grossProfit": -777.87,
+              "quantity": 10
             },
             {
               "key": "sport_rim",
-              "sales": 588,
-              "netSales": 588,
+              "sales": 314.14,
+              "netSales": 314.14,
               "cost": 770,
-              "grossProfit": -182,
+              "grossProfit": -455.86,
               "quantity": 1
             },
             {
@@ -1449,11 +1459,11 @@
             },
             {
               "key": "other",
-              "sales": 174,
-              "netSales": 174,
-              "cost": 14.5,
-              "grossProfit": 159.5,
-              "quantity": 24
+              "sales": 151.73,
+              "netSales": 151.73,
+              "cost": 21.1,
+              "grossProfit": 130.63,
+              "quantity": 33
             }
           ],
           "items": [
@@ -1462,86 +1472,96 @@
               "itemCode": "SR15741ET28-DHB-CE28",
               "itemName": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONRZE (CE28)",
               "quantity": 1,
-              "sales": 588,
-              "netSales": 588,
+              "sales": 314.14,
+              "netSales": 314.14,
               "cost": 770,
-              "grossProfit": -182
+              "grossProfit": -455.86
             },
             {
               "category": "other",
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 5.34,
+              "netSales": 5.34,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 5.34
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 3,
-              "sales": 30,
-              "netSales": 30,
+              "quantity": 4,
+              "sales": 32.06,
+              "netSales": 32.06,
               "cost": 0,
-              "grossProfit": 30
+              "grossProfit": 32.06
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 10,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 14,
+              "sales": 42.74,
+              "netSales": 42.74,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 42.74
+            },
+            {
+              "category": "passenger_tire",
+              "itemCode": "TPYH195016V701-26",
+              "itemName": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 84V JP (2026)",
+              "quantity": 4,
+              "sales": 551.35,
+              "netSales": 551.35,
+              "cost": 1148,
+              "grossProfit": -596.65
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR185515R330-26",
               "itemName": "WINRUN 185/55/15 R330 82V TL (2026)",
               "quantity": 2,
-              "sales": 206,
-              "netSales": 206,
+              "sales": 110.06,
+              "netSales": 110.06,
               "cost": 170,
-              "grossProfit": 36
+              "grossProfit": -59.94
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPWR176514R330-26",
               "itemName": "WINRUN 175/65/14 R330 82T TL (2026)",
               "quantity": 4,
-              "sales": 342,
-              "netSales": 342,
+              "sales": 182.72,
+              "netSales": 182.72,
               "cost": 304,
-              "grossProfit": 38
+              "grossProfit": -121.28
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 2,
-              "sales": 14,
-              "netSales": 14,
+              "sales": 7.48,
+              "netSales": 7.48,
               "cost": 1.3,
-              "grossProfit": 12.7
+              "grossProfit": 6.18
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
-              "quantity": 8,
-              "sales": 80,
-              "netSales": 80,
-              "cost": 13.2,
-              "grossProfit": 66.8
+              "quantity": 12,
+              "sales": 64.11,
+              "netSales": 64.11,
+              "cost": 19.8,
+              "grossProfit": 44.31
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:42:52.323Z"
+      "lastCollectedAt": "2027-01-02T04:48:30.556Z"
     },
     "SR": {
       "days": {
@@ -1754,7 +1774,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T04:42:52.323Z"
+      "lastCollectedAt": "2027-01-02T04:48:30.556Z"
     },
     "ST": {
       "days": {
@@ -2478,8 +2498,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T04:42:52.323Z"
+      "lastCollectedAt": "2027-01-02T04:48:30.556Z"
     }
   },
-  "updatedAt": "2027-01-02T04:42:52.323Z"
+  "updatedAt": "2027-01-02T04:48:30.556Z"
 }
