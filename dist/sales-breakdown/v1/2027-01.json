@@ -814,7 +814,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
+      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
     },
     "SK": {
       "days": {
@@ -857,7 +857,7 @@
           "items": []
         },
         "2027-01-02": {
-          "documents": 11,
+          "documents": 12,
           "categories": [
             {
               "key": "passenger_tire",
@@ -885,11 +885,11 @@
             },
             {
               "key": "other",
-              "sales": 253,
-              "netSales": 253,
+              "sales": 323,
+              "netSales": 323,
               "cost": 13.75,
-              "grossProfit": 239.25,
-              "quantity": 40
+              "grossProfit": 309.25,
+              "quantity": 45
             }
           ],
           "items": [
@@ -907,21 +907,21 @@
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
-              "quantity": 7,
-              "sales": 40,
-              "netSales": 40,
+              "quantity": 8,
+              "sales": 70,
+              "netSales": 70,
               "cost": 0,
-              "grossProfit": 40
+              "grossProfit": 70
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
-              "quantity": 14,
-              "sales": 0,
-              "netSales": 0,
+              "quantity": 18,
+              "sales": 40,
+              "netSales": 40,
               "cost": 0,
-              "grossProfit": 0
+              "grossProfit": 40
             },
             {
               "category": "foreman_item",
@@ -1047,7 +1047,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
+      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
     },
     "KM": {
       "days": {
@@ -1435,10 +1435,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2372,
-              "netSales": 2372,
+              "sales": 2442,
+              "netSales": 2442,
               "cost": 2566,
-              "grossProfit": -194,
+              "grossProfit": -124,
               "quantity": 14
             },
             {
@@ -1459,10 +1459,10 @@
             },
             {
               "key": "other",
-              "sales": 354,
-              "netSales": 354,
+              "sales": 284,
+              "netSales": 284,
               "cost": 21.1,
-              "grossProfit": 332.9,
+              "grossProfit": 262.9,
               "quantity": 38
             }
           ],
@@ -1492,30 +1492,30 @@
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 5,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 60,
+              "netSales": 60,
               "cost": 0,
-              "grossProfit": 90
+              "grossProfit": 60
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 18,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 80,
+              "netSales": 80,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 80
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195016V701-26",
               "itemName": "YOKOHAMA 195/50/16 ADVAN FLEVA V701 84V JP (2026)",
               "quantity": 4,
-              "sales": 1032,
-              "netSales": 1032,
+              "sales": 1102,
+              "netSales": 1102,
               "cost": 1148,
-              "grossProfit": -116
+              "grossProfit": -46
             },
             {
               "category": "passenger_tire",
@@ -1571,7 +1571,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
+      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
     },
     "SR": {
       "days": {
@@ -1824,7 +1824,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
+      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
     },
     "ST": {
       "days": {
@@ -2378,15 +2378,15 @@
           ]
         },
         "2027-01-02": {
-          "documents": 11,
+          "documents": 12,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 3884,
-              "netSales": 3884,
-              "cost": 3532,
-              "grossProfit": 352,
-              "quantity": 20
+              "sales": 4876,
+              "netSales": 4876,
+              "cost": 4312,
+              "grossProfit": 564,
+              "quantity": 24
             },
             {
               "key": "sport_rim",
@@ -2506,6 +2506,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPKS205017K3000-26",
+              "itemName": "KAPSEN 205/50/17 93W K3000 (2026)",
+              "quantity": 4,
+              "sales": 992,
+              "netSales": 992,
+              "cost": 780,
+              "grossProfit": 212
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPGM244519SPS-26",
               "itemName": "GRIPMAX 245/45/19 SUREGRIP PRO SPORT 102Y XL THAI (2026)",
               "quantity": 4,
@@ -2618,8 +2628,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
+      "lastCollectedAt": "2027-01-02T05:57:33.527Z"
     }
   },
-  "updatedAt": "2027-01-02T05:51:55.321Z"
+  "updatedAt": "2027-01-02T05:57:33.527Z"
 }
