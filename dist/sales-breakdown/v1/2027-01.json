@@ -814,7 +814,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:14:24.933Z"
+      "lastCollectedAt": "2027-01-02T04:20:02.135Z"
     },
     "SK": {
       "days": {
@@ -1037,7 +1037,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:14:24.933Z"
+      "lastCollectedAt": "2027-01-02T04:20:02.135Z"
     },
     "KM": {
       "days": {
@@ -1435,8 +1435,8 @@
               "key": "sport_rim",
               "sales": 588,
               "netSales": 588,
-              "cost": 830,
-              "grossProfit": -242,
+              "cost": 770,
+              "grossProfit": -182,
               "quantity": 1
             },
             {
@@ -1459,13 +1459,13 @@
           "items": [
             {
               "category": "sport_rim",
-              "itemCode": "SR15741ET28-DB-TE37",
-              "itemName": "SPORT RIM 15X7 4X100 ET28 DARK BROWN (TE37)",
+              "itemCode": "SR15741ET28-DHB-CE28",
+              "itemName": "SPORT RIM 15X7 4X100 ET28 DARK HYPER BRONRZE (CE28)",
               "quantity": 1,
               "sales": 588,
               "netSales": 588,
-              "cost": 830,
-              "grossProfit": -242
+              "cost": 770,
+              "grossProfit": -182
             },
             {
               "category": "other",
@@ -1531,7 +1531,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T04:14:24.933Z"
+      "lastCollectedAt": "2027-01-02T04:20:02.135Z"
     },
     "SR": {
       "days": {
@@ -1724,7 +1724,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T04:14:24.933Z"
+      "lastCollectedAt": "2027-01-02T04:20:02.135Z"
     },
     "ST": {
       "days": {
@@ -2282,10 +2282,10 @@
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 1320,
-              "netSales": 1320,
+              "sales": 1240.76,
+              "netSales": 1240.76,
               "cost": 1260,
-              "grossProfit": 60,
+              "grossProfit": -19.24,
               "quantity": 8
             },
             {
@@ -2298,18 +2298,18 @@
             },
             {
               "key": "foreman_item",
-              "sales": 1960,
-              "netSales": 1960,
-              "cost": 910,
-              "grossProfit": 1050,
-              "quantity": 2
+              "sales": 2067.94,
+              "netSales": 2067.94,
+              "cost": 934,
+              "grossProfit": 1133.94,
+              "quantity": 6
             },
             {
               "key": "other",
-              "sales": 478,
-              "netSales": 478,
+              "sales": 449.3,
+              "netSales": 449.3,
               "cost": 64.2,
-              "grossProfit": 413.8,
+              "grossProfit": 385.1,
               "quantity": 25
             }
           ],
@@ -2319,127 +2319,137 @@
               "itemCode": "PATCH",
               "itemName": "Patching",
               "quantity": 1,
-              "sales": 10,
-              "netSales": 10,
+              "sales": 9.4,
+              "netSales": 9.4,
               "cost": 0,
-              "grossProfit": 10
+              "grossProfit": 9.4
             },
             {
               "category": "other",
               "itemCode": "ALGNF",
               "itemName": "Alignment (Front)",
               "quantity": 5,
-              "sales": 120,
-              "netSales": 120,
+              "sales": 112.8,
+              "netSales": 112.8,
               "cost": 0,
-              "grossProfit": 120
+              "grossProfit": 112.8
             },
             {
               "category": "other",
               "itemCode": "BLCOFF",
               "itemName": "Balancing (Off Wheel)",
               "quantity": 8,
-              "sales": 60,
-              "netSales": 60,
+              "sales": 56.4,
+              "netSales": 56.4,
               "cost": 0,
-              "grossProfit": 60
+              "grossProfit": 56.4
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPTY195515CR1",
               "itemName": "TOYO 195/55/15 85V PXCR1 M'SIA (2026)",
               "quantity": 4,
-              "sales": 676,
-              "netSales": 676,
+              "sales": 635.42,
+              "netSales": 635.42,
               "cost": 656,
-              "grossProfit": 20
+              "grossProfit": -20.58
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPLF195515LH41-26",
               "itemName": "LAUFENN 195/55/15 LH41 85H TL (2026)",
               "quantity": 2,
-              "sales": 256,
-              "netSales": 256,
+              "sales": 240.63,
+              "netSales": 240.63,
               "cost": 256,
-              "grossProfit": 0
+              "grossProfit": -15.37
             },
             {
               "category": "passenger_tire",
               "itemCode": "TPCT176514CC7",
               "itemName": "CONTINENTAL 175/65/14 CC7 82H CN (2026)",
               "quantity": 2,
-              "sales": 388,
-              "netSales": 388,
+              "sales": 364.71,
+              "netSales": 364.71,
               "cost": 348,
-              "grossProfit": 40
+              "grossProfit": 16.71
             },
             {
               "category": "foreman_item",
               "itemCode": "NSKTRED",
               "itemName": "TIE ROD END SET",
               "quantity": 1,
-              "sales": 160,
-              "netSales": 160,
+              "sales": 150.4,
+              "netSales": 150.4,
               "cost": 60,
-              "grossProfit": 100
+              "grossProfit": 90.4
             },
             {
               "category": "foreman_item",
               "itemCode": "NSK4326",
               "itemName": "S.RACK (NEW)",
               "quantity": 1,
-              "sales": 1800,
-              "netSales": 1800,
+              "sales": 1691.95,
+              "netSales": 1691.95,
               "cost": 850,
-              "grossProfit": 950
+              "grossProfit": 841.95
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSK12625",
+              "itemName": "WHEEL BOLT",
+              "quantity": 4,
+              "sales": 225.59,
+              "netSales": 225.59,
+              "cost": 24,
+              "grossProfit": 201.59
             },
             {
               "category": "other",
               "itemCode": "MNRWRY150RBW",
               "itemName": "RAYS RACING WHEEL NUTS 1.50 - RAINBOW (20 per box)",
               "quantity": 1,
-              "sales": 130,
-              "netSales": 130,
+              "sales": 122.2,
+              "netSales": 122.2,
               "cost": 48,
-              "grossProfit": 82
+              "grossProfit": 74.2
             },
             {
               "category": "other",
               "itemCode": "MVLSTL",
               "itemName": "Tubeless Valve-Steel",
               "quantity": 4,
-              "sales": 40,
-              "netSales": 40,
+              "sales": 37.6,
+              "netSales": 37.6,
               "cost": 6.6,
-              "grossProfit": 33.4
+              "grossProfit": 31
             },
             {
               "category": "other",
               "itemCode": "MNCPRKNCL",
               "itemName": "CAMBER NUT PERODUA",
               "quantity": 2,
-              "sales": 90,
-              "netSales": 90,
+              "sales": 84.6,
+              "netSales": 84.6,
               "cost": 7,
-              "grossProfit": 83
+              "grossProfit": 77.6
             },
             {
               "category": "other",
               "itemCode": "MVLRUB",
               "itemName": "Tubeless Valve-Rubber",
               "quantity": 4,
-              "sales": 28,
-              "netSales": 28,
+              "sales": 26.3,
+              "netSales": 26.3,
               "cost": 2.6,
-              "grossProfit": 25.4
+              "grossProfit": 23.7
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T04:14:24.933Z"
+      "lastCollectedAt": "2027-01-02T04:20:02.135Z"
     }
   },
-  "updatedAt": "2027-01-02T04:14:24.933Z"
+  "updatedAt": "2027-01-02T04:20:02.135Z"
 }
