@@ -743,7 +743,7 @@
             {
               "category": "passenger_tire",
               "itemCode": "TPYH195515V701",
-              "itemName": "YOKOHAMA 195/55/15 ADVAN FLEVA V701 85V (2026)",
+              "itemName": "YOKOHAMA 195/55/15 ADVAN V701 (2026)",
               "quantity": 6,
               "sales": 1238,
               "netSales": 1238,
@@ -814,7 +814,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:46:17.054Z"
+      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
     },
     "SK": {
       "days": {
@@ -1047,7 +1047,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:46:17.054Z"
+      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
     },
     "KM": {
       "days": {
@@ -1571,7 +1571,7 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T16:06:50.672Z",
-      "lastCollectedAt": "2027-01-02T05:46:17.054Z"
+      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
     },
     "SR": {
       "days": {
@@ -1634,11 +1634,11 @@
             },
             {
               "key": "foreman_item",
-              "sales": 988,
-              "netSales": 988,
-              "cost": 429,
-              "grossProfit": 559,
-              "quantity": 10
+              "sales": 1196,
+              "netSales": 1196,
+              "cost": 530.6,
+              "grossProfit": 665.4,
+              "quantity": 12
             },
             {
               "key": "other",
@@ -1799,12 +1799,32 @@
               "netSales": 100,
               "cost": 36,
               "grossProfit": 64
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "PBPBNC0047FPLT",
+              "itemName": "BNC BRAKE PAD MYVI 3RD GEN.08-20 CD0047 FR-PLT",
+              "quantity": 1,
+              "sales": 88,
+              "netSales": 88,
+              "cost": 41.6,
+              "grossProfit": 46.4
+            },
+            {
+              "category": "foreman_item",
+              "itemCode": "NSR270100003",
+              "itemName": "PRD MYVI D20N BRAKE KIT FRT (SYKA)",
+              "quantity": 1,
+              "sales": 120,
+              "netSales": 120,
+              "cost": 60,
+              "grossProfit": 60
             }
           ]
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T05:40:40.051Z"
+      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
     },
     "ST": {
       "days": {
@@ -2358,15 +2378,15 @@
           ]
         },
         "2027-01-02": {
-          "documents": 10,
+          "documents": 11,
           "categories": [
             {
               "key": "passenger_tire",
-              "sales": 2284,
-              "netSales": 2284,
-              "cost": 2048,
-              "grossProfit": 236,
-              "quantity": 16
+              "sales": 3884,
+              "netSales": 3884,
+              "cost": 3532,
+              "grossProfit": 352,
+              "quantity": 20
             },
             {
               "key": "sport_rim",
@@ -2486,6 +2506,16 @@
             },
             {
               "category": "passenger_tire",
+              "itemCode": "TPGM244519SPS-26",
+              "itemName": "GRIPMAX 245/45/19 SUREGRIP PRO SPORT 102Y XL THAI (2026)",
+              "quantity": 4,
+              "sales": 1600,
+              "netSales": 1600,
+              "cost": 1484,
+              "grossProfit": 116
+            },
+            {
+              "category": "passenger_tire",
               "itemCode": "TPCT176514CC7",
               "itemName": "CONTINENTAL 175/65/14 CC7 82H CN (2026)",
               "quantity": 2,
@@ -2588,8 +2618,8 @@
         }
       },
       "backfillCompletedAt": "2026-12-31T19:36:54.327Z",
-      "lastCollectedAt": "2027-01-02T05:46:17.054Z"
+      "lastCollectedAt": "2027-01-02T05:51:55.321Z"
     }
   },
-  "updatedAt": "2027-01-02T05:46:17.054Z"
+  "updatedAt": "2027-01-02T05:51:55.321Z"
 }
